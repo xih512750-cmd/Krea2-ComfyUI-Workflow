@@ -1,0 +1,13 @@
+{
+  "modelId": 1100018,
+  "id": 3496371,
+  "name": "画师 米山舞 (Yoneyama Mai) 风格",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "画师 米山舞 (Yoneyama Mai) 风格",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【02_画师风格 · #07】画师 米山舞 (Yoneyama Mai) 风格</strong></p><p>视觉冲击力极强的时尚前卫动漫风：夸张广角/俯仰透视、液态金属与玻璃折射、高饱和撞色与灵动线条。</p><p><strong>触发词/提示：</strong>无强制触发词（配合夸张透视/流动材质词更佳）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#07 画师 米山舞 (Yoneyama Mai) 风格",
+  "anomalous_custom_notes": "【02_画师风格 · #07】画师 米山舞 (Yoneyama Mai) 风格\n效果：视觉冲击力极强的时尚前卫动漫风：夸张广角/俯仰透视、液态金属与玻璃折射、高饱和撞色与灵动线条。\n触发词/提示：无强制触发词（配合夸张透视/流动材质词更佳）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 3061354,
+  "id": 3484184,
+  "name": "通透光感绘本二次元风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "通透光感绘本二次元风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "translucent"
+  ],
+  "description": "<p><strong>【03_二次元与平涂线稿 · #14】通透光感绘本二次元风</strong></p><p>融合柔和透光感、戏剧化明暗大反差与细腻手绘色彩，发丝与薄纱呈现半透明光晕，适合奇幻/童话氛围。</p><p><strong>触发词/提示：</strong>translucent</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#14 通透光感绘本二次元风",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #14】通透光感绘本二次元风\n效果：融合柔和透光感、戏剧化明暗大反差与细腻手绘色彩，发丝与薄纱呈现半透明光晕，适合奇幻/童话氛围。\n触发词/提示：translucent\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

@@ -1,0 +1,994 @@
+{
+  "file": "3d渲染2d\\02_画师风格\\96y0ttea-krea-2-base-epoch-10.safetensors",
+  "modified": 1797131073608.34,
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\96y0ttea-krea-2-base-epoch-10.safetensors"
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/68b2119f-807b-42a5-b77a-7a7d85a20ce7/original=true/149005831.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005831",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 526459585,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,This digital drawing depicts a young woman with light blonde hair and fair skin, partially covered by a white hooded jacket. Her eyes are closed, and her expression is calm and serene. She has orange-tipped hair, which is visible at the sides of her face. Her hands are raised, with fingers gently touching the hood of her jacket, which is slightly open at the front. The jacket is oversized and has a loose, relaxed fit, with subtle pink and blue highlights adding a gentle, pastel-like effect to the white fabric. The background is minimalistic, consisting of a simple white space with a blue shadow cast to the right of the woman, adding a sense of depth. The overall style of the drawing is soft and somewhat abstract, with loose, sketch-like lines and a gentle, pastel color palette. The woman's posture and the gentle, relaxed lines of the drawing convey a sense of quiet and tranquility.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3097b6dc-58e8-411b-b2ab-4852d3da8e58/original=true/149005820.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005820",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 2879575741,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,This semi-realistic anime painting depicts a young woman with a short black bob and deep red eyes crouching beside an old white oven. She rests her right index finger lightly against her lips and looks up at the viewer with a quietly curious expression. Her black French maid dress has puffed white sleeves, a frilled headpiece, and a rumpled apron that pools over one knee. A dish towel hangs from a black rail on the left, and a rain-streaked window gives the dim kitchen a muted green cast. A warm light above the stove picks out the edge of her cheek and leaves a small amber reflection on the oven handle. Keep her near eye and fingertips sharply painted. Use broad, overlapping strokes on the cabinets, short dry-brush marks on the apron folds, and soft vertical strokes where the window light dissolves into the background.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/70d2e935-c089-42a2-ba8d-214bbf9baad7/original=true/149005835.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005835",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 1839531818,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,Digital painting of a pale-skinned, androgynous figure with short, pinkish-white hair and red eyes, sitting on a wooden staircase. The figure wears a black suit with a white shirt, and black shoes, with one hand resting on their chin and the other on their knee. A white, winged angelic halo is partially visible above their head. The background is an abstract mix of dark and light colors, with red and black brushstrokes. The figure's expression is pensive, and the painting style is semi-realistic with a focus on bold, contrasting colors and textures. The figure's right leg is crossed over the left, and their black suit is slightly wrinkled. The overall mood is mysterious and introspective.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e5219177-89b8-4ee6-89da-f470e0f2c1ed/original=true/149005819.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005819",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 2175343647,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,This digital artwork depicts a young woman with short black hair and red eyes, dressed in a traditional black and white French maid outfit. She is crouching in a dimly lit kitchen, with her right index finger touching her lips in a thoughtful or slightly curious gesture. The kitchen background is blurred, featuring a white oven with a black handle on the right and a white towel hanging from a black bar on the left. The woman's outfit includes a white frilled headpiece, a black dress with white sleeves, and a white apron. Her skin is light, and she has a small, delicate nose and slightly parted red lips. The lighting is soft and green-tinted, creating a moody, almost nostalgic atmosphere. The overall style of the artwork is semi-realistic with a slightly blurred and warm-toned color palette, emphasizing the character's enigmatic expression and the subtle, everyday setting.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ba9c7580-1e3b-4880-aad2-31d5838e32b9/original=true/149005838.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005838",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 864862946,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,Digital artwork of a young woman with short, blonde hair and fair skin, sipping from a pink Coca-Cola can with a white logo. She wears a red turtleneck and a colorful, oversized, rainbow-patterned sweater with purple, yellow, and blue accents. Her expression is calm and slightly curious, with light pink lips and subtle makeup. The background is a soft, pastel blend of blue, pink, and green, adding a dreamy, surreal atmosphere. The image uses a watercolor-like, painterly style with loose, fluid brushstrokes and a gentle, pastel color palette. The woman is positioned slightly to the right, holding the can in her right hand.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4af32ff0-c94f-4fad-aaa9-f8719daec73e/original=true/149005808.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005808",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 1551578455,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,Digital artwork of a young woman with short, dark blue-black hair, partially illuminated by a blue light. She wears a dark blue pinstriped suit jacket over a white shirt, with the jacket slightly open. Her face is turned to the side, with dark, shadowed eyes and a subtle, confident smile. The background is a solid, vibrant blue, creating a moody, nocturnal atmosphere. The artist uses bold, dynamic brush strokes and a high-contrast color palette, emphasizing the blue light and dark shadows. The woman's posture is slightly angled, with her right arm raised, adding a sense of movement. The overall style is modern and slightly abstract, with a focus on dramatic lighting and color",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/372816fe-4885-48c4-a26c-ff3cc5dd84b3/original=true/149005805.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005805",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 225056689,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,Digital painting of a white-haired, pale-skinned person with a delicate, almost ethereal appearance. They are seated on a wooden chair, wearing a white, high-neck shirt with long sleeves, and a dark, loose-fitting jacket that partially covers their arms. The person is holding a lit cigarette in their right hand, with blue and white smoke curling upwards. Their head is slightly bowed, and their face is partially obscured by their hair. In front of them, on a small wooden table, is a white vase containing blue and white flowers. The background is a dark, almost black, gradient that contrasts with the bright white and blue elements in the foreground. The overall style is semi-realistic with a soft, almost watercolor-like texture, emphasizing the serene and melancholic mood. The composition and color palette create a sense of quiet introspection.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3df25fa6-8606-40d6-a314-b2f85e392438/original=true/149005814.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005814",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 2169514174,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,A painterly anime portrait of a woman with a cropped black bob, silver ear cuffs, and a dark green suit jacket asleep against the window of an almost empty city bus. Her forehead rests on the glass, her loose red tie is tucked beneath her chin, and one hand still holds a folded convenience-store receipt. Frame her from the opposite seat with a blurred mustard-yellow handrail cutting through the foreground. Outside, gray apartment blocks give way to sunlit gaps between buildings. A narrow stripe of amber light crosses one closed eyelid and warms the creases in her sleeve. Her reflection overlaps the passing rooftops, its edges breaking into loose strokes of blue and ochre. Keep the lashes, ear cuffs, and fingertips precise, with soft brushwork in the window and gentle film grain through the cool shadows.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/303e117d-1570-4427-a4a9-0832379dd3ae/original=true/149005809.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005809",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 78367101,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,Digital anime-style artwork of a young woman with long, dark blue hair tied with a white ribbon, sitting in a dimly lit, circular space. She has fair skin with freckles and large, purple eyes looking slightly to the side. She is wearing a green kimono with a red hakama. A bright, yellow-green light source from the bottom left casts dramatic shadows across her face and body. The background is dark and blurred, emphasizing her figure. The overall style is semi-realistic with a focus on light and shadow to create a moody, introspective atmosphere.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c34e9cc5-debf-4299-94fa-61921820aee0/original=true/149005815.jpeg",
+      "civitaiUrl": "https://civitai.com/images/149005815",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 795952787,
+      "positive": "<lora:training_2137066-20261114153746708-th3e:1>,A painterly anime illustration of Rei Ayanami sitting on the edge of a flooded NERV maintenance gantry after an Angel attack. She has pulled off one glove and is wringing water from it, her pale blue hair stuck to her cheek. Frame her from knee height, close enough to catch her tired red eyes. Behind her, Unit-00’s orange shoulder armor rises out of the hangar water, half lost in steam. A red emergency beacon sweeps across the underside of the gantry and reflects onto her white plugsuit, while a cold inspection lamp picks out her fingers and the droplets falling between them. Keep her face and hands clearly defined. Paint the steel girders in broad slate-blue strokes and let the distant warning lights soften into hazy red marks. Add fine grain to the shadows.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "450d47636f9e",
+          "name": "training_2137066-20261114153746708-th3e",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    }
+  ],
+  "raw": {
+    "metadata": {
+      "ss_full_fp16": "False",
+      "ss_output_name": "training_2137066-20261114153746708-th3e",
+      "ss_epoch": "1",
+      "ss_cache_latents": "False",
+      "ss_sd_model_name": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+      "notes": "Epoch 1 training via Civitai Spine Controller",
+      "ss_network_alpha": "32",
+      "ss_mixed_precision": "bf16",
+      "ss_gradient_accumulation_steps": "1",
+      "ss_gradient_checkpointing": "True",
+      "ss_noise_offset": "0",
+      "modelspec.date": "2026-11-14T15:37:50",
+      "ss_max_train_steps": "2000",
+      "ss_num_reg_images": "0",
+      "ss_steps": "2000",
+      "ss_network_module": "networks.lora",
+      "sshs_legacy_hash": "96c56229",
+      "ss_learning_rate": "0.0001",
+      "ss_lowram": "False",
+      "modelspec.title": "",
+      "ss_unet_lr": "0.0001",
+      "ss_num_train_images": "89",
+      "civitai_gpu_architecture": "ada",
+      "ss_num_batches_per_epoch": "89",
+      "ss_text_encoder_lr": "0",
+      "ss_batch_size": "1",
+      "modelspec.resolution": "1024x1024",
+      "ss_tag_frequency": {
+        "1_": {
+          "": 1
+        }
+      },
+      "name": "epoch_1",
+      "ss_optimizer": "bitsandbytes.optim.adamw.AdamW8bit(weight_decay=0.0001)",
+      "training_info": {
+        "step": 2000,
+        "epoch": 7
+      },
+      "ss_base_model_version": "krea2",
+      "software": {
+        "name": "ai-toolkit",
+        "repo": "https://github.com/ostris/ai-toolkit",
+        "version": "0.13.42"
+      },
+      "ss_v2": "False",
+      "ss_num_epochs": "10",
+      "ss_lr_scheduler": "constant",
+      "ss_caption_dropout_rate": "0.05",
+      "modelspec.implementation": "diffusers",
+      "format": "pt",
+      "sshs_model_hash": "450d47636f9e5e31b45d5a4348143260aa4cb7f6c3a71502da9ef204da9df331",
+      "version": "1.0",
+      "ss_network_dim": "32",
+      "ss_max_grad_norm": "1",
+      "modelspec.sai_model_spec": "1.0.0",
+      "modelspec.architecture": "krea2/lora",
+      "civitai_gpu_vram_gb": "24",
+      "ss_dataset_dirs": {
+        "dataset": {
+          "n_repeats": 1,
+          "img_count": 89
+        }
+      },
+      "_sha256": "0b56a572cd2fadaddc1331475495fc58fc93d5292fa05f8bb8a5ce551beebe4e"
+    },
+    "civitai": {
+      "id": 3470964,
+      "modelId": 1031927,
+      "name": "krea",
+      "nsfwLevel": 1,
+      "createdAt": "2026-11-14T18:40:12.044Z",
+      "updatedAt": "2026-11-14T19:10:59.204Z",
+      "status": "Published",
+      "publishedAt": "2026-11-14T19:09:32.815Z",
+      "trainedWords": [],
+      "trainingStatus": null,
+      "trainingDetails": null,
+      "baseModel": "Krea 2 Turbo",
+      "baseModelType": "Standard",
+      "description": null,
+      "uploadType": "Created",
+      "usageControl": "Download",
+      "licensingFee": 1,
+      "licensingFeeType": "PerImageBuzz",
+      "paidAccess": null,
+      "air": "urn:air:krea2:lora:civitai:1031927@3470964",
+      "stats": {
+        "downloadCount": 1298,
+        "thumbsUpCount": 115
+      },
+      "model": {
+        "name": "96yottea | Style LoRa",
+        "type": "LORA",
+        "nsfw": false,
+        "poi": false
+      },
+      "files": [
+        {
+          "id": 3375169,
+          "sizeKB": 223231.4140625,
+          "name": "96y0ttea-krea-2-base-epoch-10.safetensors",
+          "overrideName": null,
+          "type": "Model",
+          "pickleScanResult": "Success",
+          "pickleScanMessage": null,
+          "virusScanResult": "Success",
+          "virusScanMessage": null,
+          "scannedAt": "2026-11-14T18:40:43.473Z",
+          "metadata": {
+            "format": "SafeTensor",
+            "fp": "bf16"
+          },
+          "hashes": {
+            "AutoV1": "E73FAC5F",
+            "AutoV2": "0B56A572CD",
+            "SHA256": "0B56A572CD2FADADDC1331475495FC58FC93D5292FA05F8BB8A5CE551BEEBE4E",
+            "CRC32": "8320CCAD",
+            "BLAKE3": "5746D69F02D65C2CE38F875DF8A0F82706F9EFBF34EABB0247724DCB030CF3E0",
+            "AutoV3": "450D47636F9E",
+            "SHA256_12": "0B56A572CD2F"
+          },
+          "primary": true,
+          "downloadUrl": "https://civitai.com/api/download/models/3470964?fileId=3375169"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/68b2119f-807b-42a5-b77a-7a7d85a20ce7/original=true/149005831.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UePGQ@~Uk=x]xtNGxuRkxtbbxaM}x^WVe-jZ",
+          "type": "image",
+          "metadata": {
+            "hash": "UePGQ@~Uk=x]xtNGxuRkxtbbxaM}x^WVe-jZ",
+            "size": 2238668,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 526459585,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,This digital drawing depicts a young woman with light blonde hair and fair skin, partially covered by a white hooded jacket. Her eyes are closed, and her expression is calm and serene. She has orange-tipped hair, which is visible at the sides of her face. Her hands are raised, with fingers gently touching the hood of her jacket, which is slightly open at the front. The jacket is oversized and has a loose, relaxed fit, with subtle pink and blue highlights adding a gentle, pastel-like effect to the white fabric. The background is minimalistic, consisting of a simple white space with a blue shadow cast to the right of the woman, adding a sense of depth. The overall style of the drawing is soft and somewhat abstract, with loose, sketch-like lines and a gentle, pastel color palette. The woman's posture and the gentle, relaxed lines of the drawing convey a sense of quiet and tranquility.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3097b6dc-58e8-411b-b2ab-4852d3da8e58/original=true/149005820.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UC8zx#pIx[j]~otl%LR+%ftl-oNa%LX9xaNa",
+          "type": "image",
+          "metadata": {
+            "hash": "UC8zx#pIx[j]~otl%LR+%ftl-oNa%LX9xaNa",
+            "size": 2128209,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 2879575741,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,This semi-realistic anime painting depicts a young woman with a short black bob and deep red eyes crouching beside an old white oven. She rests her right index finger lightly against her lips and looks up at the viewer with a quietly curious expression. Her black French maid dress has puffed white sleeves, a frilled headpiece, and a rumpled apron that pools over one knee. A dish towel hangs from a black rail on the left, and a rain-streaked window gives the dim kitchen a muted green cast. A warm light above the stove picks out the edge of her cheek and leaves a small amber reflection on the oven handle. Keep her near eye and fingertips sharply painted. Use broad, overlapping strokes on the cabinets, short dry-brush marks on the apron folds, and soft vertical strokes where the window light dissolves into the background.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/70d2e935-c089-42a2-ba8d-214bbf9baad7/original=true/149005835.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UOC=#i4n%ME2~CD%kVIp-pR*Ips.S#kVNGo1",
+          "type": "image",
+          "metadata": {
+            "hash": "UOC=#i4n%ME2~CD%kVIp-pR*Ips.S#kVNGo1",
+            "size": 2095511,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 1839531818,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,Digital painting of a pale-skinned, androgynous figure with short, pinkish-white hair and red eyes, sitting on a wooden staircase. The figure wears a black suit with a white shirt, and black shoes, with one hand resting on their chin and the other on their knee. A white, winged angelic halo is partially visible above their head. The background is an abstract mix of dark and light colors, with red and black brushstrokes. The figure's expression is pensive, and the painting style is semi-realistic with a focus on bold, contrasting colors and textures. The figure's right leg is crossed over the left, and their black suit is slightly wrinkled. The overall mood is mysterious and introspective.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e5219177-89b8-4ee6-89da-f470e0f2c1ed/original=true/149005819.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "U6BWYa={cCR+_JMyx[-.D*MzD+E2V[RRjFM|",
+          "type": "image",
+          "metadata": {
+            "hash": "U6BWYa={cCR+_JMyx[-.D*MzD+E2V[RRjFM|",
+            "size": 2201543,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 2175343647,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,This digital artwork depicts a young woman with short black hair and red eyes, dressed in a traditional black and white French maid outfit. She is crouching in a dimly lit kitchen, with her right index finger touching her lips in a thoughtful or slightly curious gesture. The kitchen background is blurred, featuring a white oven with a black handle on the right and a white towel hanging from a black bar on the left. The woman's outfit includes a white frilled headpiece, a black dress with white sleeves, and a white apron. Her skin is light, and she has a small, delicate nose and slightly parted red lips. The lighting is soft and green-tinted, creating a moody, almost nostalgic atmosphere. The overall style of the artwork is semi-realistic with a slightly blurred and warm-toned color palette, emphasizing the character's enigmatic expression and the subtle, everyday setting.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ba9c7580-1e3b-4880-aad2-31d5838e32b9/original=true/149005838.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UXN+k$RGg$-Xl-V}BAo{7eavxCRlwIkEVvbq",
+          "type": "image",
+          "metadata": {
+            "hash": "UXN+k$RGg$-Xl-V}BAo{7eavxCRlwIkEVvbq",
+            "size": 2475788,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 864862946,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,Digital artwork of a young woman with short, blonde hair and fair skin, sipping from a pink Coca-Cola can with a white logo. She wears a red turtleneck and a colorful, oversized, rainbow-patterned sweater with purple, yellow, and blue accents. Her expression is calm and slightly curious, with light pink lips and subtle makeup. The background is a soft, pastel blend of blue, pink, and green, adding a dreamy, surreal atmosphere. The image uses a watercolor-like, painterly style with loose, fluid brushstrokes and a gentle, pastel color palette. The woman is positioned slightly to the right, holding the can in her right hand.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4af32ff0-c94f-4fad-aaa9-f8719daec73e/original=true/149005808.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UJ3]8YW[Njo,o,axa}bKNCj_xeW[axaboJj]",
+          "type": "image",
+          "metadata": {
+            "hash": "UJ3]8YW[Njo,o,axa}bKNCj_xeW[axaboJj]",
+            "size": 2026408,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 1551578455,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,Digital artwork of a young woman with short, dark blue-black hair, partially illuminated by a blue light. She wears a dark blue pinstriped suit jacket over a white shirt, with the jacket slightly open. Her face is turned to the side, with dark, shadowed eyes and a subtle, confident smile. The background is a solid, vibrant blue, creating a moody, nocturnal atmosphere. The artist uses bold, dynamic brush strokes and a high-contrast color palette, emphasizing the blue light and dark shadows. The woman's posture is slightly angled, with her right arm raised, adding a sense of movement. The overall style is modern and slightly abstract, with a focus on dramatic lighting and color",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/372816fe-4885-48c4-a26c-ff3cc5dd84b3/original=true/149005805.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UFF5~$NI00~q9F9EM_-;D$ogNMxsXT~qn~9F",
+          "type": "image",
+          "metadata": {
+            "hash": "UFF5~$NI00~q9F9EM_-;D$ogNMxsXT~qn~9F",
+            "size": 2239144,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 225056689,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,Digital painting of a white-haired, pale-skinned person with a delicate, almost ethereal appearance. They are seated on a wooden chair, wearing a white, high-neck shirt with long sleeves, and a dark, loose-fitting jacket that partially covers their arms. The person is holding a lit cigarette in their right hand, with blue and white smoke curling upwards. Their head is slightly bowed, and their face is partially obscured by their hair. In front of them, on a small wooden table, is a white vase containing blue and white flowers. The background is a dark, almost black, gradient that contrasts with the bright white and blue elements in the foreground. The overall style is semi-realistic with a soft, almost watercolor-like texture, emphasizing the serene and melancholic mood. The composition and color palette create a sense of quiet introspection.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3df25fa6-8606-40d6-a314-b2f85e392438/original=true/149005814.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UJBD1oD%S5%M~WIUj]%Mx]Ion$xut6D*f6kC",
+          "type": "image",
+          "metadata": {
+            "hash": "UJBD1oD%S5%M~WIUj]%Mx]Ion$xut6D*f6kC",
+            "size": 2158765,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 2169514174,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,A painterly anime portrait of a woman with a cropped black bob, silver ear cuffs, and a dark green suit jacket asleep against the window of an almost empty city bus. Her forehead rests on the glass, her loose red tie is tucked beneath her chin, and one hand still holds a folded convenience-store receipt. Frame her from the opposite seat with a blurred mustard-yellow handrail cutting through the foreground. Outside, gray apartment blocks give way to sunlit gaps between buildings. A narrow stripe of amber light crosses one closed eyelid and warms the creases in her sleeve. Her reflection overlaps the passing rooftops, its edges breaking into loose strokes of blue and ochre. Keep the lashes, ear cuffs, and fingertips precise, with soft brushwork in the window and gentle film grain through the cool shadows.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/303e117d-1570-4427-a4a9-0832379dd3ae/original=true/149005809.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UWDloo_Ik+#p0PDmVaI:-UtPS{xWOAobxGof",
+          "type": "image",
+          "metadata": {
+            "hash": "UWDloo_Ik+#p0PDmVaI:-UtPS{xWOAobxGof",
+            "size": 1978480,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 78367101,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,Digital anime-style artwork of a young woman with long, dark blue hair tied with a white ribbon, sitting in a dimly lit, circular space. She has fair skin with freckles and large, purple eyes looking slightly to the side. She is wearing a green kimono with a red hakama. A bright, yellow-green light source from the bottom left casts dramatic shadows across her face and body. The background is dark and blurred, emphasizing her figure. The overall style is semi-realistic with a focus on light and shadow to create a moody, introspective atmosphere.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c34e9cc5-debf-4299-94fa-61921820aee0/original=true/149005815.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "U3BD8D0056zTU]aHY8+}00-A-pnh54RP=|O9",
+          "type": "image",
+          "metadata": {
+            "hash": "U3BD8D0056zTU]aHY8+}00-A-pnh54RP=|O9",
+            "size": 2462424,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 795952787,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:training_2137066-20261114153746708-th3e": "450d47636f9e"
+            },
+            "height": 1536,
+            "prompt": "<lora:training_2137066-20261114153746708-th3e:1>,A painterly anime illustration of Rei Ayanami sitting on the edge of a flooded NERV maintenance gantry after an Angel attack. She has pulled off one glove and is wringing water from it, her pale blue hair stuck to her cheek. Frame her from knee height, close enough to catch her tired red eyes. Behind her, Unit-00’s orange shoulder armor rises out of the hangar water, half lost in steam. A red emergency beacon sweeps across the underside of the gantry and reflects onto her white plugsuit, while a cold inspection lamp picks out her fingers and the droplets falling between them. Keep her face and hands clearly defined. Paint the steel girders in broad slate-blue strokes and let the distant warning lights soften into hazy red marks. Add fine grain to the shadows.",
+            "Version": "neo-2.31",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "450d47636f9e",
+                "name": "training_2137066-20261114153746708-th3e",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        }
+      ],
+      "downloadUrl": "https://civitai.com/api/download/models/3470964",
+      "_sha256": "0b56a572cd2fadaddc1331475495fc58fc93d5292fa05f8bb8a5ce551beebe4e",
+      "_civitai_api": "https://civitai.com/api/v1/model-versions/by-hash/0b56a572cd2fadaddc1331475495fc58fc93d5292fa05f8bb8a5ce551beebe4e"
+    }
+  },
+  "baseModelFile": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+  "trainedWords": [
+    {
+      "word": "",
+      "count": 1,
+      "metadata": true
+    }
+  ],
+  "sha256": "0b56a572cd2fadaddc1331475495fc58fc93d5292fa05f8bb8a5ce551beebe4e",
+  "name": "96yottea | Style LoRa - krea",
+  "type": "LORA",
+  "baseModel": "Krea 2 Turbo",
+  "links": [
+    "https://civitai.com/models/1031927?modelVersionId=3470964",
+    "https://civitai.com/api/v1/model-versions/by-hash/0b56a572cd2fadaddc1331475495fc58fc93d5292fa05f8bb8a5ce551beebe4e"
+  ],
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\96y0ttea-krea-2-base-epoch-10.safetensors",
+  "hasInfoFile": true,
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "userNote": "【02_画师风格 · #01】画师 96yottea 风格迁移\n效果：干净锐利的日系轻厚涂/半写实插画风，柔和粉彩色调（浅粉、浅蓝高光），人物神态静谧细腻，适合清新氛围人像。\n触发词/提示：无强制触发词（自然语言描述驱动）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

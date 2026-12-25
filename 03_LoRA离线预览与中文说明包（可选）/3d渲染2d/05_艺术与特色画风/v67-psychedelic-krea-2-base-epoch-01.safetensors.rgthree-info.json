@@ -1,0 +1,43 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\v67-psychedelic-krea-2-base-epoch-01.safetensors",
+  "modified": 1797075487870.3962,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\v67-psychedelic-krea-2-base-epoch-01.safetensors",
+  "hasInfoFile": true,
+  "name": "V67 系列超现实迷幻艺术风 [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3049645?modelVersionId=3469844"
+  ],
+  "trainedWords": [
+    {
+      "word": "fractal",
+      "user": true
+    },
+    {
+      "word": "kaleidoscopic",
+      "user": true
+    },
+    {
+      "word": "neon",
+      "user": true
+    },
+    {
+      "word": "surreal",
+      "user": true
+    },
+    {
+      "word": "psychedelic",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #27】V67 系列超现实迷幻艺术风\n效果：高饱和霓虹撞色、万花筒分形花纹、液态光晕与超现实视觉张力，适合海报、概念视觉与实验性画面。\n触发词/提示：psychedelic, surreal, neon, kaleidoscopic, fractal\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\v67-psychedelic-krea-2-base-epoch-01.safetensors"
+    }
+  ]
+}

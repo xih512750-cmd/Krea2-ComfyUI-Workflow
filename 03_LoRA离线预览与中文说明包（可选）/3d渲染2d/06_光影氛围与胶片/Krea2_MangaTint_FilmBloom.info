@@ -1,0 +1,13 @@
+{
+  "modelId": 2815286,
+  "id": 3175195,
+  "name": "漫色调 + 胶片柔光晕染 (Film Bloom)",
+  "baseModel": "Krea 2 Turbo",
+  "model": {
+    "name": "漫色调 + 胶片柔光晕染 (Film Bloom)",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【06_光影氛围与胶片 · #34】漫色调 + 胶片柔光晕染 (Film Bloom)</strong></p><p>在保持动漫/漫画线稿清晰锐利的同时，叠加复古胶片高光溢出（halation）、暖色调色、轻微漏光与自然胶片颗粒。</p><p><strong>触发词/提示：</strong>无强制触发词（基于 Krea-2-Turbo 训练）</p><p><strong>规格：</strong>`r32`, 224MB, Turbo ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#34 漫色调 + 胶片柔光晕染 (Film Bloom)",
+  "anomalous_custom_notes": "【06_光影氛围与胶片 · #34】漫色调 + 胶片柔光晕染 (Film Bloom)\n效果：在保持动漫/漫画线稿清晰锐利的同时，叠加复古胶片高光溢出（halation）、暖色调色、轻微漏光与自然胶片颗粒。\n触发词/提示：无强制触发词（基于 Krea-2-Turbo 训练）\n规格：`r32`, 224MB, Turbo | 推荐权重：0.2～0.8"
+}

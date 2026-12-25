@@ -1,0 +1,16 @@
+{
+  "modelId": 2744176,
+  "id": 3086495,
+  "name": "现代扁平插画 / 平面动漫风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "现代扁平插画 / 平面动漫风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "ambleton_style"
+  ],
+  "description": "<p><strong>【03_二次元与平涂线稿 · #11】现代扁平插画 / 平面动漫风</strong></p><p>强色块平涂、干净类矢量轮廓线、大幅弱化 3D 体积阴影，呈现现代潮牌、杂志封面与平面插画风格。</p><p><strong>触发词/提示：</strong>无强制触发词（可选 ambleton_style）</p><p><strong>规格：</strong>`r16`, 109MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#11 现代扁平插画 / 平面动漫风",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #11】现代扁平插画 / 平面动漫风\n效果：强色块平涂、干净类矢量轮廓线、大幅弱化 3D 体积阴影，呈现现代潮牌、杂志封面与平面插画风格。\n触发词/提示：无强制触发词（可选 ambleton_style）\n规格：`r16`, 109MB | 推荐权重：0.3～0.95"
+}

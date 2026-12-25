@@ -1,0 +1,20 @@
+{
+  "modelId": 3049645,
+  "id": 3469844,
+  "name": "V67 系列超现实迷幻艺术风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "V67 系列超现实迷幻艺术风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "psychedelic",
+    "surreal",
+    "neon",
+    "kaleidoscopic",
+    "fractal"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #27】V67 系列超现实迷幻艺术风</strong></p><p>高饱和霓虹撞色、万花筒分形花纹、液态光晕与超现实视觉张力，适合海报、概念视觉与实验性画面。</p><p><strong>触发词/提示：</strong>psychedelic, surreal, neon, kaleidoscopic, fractal</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#27 V67 系列超现实迷幻艺术风",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #27】V67 系列超现实迷幻艺术风\n效果：高饱和霓虹撞色、万花筒分形花纹、液态光晕与超现实视觉张力，适合海报、概念视觉与实验性画面。\n触发词/提示：psychedelic, surreal, neon, kaleidoscopic, fractal\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

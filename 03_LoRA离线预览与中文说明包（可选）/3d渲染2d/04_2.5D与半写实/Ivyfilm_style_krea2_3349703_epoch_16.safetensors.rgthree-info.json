@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\04_2.5D与半写实\\Ivyfilm_style_krea2_3349703_epoch_16.safetensors",
+  "modified": 1797146894240.6375,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\04_2.5D与半写实\\Ivyfilm_style_krea2_3349703_epoch_16.safetensors",
+  "hasInfoFile": true,
+  "name": "电影质感半写实 2.5D 风 (v2.0 写实肤质) [04_2.5D与半写实]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2940797?modelVersionId=3357167"
+  ],
+  "trainedWords": [
+    {
+      "word": "IvyFilmStyle",
+      "user": true
+    }
+  ],
+  "userNote": "【04_2.5D与半写实 · #16】电影质感半写实 2.5D 风 (v2.0 写实肤质)\n效果：高秩（r64）精修模型：v2.0 重点强化更真实温润的皮肤肌理，同时保留动漫-半写实电影级布光与环境纵深。\n触发词/提示：IvyFilmStyle\n规格：`r64`, 436MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\04_2.5D与半写实\\Ivyfilm_style_krea2_3349703_epoch_16.safetensors"
+    }
+  ]
+}

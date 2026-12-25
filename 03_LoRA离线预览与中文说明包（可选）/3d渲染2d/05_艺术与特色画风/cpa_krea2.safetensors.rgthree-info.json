@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\cpa_krea2.safetensors",
+  "modified": 1797129376136.8967,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\cpa_krea2.safetensors",
+  "hasInfoFile": true,
+  "name": "赛博朋克动漫风 [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/128568?modelVersionId=3465556"
+  ],
+  "trainedWords": [
+    {
+      "word": "cyberpunk anime",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #21】赛博朋克动漫风\n效果：高密度未来赛博都市、霓虹品红/青蓝光效、义体机械结构与硬核科幻动漫涂装质感。\n触发词/提示：cyberpunk anime\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\cpa_krea2.safetensors"
+    }
+  ]
+}

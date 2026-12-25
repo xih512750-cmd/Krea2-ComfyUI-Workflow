@@ -1,0 +1,16 @@
+{
+  "modelId": 729510,
+  "id": 3293186,
+  "name": "Niji 6 精选二次元美学风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "Niji 6 精选二次元美学风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "ArsNijiStyle"
+  ],
+  "description": "<p><strong>【03_二次元与平涂线稿 · #09】Niji 6 精选二次元美学风</strong></p><p>由约 500 张精选 Midjourney Niji 6 插画训练，线条利落、色彩明艳高级，兼具精致二次元审美与高完成度构图。</p><p><strong>触发词/提示：</strong>ArsNijiStyle</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#09 Niji 6 精选二次元美学风",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #09】Niji 6 精选二次元美学风\n效果：由约 500 张精选 Midjourney Niji 6 插画训练，线条利落、色彩明艳高级，兼具精致二次元审美与高完成度构图。\n触发词/提示：ArsNijiStyle\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

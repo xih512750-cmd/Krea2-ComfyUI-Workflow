@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\Miratsu-Chibi-Style-512.safetensors",
+  "modified": 1797660976921.5425,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\Miratsu-Chibi-Style-512.safetensors",
+  "hasInfoFile": true,
+  "name": "蜡笔手绘 Q 版 / 萌系大头风 (みらつ) [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2861884?modelVersionId=3232912"
+  ],
+  "trainedWords": [
+    {
+      "word": "crayon chibi style",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #25】蜡笔手绘 Q 版 / 萌系大头风 (みらつ)\n效果：圆润软萌的 Q 版二头身比例 + 温暖蜡笔手绘线条质感，非常适合表情包、贴纸、吉祥物与立牌周边。\n触发词/提示：crayon chibi style（⚠ 作者标注仅限非商用）\n规格：`r32`, 448MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\Miratsu-Chibi-Style-512.safetensors"
+    }
+  ]
+}

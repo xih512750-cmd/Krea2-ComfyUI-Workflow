@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\03_二次元与平涂线稿\\anime-sketch-style-krea-krea-2-base-epoch-11.safetensors",
+  "modified": 1797170402715.7673,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\anime-sketch-style-krea-krea-2-base-epoch-11.safetensors",
+  "hasInfoFile": true,
+  "name": "精细动漫/漫画草图线稿风 [03_二次元与平涂线稿]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3018168?modelVersionId=3426515"
+  ],
+  "trainedWords": [
+    {
+      "word": "manga_sketch",
+      "user": true
+    }
+  ],
+  "userNote": "【03_二次元与平涂线稿 · #08】精细动漫/漫画草图线稿风\n效果：保留铅笔/针管笔手绘草图笔触与精细排线质感，弱化厚重上色，适合黑白或淡彩速写、设定稿与分镜效果。\n触发词/提示：manga_sketch\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\anime-sketch-style-krea-krea-2-base-epoch-11.safetensors"
+    }
+  ]
+}

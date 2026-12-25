@@ -1,0 +1,13 @@
+{
+  "modelId": 2939732,
+  "id": 3328108,
+  "name": "伤感泪光 / 黄昏忧郁情绪氛围",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "伤感泪光 / 黄昏忧郁情绪氛围",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【06_光影氛围与胶片 · #30】伤感泪光 / 黄昏忧郁情绪氛围</strong></p><p>强化含泪晶莹双眸、克制悲伤神态与黄昏琥珀暗调光影，极适合情绪特写、侧脸窗边与文艺叙事镜头。</p><p><strong>触发词/提示：</strong>无强制触发词（配合 glassy eyes, quiet grief, dusk）</p><p><strong>规格：</strong>`r32`, 224MB ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#30 伤感泪光 / 黄昏忧郁情绪氛围",
+  "anomalous_custom_notes": "【06_光影氛围与胶片 · #30】伤感泪光 / 黄昏忧郁情绪氛围\n效果：强化含泪晶莹双眸、克制悲伤神态与黄昏琥珀暗调光影，极适合情绪特写、侧脸窗边与文艺叙事镜头。\n触发词/提示：无强制触发词（配合 glassy eyes, quiet grief, dusk）\n规格：`r32`, 224MB | 推荐权重：0.2～0.8"
+}

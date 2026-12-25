@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\08_功能与工具\\krea2_face_slider.safetensors",
+  "modified": 1797523685743.3564,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\08_功能与工具\\krea2_face_slider.safetensors",
+  "hasInfoFile": true,
+  "name": "面部表情与五官控制滑块 (Face Slider) [08_功能与工具]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": -1.0,
+  "strengthMax": 1.0,
+  "links": [
+    "https://civitai.com/models/2937585?modelVersionId=3325490"
+  ],
+  "userNote": "【08_功能与工具 · #47】面部表情与五官控制滑块 (Face Slider)\n效果：轻量级面部微调滑块：通过正负权重平滑调节眼部神采、嘴型、笑容弧度与面部神态张力，无需改提示词即可微调。\n触发词/提示：无需触发词，直接通过正负权重连续微调\n规格：`r4`, 27MB | 推荐权重：-1.0～1.0",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\08_功能与工具\\krea2_face_slider.safetensors"
+    }
+  ]
+}

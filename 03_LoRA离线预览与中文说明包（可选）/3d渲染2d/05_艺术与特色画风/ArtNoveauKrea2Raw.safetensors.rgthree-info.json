@@ -1,0 +1,31 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\ArtNoveauKrea2Raw.safetensors",
+  "modified": 1797168748270.6152,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\ArtNoveauKrea2Raw.safetensors",
+  "hasInfoFile": true,
+  "name": "新艺术运动（穆夏风）装饰插画 [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/562604?modelVersionId=3258955"
+  ],
+  "trainedWords": [
+    {
+      "word": "art nouveau",
+      "user": true
+    },
+    {
+      "word": "ArsMJStyle",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #20】新艺术运动（穆夏风）装饰插画\n效果：复古装饰边框、蜿蜒藤蔓花卉曲线、低饱和鎏金与典雅配色，极适合塔罗牌、复古海报与古典人物肖像。\n触发词/提示：ArsMJStyle, art nouveau\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\ArtNoveauKrea2Raw.safetensors"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\WatercolorInksKrea2Raw.safetensors",
+  "modified": 1797168739738.3508,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\WatercolorInksKrea2Raw.safetensors",
+  "hasInfoFile": true,
+  "name": "古典欧式钢笔淡彩水墨风 [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2872096?modelVersionId=3245097"
+  ],
+  "trainedWords": [
+    {
+      "word": "WatercolorInks",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #29】古典欧式钢笔淡彩水墨风\n效果：偏向欧洲古典奇幻插画：细腻钢笔排线（ink hatching）、湿画法水彩晕散与柔和低饱和复古粉彩色调。\n触发词/提示：WatercolorInks\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\WatercolorInksKrea2Raw.safetensors"
+    }
+  ]
+}

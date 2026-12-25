@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\06_光影氛围与胶片\\LuminaNoir_Krea_2_v1.safetensors",
+  "modified": 1797181073260.686,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\LuminaNoir_Krea_2_v1.safetensors",
+  "hasInfoFile": true,
+  "name": "光影黑色电影奇幻动漫风 (LuminaNoir) [06_光影氛围与胶片]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/2972785?modelVersionId=3368986"
+  ],
+  "trainedWords": [
+    {
+      "word": "LuminaNoir",
+      "user": true
+    }
+  ],
+  "userNote": "【06_光影氛围与胶片 · #35】光影黑色电影奇幻动漫风 (LuminaNoir)\n效果：强烈高反差 Noir 暗黑美学：深邃黑影中穿透一束强光或发光元素，融合幻想二次元与黑色电影神秘氛围。\n触发词/提示：无强制触发词（可加 LuminaNoir）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\LuminaNoir_Krea_2_v1.safetensors"
+    }
+  ]
+}

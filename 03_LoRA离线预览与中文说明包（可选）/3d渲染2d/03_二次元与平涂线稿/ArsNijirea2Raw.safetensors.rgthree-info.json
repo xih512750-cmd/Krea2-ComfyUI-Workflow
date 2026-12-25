@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\03_二次元与平涂线稿\\ArsNijirea2Raw.safetensors",
+  "modified": 1797180805092.6921,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\ArsNijirea2Raw.safetensors",
+  "hasInfoFile": true,
+  "name": "Niji 6 精选二次元美学风 [03_二次元与平涂线稿]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/729510?modelVersionId=3293186"
+  ],
+  "trainedWords": [
+    {
+      "word": "ArsNijiStyle",
+      "user": true
+    }
+  ],
+  "userNote": "【03_二次元与平涂线稿 · #09】Niji 6 精选二次元美学风\n效果：由约 500 张精选 Midjourney Niji 6 插画训练，线条利落、色彩明艳高级，兼具精致二次元审美与高完成度构图。\n触发词/提示：ArsNijiStyle\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\ArsNijirea2Raw.safetensors"
+    }
+  ]
+}

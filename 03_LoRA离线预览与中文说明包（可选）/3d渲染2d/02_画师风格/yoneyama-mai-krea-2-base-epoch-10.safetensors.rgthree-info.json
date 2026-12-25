@@ -1,0 +1,4741 @@
+{
+  "file": "3d渲染2d\\02_画师风格\\yoneyama-mai-krea-2-base-epoch-10.safetensors",
+  "modified": 1797129369083.3223,
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\yoneyama-mai-krea-2-base-epoch-10.safetensors"
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cab77612-a206-4ffd-84d0-ac6b98263a8a/original=true/150726321.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726321",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 3615672529,
+      "positive": "<lora:Yoneyama_Mai:1>,Create a surreal experimental anime fashion illustration of a mysterious girl suspended upside down in an endless black liquid void, wearing an oversized midnight-blue technical jacket, sculptural futuristic headphones, iridescent accessories and layered avant-garde streetwear. Her enormous luminous aqua-green eyes look directly at the viewer through a circular whirlpool of liquid chrome and translucent blue glass. Compose the image with extreme close-up perspective, dramatic foreshortening and unexpected cropping, placing her face near the lower-left corner while immense fluid ribbons sweep diagonally across the frame. Thick reflective mercury-blue liquid spirals around her body, interrupted by tiny holographic butterflies, delicate golden botanical ornaments and intricate fluorescent hand-drawn symbols. Build a carefully controlled complementary palette of deep ultramarine and molten amber-gold, enriched with electric cyan highlights and tiny violet reflections. Render the liquid with physically convincing reflective surfaces, liquid refraction, colorful thin-film interference, stretching highlights and suspended droplets, while the character remains unmistakably hand-drawn anime illustration with exquisitely detailed eyes and confident expressive contours. Add intense analog film grain, chromatic aberration, prismatic color separation, subtle halftone screening, soft lens bloom and delicate optical distortions near the edges. The composition feels hypnotic, luxurious and strangely melancholic, like an experimental anime fashion editorial submerged in liquid light.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3be549a3-37fd-4fd5-8a20-3366956f5768/original=true/150726311.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726311",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 3212436491,
+      "positive": "<lora:Yoneyama_Mai:1>,A surreal fashion-editorial photograph of a beautifully illustrated anime girl standing inside a real abandoned Victorian greenhouse overtaken by lush tropical vegetation. The entire greenhouse is photorealistic: aged iron framework, dusty broken glass, water-covered tiles, giant monstera leaves, translucent hanging plants, condensation droplets and dramatic shafts of late-afternoon sunlight. The anime girl has long white-blonde hair tied with thin green ribbons, luminous jade eyes and a thoughtful expression. Her outfit combines modern Japanese streetwear with botanical couture: an oversized pale linen shirt, dark forest-green technical corset, asymmetric skirt, transparent rainproof sleeves, intricate botanical embroidery and leather platform shoes. Frame her through enormous out-of-focus leaves in the immediate foreground, using a striking circular composition that draws the eye toward her face. The camera is positioned slightly below her eye level, making the glass roof tower dramatically behind her. Use a restrained harmony of emerald, desaturated mint, champagne ivory and muted terracotta, with warm sunlight creating delicate complementary highlights. Keep the anime character elegantly illustrated with delicate contours while all plants, glass and architecture retain convincing real-world photographic texture. Use a 50mm cinematic lens, shallow depth of field, creamy botanical bokeh, realistic atmospheric mist, soft halation, delicate chromatic aberration and organic 35mm film grain. Luxurious, mysterious and beautifully dreamlike.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e0107e42-15cb-4e28-8e13-de218b26e68f/original=true/150726295.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726295",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 55197307,
+      "positive": "<lora:Yoneyama_Mai:1>,Create a wildly imaginative high-end anime editorial portrait of a playful girl with voluminous chestnut hair, enormous expressive sapphire-blue eyes and scattered freckles, caught in a dynamic twisting pose as if falling through a shattered digital dream. Dress her in an extravagant fusion of Y2K streetwear, translucent club fashion and experimental idol couture: iridescent ruffled sleeves, a cropped holographic jacket, layered pleated fabric, tiny enamel charms, crystal hair clips and oversized graphic accessories. Her hair spirals into complex weightless shapes around her head, mixed with floating black glass fragments, transparent plastic sheets and miniature colorful symbols. Use a luminous opalescent palette of powder lavender, milky white, soft baby pink and icy turquoise, with strategically placed acid-lime highlights. Introduce subtle RGB separation, analog-video ghosting, chromatic edges, fine halftone patterns and shimmering holographic reflections. Compose the portrait with dramatic foreshortening and selective focus, preserving exquisite detail in the eyes and delicate skin while the outer composition breaks into abstract graphic movement. Combine clean cel-shaded shapes with painterly pastel transitions and intricate reflective materials. The atmosphere is dreamy, futuristic, youthful and slightly surreal, like a luxury Japanese fashion illustration from an alternate digital universe.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e91c8096-a42f-4507-a74b-1a70050c2a81/original=true/150726293.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726293",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 1668480798,
+      "positive": "<lora:Yoneyama_Mai:1>,Create an extraordinary cinematic anime illustration set on a narrow metal balcony overlooking a sprawling futuristic industrial city at night. A mysterious girl with long windswept olive-green hair leans across a rusty railing, wearing an oversized charcoal utility bomber, layered khaki streetwear, a cropped technical vest, silver ear cuffs and worn platform sneakers. Behind her, a relaxed young man in a dark tailored streetwear coat stands beneath an orange streetlamp, while a distant silhouette watches the city. Compose the scene from a dramatic elevated angle, with enormous architectural beams cutting diagonally through the foreground. Below them, thousands of luminous acid-yellow windows, elevated railways, pipes and neon signs dissolve into atmospheric haze. Build a deliberate split-complementary palette of deep petroleum blue, moss green, radioactive chartreuse and glowing peach-orange. Use soft cinematic bloom, beautiful atmospheric perspective, luminous reflections, subtle film grain and delicate color bleeding. Render the characters with confident anime linework, sophisticated facial anatomy and expressive windblown hair, while the environment combines intricate architectural details with simplified painterly masses. The image should feel nostalgic, restless, urban and strangely romantic, like a breathtaking frame from an experimental animated feature.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a035b73c-e36b-48ac-82d6-3b44d06a123b/original=true/150726184.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726184",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 2838460874,
+      "positive": "<lora:Yoneyama_Mai:1>,anime girl in a stylized monochrome fashion outfit with vivid orange harness accents, standing on a bright industrial catwalk or scaffold walkway, full-body fashion shot, white structural background with soft atmospheric haze, black fluttering fragments drifting across the frame, long ribbons and straps caught in the wind, hair lifted naturally by a side breeze, elegant but dynamic pose, soft directional sunlight from above and slightly behind, luminous rim light along the silhouette, gentle bloom in the highlights, clean negative space, editorial composition, photogenic low-angle framing, subtle depth of field, restrained palette of white, charcoal, and saturated orange, refined contrast, slightly overexposed whites, airy cinematic atmosphere, soft lens haze, delicate chromatic aberration only at the brightest edges",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1,
+          "unmatched": true
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d0e9d2a2-bfde-46ec-a0fd-30bc1a12daec/original=true/150726288.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726288",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 2,
+      "seed": 1120044839,
+      "positive": "<lora:Yoneyama_Mai:1>,A breathtaking cinematic anime action illustration of a mint-green-haired girl with enormous feathered wings running through a crowded neon-lit entertainment district at night. Her fashion combines celestial mythology with futuristic streetwear: a cropped black technical tank, layered white utility skirt, asymmetric harness straps, polished silver arm guards, sport-tech accessories and high-fashion platform boots. A small luminous orange identification sticker rests against her cheek. Capture her from a daring low-angle perspective as she leaps over the street, one wing unfolding toward the camera and her loose clothing sweeping behind her. Surround the figure with blurred pedestrians, golden shop signs, dangling lanterns, reflections on wet pavement and streaks of colorful city light. The environment should glow with rich amber, vintage yellow and moss-green illumination, while dark charcoal shadows provide depth and restrained coral highlights add excitement. Use complementary green-red tension softened by a predominantly golden atmosphere. Render with delicate but confident anime contours, refined face and feather details, atmospheric bloom, subtle motion blur and light photographic grain. The composition should feel spontaneous, exhilarating and emotional, combining the glamour of a futuristic fashion editorial with the immersive atmosphere of an animated film.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/48ad613f-a49f-4ca5-a982-4457b9bfd4c5/original=true/150726299.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726299",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 3957803714,
+      "positive": "<lora:Yoneyama_Mai:1>,An unconventional anime editorial illustration featuring two stylish characters standing back-to-back within an abstract white urban environment. The first has short windswept black hair, sharp gray-blue eyes and a confident upward gaze. The second has longer feathered dark hair and a quiet mysterious expression. Their outfits combine avant-garde designer streetwear, technical motorcycle clothing and experimental tactical fashion: oversized structured jackets, asymmetrical cropped layers, graphite utility fabrics, vivid orange harness belts, exposed zippers, reflective panels and sculptural sneakers. Capture them through dramatic low-angle perspective with exaggerated foreground proportions, one character slightly closer to the viewer. Behind them, fragmented architectural forms and torn black shapes explode outward like broken silhouettes, while thin orange ribbons connect their poses. Build a striking high-key palette of porcelain white, ink black, muted blue-gray and saturated tangerine, with subtle cold lavender shading along the contours. Use crisp anime faces, strong directional lighting, expressive ink fragments, graphic cel-shading, selective chromatic fringing and beautiful soft lens bloom. The image should feel like a premium futuristic street-fashion cover with incredible visual rhythm, dynamic negative space and experimental editorial energy.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/78cb0326-d4e4-4146-ac2e-2dd6ab6446ae/original=true/150726300.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726300",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 1832492162,
+      "positive": "<lora:Yoneyama_Mai:1>,A luminous avant-garde anime illustration of a graceful long-haired girl reclining weightlessly among an explosion of flowers, translucent fabrics and floating designer accessories. Her hair is a deep ultramarine blue, twisting into elegant calligraphic ribbons as she turns her face toward the viewer with a quiet knowing smile. Style her in a beautiful fusion of contemporary luxury sportswear and floral couture: a cropped sculptural ivory blouse, a translucent technical jacket, delicate embroidered floral details, luminous white platform shoes, layered ribbon straps and a high-fashion skirt partially hidden by blossoms. Surround her with white lilies, tiny daisies, orange marigolds, lavender-blue flowers, fresh green leaves and delicate floating petals. Use a refined tetradic-inspired harmony built around cobalt blue, pale citron green, vivid marigold orange and soft lavender, unified by creamy ivory negative space. The character's pose should create a dramatic sweeping diagonal through the composition, with floral clusters providing a rhythmic counterbalance. Render with elegant clean anime linework, pearlescent highlights, translucent fabric reflections, subtle watercolor edges, iridescent chromatic shifts and soft luminous bloom. The finished illustration should feel ethereal, extravagant and surprisingly modern, like a dreamlike haute-couture fashion campaign.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8a2a494d-a9c0-4365-b41f-13569ca7208b/original=true/150726303.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726303",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 2,
+      "seed": 2066852164,
+      "positive": "<lora:Yoneyama_Mai:1>,Create an extraordinary close-up anime fashion illustration of a mischievous young woman with dark forest-green hair, soft lavender highlights and warm amber eyes, leaning dynamically toward the viewer. Her flowing hair sweeps through the composition in enormous elegant curves, decorated with tiny white daisies and glowing botanical particles. Dress her in a creative fusion of experimental urban streetwear and organic fashion: an oversized translucent windbreaker with pale-violet reflections, a dark cropped top, flowing utility straps, transparent technical accessories and delicate botanical embroidery. One hand reaches upward, holding the edge of a transparent visor as ribbons of fabric and leaves spiral around her. Use a high-key palette of milky white, vivid chartreuse, deep forest green and soft periwinkle shadows, with restrained warm coral highlights around the eyes and cheeks. Strong diffused sunlight creates radiant overexposed edges and translucent color projections. Render with sharp expressive anime eyes, fluid ink contours, softly blended cel-shading and painterly flashes of saturated botanical color. Add subtle lens bloom, tiny prismatic edge artifacts, deliberate negative space and motion-driven composition. The image feels fresh, artistic, rebellious and full of youthful springtime energy.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/58b02e11-f361-464c-8aa5-c6c2c51cfea7/original=true/150726305.jpeg",
+      "civitaiUrl": "https://civitai.com/images/150726305",
+      "width": 1152,
+      "height": 1536,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 2182751703,
+      "positive": "<lora:Yoneyama_Mai:1>,An explosive anime illustration of a silver-haired futuristic street-fashion heroine reaching dramatically toward the viewer, her hand enormously foreshortened in the foreground. Her brilliant amber eyes shine beneath tangled platinum hair, and her face carries a confident almost mischievous expression. Dress her in an original combination of high-fashion ravewear, experimental streetwear and cybernetic couture: translucent pearl-white ruffles, sculptural black shoulder pieces, complex harness straps, metallic orange accessories, iridescent jewelry and fragmented holographic ornaments. Surround her with a chaotic storm of orange rings, suspended chrome shards, broken typography-like graphics, neon ribbons and abstract ink fragments. Use strong contrasting masses of near-black graphite, pearlescent white and vivid molten orange, balanced by subtle ultraviolet and cool lavender reflections. Compose the scene as a dramatic wide-angle shot with exaggerated perspective and sophisticated directional movement. Render the eyes, hands and expression in sharp anime detail, while the environment becomes a whirlwind of hand-painted graphic marks, prism distortions, glossy reflections, halftone textures and soft optical bloom. The final image should feel like an extravagant underground electronic music poster crossed with a luxury futuristic anime fashion campaign.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "Euler",
+      "cfg": 1,
+      "model": "krea2_turbo_fp8_scaled",
+      "resources": [
+        {
+          "hash": "aee3be091bd0",
+          "name": "Yoneyama_Mai",
+          "type": "lora",
+          "weight": 1
+        },
+        {
+          "hash": "eb4dd8c612",
+          "name": "krea2_turbo_fp8_scaled",
+          "type": "model"
+        }
+      ]
+    }
+  ],
+  "raw": {
+    "metadata": {
+      "ss_gradient_accumulation_steps": "1",
+      "ss_noise_offset": "0",
+      "modelspec.date": "2026-11-29T19:18:37",
+      "ss_learning_rate": "0.0001",
+      "ss_output_name": "Yoneyama_Mai",
+      "ss_num_batches_per_epoch": "39",
+      "format": "pt",
+      "ss_network_dim": "32",
+      "ss_caption_dropout_rate": "0.05",
+      "ss_tag_frequency": {
+        "dataset": {
+          "Digital anime-style artwork depicting a blonde": 1,
+          "blue-eyed girl with a small nose and delicate features": 1,
+          "gazing through a rusty": 1,
+          "brown metal fence with visible cracks and wear. The girl's expression is sorrowful": 1,
+          "with slightly teary eyes reflecting sunlight. She wears a white headband with a small": 1,
+          "pink bow. The background shows a clear": 1,
+          "blue sky with a soft": 1,
+          "warm gradient and a distant": 1,
+          "blurred green landscape. The sunlight casts a gentle": 1,
+          "golden glow over the scene": 1,
+          "highlighting the girl's face and the fence's texture. The image has a nostalgic": 1,
+          "almost melancholic atmosphere": 1,
+          "emphasizing the girl's emotional state and her confinement within the fenced area.": 1,
+          "This is a digital artwork featuring a dynamic and abstract composition. At the center is a young woman with long": 1,
+          "white": 6,
+          "flowing hair and striking yellow eyes. She is dressed in a white": 1,
+          "frilled": 3,
+          "short-sleeved dress with a blue ribbon at the waist. Her right hand is raised": 1,
+          "fingers spread": 1,
+          "as if casting a spell or reaching out. Surrounding her are numerous bright orange and yellow geometric shapes": 1,
+          "including triangles and circles": 1,
+          "that are scattered and appear to be in motion. Her left arm is partially obscured by a blue": 1,
+          "crystalline structure that resembles a gem or magical artifact. The background is a chaotic mix of dark green and black": 1,
+          "with abstract patterns and lines that add to the sense of motion and energy. The overall style is highly detailed and vibrant": 1,
+          "with a focus on contrasting colors and dynamic composition. The image has a futuristic and magical feel": 1,
+          "with elements that suggest a combination of science fiction and fantasy. The artist uses a bright": 1,
+          "almost neon color palette to create a sense of excitement and energy.": 1,
+          "Digital anime-style artwork depicting a young woman with long": 1,
+          "dark green hair and braided sections. She has a slender": 1,
+          "delicate face with a serious expression and is wearing a black": 1,
+          "sleeveless top with gold jewelry": 1,
+          "including bracelets and rings. Her right hand is partially raised": 1,
+          "fingers slightly curled. The background is a vibrant": 1,
+          "golden-yellow with swirling": 1,
+          "translucent": 2,
+          "flame-like patterns and floating": 1,
+          "dark": 1,
+          "spherical particles. Her hair and some particles are illuminated by a bright": 1,
+          "white light source from the upper right. The image has a dynamic": 1,
+          "almost fluid composition": 1,
+          "with a curved": 1,
+          "white border on the left. The overall style is reminiscent of Japanese anime": 1,
+          "with a focus on warm": 1,
+          "glowing colors and fluid motion.": 1,
+          "Digital anime-style artwork depicting a nighttime cityscape viewed from a high balcony. In the foreground": 1,
+          "a blonde woman with long hair and blue eyes": 1,
+          "wearing a dark": 1,
+          "form-fitting dress with a white cross": 1,
+          "stands with her back to the viewer": 1,
+          "looking over the city. Her hair is illuminated by a glowing orange light. To her right": 1,
+          "a brown-haired man in a dark suit with a white shirt and red tie stands": 1,
+          "looking at her with a surprised expression. The balcony has a black metal railing. The background showcases a brightly lit": 1,
+          "green-hued city with numerous yellow and white lights": 1,
+          "and tall": 1,
+          "orange-lit buildings. The sky is dark green with scattered stars": 1,
+          "and the overall mood is mysterious and slightly dramatic. The artist uses dynamic lighting and vivid colors to create a sense of depth and atmosphere.": 1,
+          "Digital artwork of a young woman with pale skin and striking blue eyes. She has short": 1,
+          "white hair with black and gold streaks": 1,
+          "and her face is adorned with gold and black paint-like markings. Her expression is neutral": 1,
+          "with slightly parted lips. Black": 1,
+          "ink-like swirls and splashes surround her head": 1,
+          "creating a dynamic": 1,
+          "almost magical effect. She is wearing a white": 1,
+          "off-shoulder top": 1,
+          "and the background is a simple white": 1,
+          "making her and the black swirls stand out prominently. The style is modern and slightly abstract": 1,
+          "with a focus on contrasting colors and textures. The image has a slightly ethereal": 1,
+          "mystical quality.": 1,
+          "This digital anime-style artwork depicts a dynamic nighttime scene in a brightly lit": 1,
+          "bustling urban alleyway. The central figure is a young woman with teal green hair": 1,
+          "large white wings": 1,
+          "and a surprised expression. She is dressed in a black and white": 1,
+          "sleeveless": 2,
+          "form-fitting outfit with bandages on her arms and legs": 1,
+          "suggesting a warrior or angelic character. Her eyes are wide": 1,
+          "and a small bandage is visible on her left cheek. She is mid-air": 1,
+          "with her right arm raised and her left arm bent": 1,
+          "as if she is being pulled or has just been pushed. The background is filled with neon signs in Japanese": 1,
+          "glowing in vibrant colors like red": 1,
+          "yellow": 4,
+          "and blue": 2,
+          "illuminating the alleyway. The alley is lined with buildings": 1,
+          "and the light from the neon signs creates a warm": 1,
+          "yellow-orange glow. In the foreground": 1,
+          "on the right": 1,
+          "there is a silhouette of another person with dark hair": 1,
+          "partially obscured. The overall composition is dynamic and energetic": 1,
+          "with a focus on the central character's surprise and the vivid": 1,
+          "colorful urban environment. The artist uses a combination of bright and dark colors to create a sense of motion and surprise.": 1,
+          "Digital anime-style illustration of a young girl with short": 1,
+          "wavy brown hair and large": 1,
+          "expressive blue eyes. She is lying down with her head slightly tilted to the right": 1,
+          "gazing downward with a gentle": 1,
+          "almost melancholic expression. Her right hand is partially visible": 1,
+          "resting near her face. The background is a vibrant": 1,
+          "colorful garden with a mix of green": 1,
+          "blue": 4,
+          "orange": 4,
+          "and yellow hues": 1,
+          "featuring small flowers and a blurred": 1,
+          "bokeh-like effect. The girl's face is illuminated by a soft": 1,
+          "warm light": 1,
+          "creating a contrast with the darker": 1,
+          "shadowed areas of her hair. The overall style is reminiscent of Japanese anime": 1,
+          "with bold": 1,
+          "dynamic lines and a rich": 1,
+          "colorful palette. The image has a dreamy": 1,
+          "surreal quality": 1,
+          "emphasizing the girl's serene": 1,
+          "contemplative mood.": 1,
+          "Digital anime-style drawing of two female characters standing together. The character on the left has long pink hair with yellow highlights": 1,
+          "red horns": 1,
+          "and blue eyes. She wears a pink jacket with black straps": 1,
+          "white high-waisted pants with pink stripes": 1,
+          "and white sneakers. Her right arm is raised": 1,
+          "holding a pink and blue staff with a yellow tip. The character on the right has short blue hair": 1,
+          "blue eyes": 1,
+          "and a black beret. She wears a blue off-shoulder top": 1,
+          "black high-waisted skirt with white stripes": 1,
+          "and white sneakers with blue accents. She holds a white jacket with blue and pink stripes in her left hand and a blue bead necklace in her right. Both characters have fair skin and slender builds. The background is a simple white with a subtle gray marble pattern. The overall style is modern and futuristic with a focus on contrasting colors and accessories.": 1,
+          "This is a digital anime-style illustration depicting a young girl with curly brown hair": 1,
+          "wearing a dark blue sailor-style school uniform with a red necktie. She is shown from a top-down perspective": 1,
+          "with her head tilted back and eyes looking upwards": 1,
+          "creating a sense of depth and motion. Her right hand is reaching forward with fingers spread": 1,
+          "while her left hand holds a small": 1,
+          "red": 2,
+          "heart-shaped object. White": 1,
+          "paper-like fragments are scattered around her": 1,
+          "adding a dynamic and somewhat chaotic feel to the image. Her skin is fair": 1,
+          "and her expression is slightly curious": 1,
+          "with a small": 1,
+          "pink": 2,
+          "heart-shaped tongue piercing visible on her lower lip. The background is a blurred": 1,
+          "dark gradient": 1,
+          "focusing attention on the girl. The overall composition and use of light and shadow give a three-dimensional effect": 1,
+          "enhancing the sense of movement and depth. The illustration is highly detailed": 1,
+          "with careful attention to the texture of her hair and the folds in her uniform. The color palette is primarily dark with contrasting red and white elements": 1,
+          "adding to the visual impact.": 1,
+          "This digital anime-style illustration features a young": 1,
+          "androgynous character with a striking": 1,
+          "dynamic pose. The character has light blue and black curly hair": 1,
+          "with the blue strands flowing upwards and the black strands falling to the sides. They have large": 1,
+          "expressive green eyes that are focused intently forward. The character's skin is pale": 1,
+          "and they are wearing a white": 1,
+          "sleeveless shirt with a black": 1,
+          "V-shaped pattern on the chest. Their hands are clenched into fists": 1,
+          "and they are holding a long": 1,
+          "thin": 1,
+          "black-and-yellow spear that is angled upward. \n\nSurrounding the character are abstract": 1,
+          "swirling patterns in black": 1,
+          "and yellow": 1,
+          "giving a sense of motion and energy. These patterns resemble broken glass or fractured light": 1,
+          "adding a sense of chaos and intensity to the image. The background is a blurred": 1,
+          "gradient mix of white and light grey": 1,
+          "which helps to highlight the character and the vibrant": 1,
+          "dynamic elements around them. An exclamation mark is prominently displayed above the character's head": 1,
+          "emphasizing a moment of surprise or realization. The overall style is highly detailed and dynamic": 1,
+          "with a focus on movement and emotional expression. The image is both visually striking and emotionally intense.": 1,
+          "Digital artwork of a young": 1,
+          "light-skinned": 1,
+          "androgynous child with short": 1,
+          "blonde hair": 1,
+          "and blue eyes. The child is gazing upward with a serene expression": 1,
+          "surrounded by small": 1,
+          "white butterflies. They are wearing a detailed": 1,
+          "black and white": 1,
+          "Victorian-style dress with lace and floral patterns. The child's delicate hands are partially visible": 1,
+          "resting near their chest. The background is a soft": 1,
+          "gray gradient with subtle": 1,
+          "circular": 1,
+          "white patterns. The child's skin is smooth": 1,
+          "and their facial features are soft with a slight blush on their cheeks. The butterflies are in various positions": 1,
+          "some near the child's face and others near their hands. The overall style is delicate and ethereal": 1,
+          "with a gentle": 2,
+          "pastel color palette. The image has a soft": 1,
+          "almost magical": 2,
+          "and gentle atmosphere.": 1,
+          "Digital anime-style illustration of a young girl with long brown hair": 1,
+          "adorned with a white and blue ribbon. She has large blue eyes": 1,
+          "a small nose": 1,
+          "and a slight blush on her cheeks. She is wearing a white frilled dress with a purple bow at the chest": 1,
+          "and yellow earrings. Her right arm is raised": 1,
+          "with her fingers slightly curled. The background is blurred with floating black and colorful fragments": 1,
+          "creating a dynamic and slightly chaotic effect. The girl's expression is focused and determined. The overall color palette is soft with white": 1,
+          "and purple hues. The style is reminiscent of Japanese anime with detailed": 1,
+          "expressive facial features and a sense of movement in the hair and background elements.": 1,
+          "Digital drawing of a young": 1,
+          "androgynous character with large": 1,
+          "shimmering purple eyes. They have short": 1,
+          "messy black and white hair with light reflecting off it. The character's expression is slightly surprised or curious": 1,
+          "with their mouth slightly open. They have light freckles on their cheeks. The background is a simple": 1,
+          "solid gray": 1,
+          "making the character's face and eyes the focal point. The drawing uses a monochromatic color scheme with subtle purple highlights in the eyes and light reflections. The character's hair and eyes are detailed with white highlights": 1,
+          "giving a sense of depth and movement. The overall style is semi-realistic with a focus on expressive": 1,
+          "large eyes and a gentle": 1,
+          "almost ethereal": 1,
+          "light effect. The character's upper body is partially visible": 1,
+          "showing a black": 1,
+          "ribbon-like accessory. The image has a soft": 1,
+          "almost magical quality": 1,
+          "enhanced by the light reflections and the character's gentle expression.": 1,
+          "Digital anime-style artwork depicting a female angel with white wings": 1,
+          "dark brown hair": 1,
+          "and blue skin. She is crouched with a playful": 1,
+          "mischievous smile": 1,
+          "looking to the side. She wears a red dress with a large ribbon tied at the back. The background features blurred red metal structures": 1,
+          "suggesting an industrial setting. Sunlight filters through": 1,
+          "creating a warm": 1,
+          "glowing effect. Her wings are large and detailed": 1,
+          "with feathers clearly defined. The image has a dynamic": 1,
+          "slightly chaotic feel": 1,
+          "with wind-blown hair and ribbon adding motion. The overall color palette includes reds": 1,
+          "whites": 1,
+          "blues": 1,
+          "and warm light tones.": 1,
+          "This digital anime-style artwork depicts a young": 1,
+          "androgynous character with white": 1,
+          "spiky hair and red eyes": 1,
+          "sitting amidst a chaotic scene. The character has black": 1,
+          "feathered wings extending from their back and is dressed in a white": 1,
+          "short-sleeved shirt with red straps": 1,
+          "and black pants. Their expression is intense": 1,
+          "with slightly parted lips and a focused gaze. The character is surrounded by white": 1,
+          "crumpled papers that are flying in various directions": 1,
+          "creating a sense of movement and disorder. They are positioned in the lower left of the image": 1,
+          "with their knees drawn up to their chest. The background features a metallic": 1,
+          "industrial-looking structure with vertical and horizontal bars": 1,
+          "giving a sense of confinement. The colors are predominantly white": 1,
+          "black": 2,
+          "and red": 1,
+          "with subtle grey and blue hues in the background. The lighting is bright": 1,
+          "highlighting the character's white hair and the red in their eyes and straps. The overall composition is dynamic": 1,
+          "with the flying papers adding a sense of motion and tension. The artwork uses a combination of sharp lines and soft": 1,
+          "blurred edges to create a sense of depth and realism.": 1,
+          "Digital anime-style artwork depicting a close-up of a young woman with light brown hair": 1,
+          "partially covered by a frilled white hair accessory. She is lying on her side with her eyes gently closed": 1,
+          "resting her cheek on a patterned black and white surface. Her right hand": 1,
+          "with slender fingers": 1,
+          "is gently touching a small white flower near her mouth. The background is blurred with soft": 1,
+          "pastel colors and scattered white petals": 1,
+          "creating a dreamy": 1,
+          "serene atmosphere. The woman's skin is fair": 1,
+          "and her facial features are delicate with a slight": 1,
+          "peaceful expression. The overall composition emphasizes a sense of tranquility and gentle beauty.": 1,
+          "Digital anime-style artwork of a young woman with short black hair and pale skin. She wears a black": 1,
+          "sleeveless top with a choker. Her eyes are large and brown": 1,
+          "and she has a subtle": 1,
+          "gentle smile. She stands in a white": 1,
+          "softly blurred background filled with a variety of colorful flowers": 1,
+          "including red": 1,
+          "and purple blooms. Her right hand is partially visible": 1,
+          "fingers gently curled. The flowers are hanging in clusters": 1,
+          "creating a floral": 1,
+          "atmosphere. The woman's delicate": 1,
+          "slender frame and the soft": 1,
+          "pastel colors give the image a gentle": 1,
+          "ethereal feel. The artist's signature": 1,
+          "\"Kiyomizu": 1,
+          "\" is visible in the bottom right corner.": 1,
+          "This digital anime-style artwork depicts a close-up of a young person with short": 1,
+          "dark purple hair and large": 1,
+          "reflective blue eyes. The subject's face is turned slightly upward": 1,
+          "with tears streaming down their cheeks": 1,
+          "creating a sense of sadness or emotional distress. The person's skin is pale": 1,
+          "and their facial expression is calm yet melancholic. Soft": 1,
+          "white petals are gently falling around their face": 1,
+          "adding a delicate": 1,
+          "almost ethereal touch to the scene. The background is blurred and light": 1,
+          "focusing attention on the subject's emotional expression. The artist uses a pastel color palette": 1,
+          "with subtle gradients and soft lighting to enhance the emotional impact. The overall composition is delicate and evocative": 1,
+          "capturing a moment of quiet sorrow. The image is highly detailed": 1,
+          "with careful attention to the subject's eyes": 1,
+          "which are slightly teary and reflect light": 1,
+          "adding to the sense of vulnerability. The petals and gentle lighting contribute to a serene": 1,
+          "almost dream-like atmosphere.": 1,
+          "This digital anime-style illustration depicts a young woman with long brown hair and pink eyes": 1,
+          "falling upside down against a vibrant": 1,
+          "turquoise-blue background. She wears a blue and white school uniform with a pink tie": 1,
+          "a beige cardigan": 1,
+          "and white socks with blue shoes. Her expression is one of surprise or distress": 1,
+          "with her mouth slightly open and her eyes wide. Surrounding her are various pastries and desserts": 1,
+          "including a croissant": 1,
+          "macaron": 1,
+          "chocolate truffle": 1,
+          "and strawberry": 1,
+          "all floating in mid-air. Her right hand is raised to her face": 1,
+          "and her left leg is bent at the knee": 1,
+          "with her foot prominently in the foreground. The pastries are detailed with realistic textures": 1,
+          "contrasting with the soft": 1,
+          "colorful background. The composition is dynamic": 1,
+          "with the desserts and her body creating a sense of motion and chaos. The overall color palette is bright and cheerful": 1,
+          "despite the woman's surprised expression. The image uses a combination of sharp and blurred elements to create a sense of depth and movement. The artist's signature is not visible.": 1,
+          "Digital artwork featuring a close-up": 1,
+          "intimate portrait of two women with blue skin": 1,
+          "facing each other with their foreheads almost touching. Both women have dark": 1,
+          "wavy hair partially covering their eyes": 1,
+          "which are highlighted with pink and red hues. Their expressions are calm and slightly reflective. The background is a gradient of warm yellow": 1,
+          "and pink": 1,
+          "blending into cooler blue and purple tones. The women's skin has a subtle": 1,
+          "textured pattern resembling scales. The image uses vibrant": 1,
+          "contrasting colors and soft": 1,
+          "glowing light to create a surreal": 1,
+          "almost dream-like atmosphere. The style is reminiscent of contemporary digital art with a focus on emotional and visual contrast.": 1,
+          "Digital anime-style artwork depicting two characters on a rooftop at night. The foreground character": 1,
+          "a young man with short black hair and a black school uniform": 1,
+          "sits with a contemplative expression. In the background": 1,
+          "a girl with long silver hair": 1,
+          "red eyes": 1,
+          "and a white and black school uniform is crouched": 1,
+          "ready to leap. Her uniform is slightly disheveled": 1,
+          "and she has a determined look. The rooftop is metallic with railings": 1,
+          "and the cityscape below is illuminated by neon lights in blue": 1,
+          "purple": 1,
+          "and pink hues. Tall buildings with bright windows and signs are visible in the distance. Red and pink clouds in the night sky add a dramatic": 1,
+          "almost futuristic atmosphere. The overall color palette is dark with vibrant neon accents": 1,
+          "creating a sense of tension and movement. The composition emphasizes the contrast between the characters' emotions and the bustling city below.": 1,
+          "This digital anime-style illustration features a young woman with short": 1,
+          "light brown hair adorned with a delicate white flower headband. She has fair skin and is depicted in a dynamic": 1,
+          "action-oriented pose": 1,
+          "holding a large": 1,
+          "metallic chain with both hands. Her expression is determined and slightly open-mouthed": 1,
+          "as if she is shouting or calling out. She is dressed in a white": 1,
+          "sleeveless top with a frilled": 1,
+          "ruffled edge": 1,
+          "and her bare shoulders and upper arms are visible. The background is a bright": 1,
+          "gradient blue": 1,
+          "creating a sense of depth and movement. Small white petals are scattered around her": 1,
+          "adding a touch of whimsy to the scene. The chain she holds is prominently positioned in the foreground": 1,
+          "slightly blurred to emphasize its motion. Her right arm is raised higher than her left": 1,
+          "and her body is slightly turned to the right. The overall color palette is soft with warm and cool tones": 1,
+          "and the light source appears to be from the upper left": 1,
+          "casting subtle shadows. The image conveys a sense of urgency and strength": 1,
+          "almost ethereal quality due to the soft colors and delicate details.": 1,
+          "Digital anime-style illustration of a young woman with long": 1,
+          "flowing pink hair adorned with red and pink flowers. She has blue eyes": 1,
+          "a slight smile showing her teeth": 1,
+          "and a bandage on her cheek. Her outfit is pink and futuristic": 1,
+          "with glowing elements and cables. She's wearing a pink scarf and has a pink heart-shaped accessory on her chest. The background is a solid": 1,
+          "bright teal color. Her hair and clothing have a shiny": 1,
+          "almost plastic-like texture. The image has a dynamic": 1,
+          "slightly blurred effect": 1,
+          "giving a sense of motion. The overall style is vibrant and futuristic": 1,
+          "with a focus on pink and teal colors.": 1,
+          "Digital anime-style artwork of a young woman with blue-black wavy hair": 1,
+          "looking upwards with wide": 1,
+          "green eyes. Her face is partially illuminated by underwater light": 1,
+          "creating a blue-purple gradient. Bubbles are floating around her": 1,
+          "and her slightly open mouth shows a small bubble. She wears a white": 1,
+          "net-like garment around her neck. The background is a deep blue": 1,
+          "resembling an underwater scene. Her hair and eyes reflect light": 1,
+          "adding a shiny": 1,
+          "wet texture. The overall style is vibrant and dynamic": 1,
+          "with a focus on the woman's expressive face and the surrounding bubbles.": 1,
+          "Digital anime-style illustration of a blue-haired woman with long": 1,
+          "flowing hair": 1,
+          "partially nude": 1,
+          "surrounded by an explosion of colorful flowers and greenery. She is lying on her side": 1,
+          "with her legs bent and arms crossed over her chest": 1,
+          "partially covering her small": 1,
+          "bare breasts. Her skin is fair": 1,
+          "and she has a slender": 1,
+          "delicate build. Her eyes are closed": 1,
+          "giving a serene expression. The background is a chaotic mix of white": 1,
+          "and green floral elements": 1,
+          "including lilies": 1,
+          "roses": 1,
+          "and other flowers": 1,
+          "with some ribbon-like orange and white tendrils. The flowers and greenery are vividly colored": 1,
+          "adding a sense of movement and liveliness to the image. The woman's blue hair contrasts sharply with the colorful flowers. The overall composition is dynamic and vibrant": 1,
+          "with a focus on the natural beauty and elegance of both the woman and the floral elements. The style is highly detailed": 1,
+          "with a focus on bright": 1,
+          "contrasting colors and fluid": 1,
+          "graceful lines.": 1,
+          "Digital anime-style artwork of a young": 1,
+          "white-haired girl with blue eyes": 1,
+          "standing on a narrow": 1,
+          "metal walkway. She is dressed in a black": 1,
+          "short dress with orange ribbon accents and a matching belt. Her dress has multiple ruffled layers and she is barefoot. She holds an orange ribbon in her right hand": 1,
+          "which is raised. Black": 1,
+          "bird-like creatures with orange ribbons are flying around her. The background features a white": 1,
+          "metal": 1,
+          "grid-like structure. The image has a dynamic": 1,
+          "somewhat chaotic feel with the ribbons and birds in motion. The girl's expression is focused and slightly determined. The overall color palette is black": 1,
+          "and orange with a high-contrast": 1,
+          "almost monochromatic style.": 1,
+          "This is a digital anime-style illustration featuring a close-up of a young woman's face": 1,
+          "partially obscured by out-of-focus tree branches. The woman has light blue": 1,
+          "almost white": 1,
+          "hair that is slightly tousled and falls just past her shoulders. Her large": 1,
+          "expressive eyes are a soft pinkish-purple": 1,
+          "and she has long": 1,
+          "delicate eyelashes. Her skin is fair with a subtle blush on her cheeks. She is looking to the left with a gentle": 1,
+          "almost melancholic expression. The background is blurred": 1,
+          "with soft": 1,
+          "muted colors of brown and pink": 1,
+          "emphasizing the tree branches in the foreground. The light source appears to be natural": 1,
+          "casting a gentle": 1,
+          "pinkish glow on her face. The overall style is soft and ethereal": 1,
+          "with a pastel color palette and a focus on gentle": 1,
+          "emotional expression. The illustration has a slightly dreamy": 1,
+          "almost magical quality to it": 1,
+          "with a gentle blur effect adding to the sense of depth and focus on the woman's face.": 1,
+          "Digital anime-style illustration of a grey-haired": 1,
+          "blue-eyed woman in a tight": 1,
+          "shiny red and black futuristic bodysuit": 1,
+          "lying on her side. She holds a black": 1,
+          "shadowy": 1,
+          "phallic-shaped object in her right hand": 1,
+          "positioned near her crotch. Her expression is slightly annoyed or indifferent. The background is a simple": 1,
+          "white gradient with a grey shadow. The bodysuit is highly reflective": 1,
+          "emphasizing her curves and muscular build. Her left arm is bent": 1,
+          "and her right arm is extended forward. The image has a minimalist": 1,
+          "slightly moody aesthetic with a focus on the woman's form and the object she holds.": 1,
+          "This digital anime-style illustration features a young woman with a delicate and ethereal appearance. She has long": 1,
+          "flowing green hair with light brown highlights": 1,
+          "and her large": 1,
+          "expressive eyes are a striking blue. Her skin is fair and her facial expression is one of subtle sadness or contemplation. She is wearing a black": 1,
+          "strappy": 1,
+          "off-shoulder top that reveals her slender shoulders and part of her chest. Her right arm is raised": 1,
+          "holding a transparent umbrella that is partially open": 1,
+          "allowing light to filter through. \n\nThe background is a bright": 1,
+          "and slightly blurred": 1,
+          "giving a sense of motion and light. Green leaves and small white flowers are gently floating around her": 1,
+          "adding a touch of nature to the scene. The light and colors are soft": 1,
+          "with a focus on pastel greens and blues": 1,
+          "creating a calm and somewhat melancholic atmosphere. The artist uses a semi-realistic": 1,
+          "yet highly stylized approach": 1,
+          "with smooth": 1,
+          "flowing lines and a gentle": 1,
+          "almost watercolor-like texture. The overall composition is dynamic": 1,
+          "with the woman's head slightly tilted to the left and her gaze directed upwards. The image conveys a sense of gentle movement and quiet emotion.": 1,
+          "This digital artwork depicts a stylized": 1,
+          "monochromatic": 1,
+          "skeletal-like female character in a dynamic": 1,
+          "almost ethereal pose. The character stands with legs apart and arms crossed over her chest": 1,
+          "creating a sense of tension and confidence. She has a short": 1,
+          "bob-style haircut with a large": 1,
+          "decorative bow on the left side of her head. Her eyes are large and expressive": 1,
+          "adding a touch of liveliness to her otherwise skeletal appearance.\n\nHer skeletal structure is prominently displayed": 1,
+          "with visible ribcage": 1,
+          "spine": 1,
+          "and joint details. Her arms and legs are elongated and slender": 1,
+          "with her fingers and toes slightly curled. She wears a complex": 1,
+          "patterned dress that flows down to her knees": 1,
+          "featuring intricate": 1,
+          "ribbon-like extensions that add a sense of movement and elegance. Her dress is adorned with a large": 1,
+          "vertical": 1,
+          "ribbon-like element that runs from her waist to her knees.\n\nThe background is solid black": 1,
+          "which contrasts sharply with the white and grey skeletal elements of the character": 1,
+          "making her stand out prominently. The overall style is reminiscent of Japanese anime or manga": 1,
+          "with a focus on detailed": 1,
+          "almost mechanical": 1,
+          "anatomy and a sense of surreal beauty. The image is highly detailed and uses a monochromatic color scheme to emphasize the skeletal and decorative elements.": 1,
+          "This digital artwork features a dynamic": 1,
+          "abstract-style illustration of a young": 1,
+          "androgynous character with a slender": 1,
+          "almost ethereal build. The character has long": 1,
+          "flowing white hair with black highlights and is dressed in a black": 1,
+          "torn": 1,
+          "and partially disintegrating outfit that exposes their pale skin. They are floating or falling amidst a chaotic": 1,
+          "colorful array of geometric": 1,
+          "crystalline shapes and blue ribbons that swirl around them. The character's eyes are closed": 1,
+          "and their facial expression is one of intense": 1,
+          "almost painful emotion. Their bare feet are visible": 1,
+          "and their toes are slightly curled. The background is a stark white": 1,
+          "making the colorful shapes and the character's black outfit stand out sharply. The overall composition is highly dynamic": 1,
+          "with a sense of motion and disintegration. The use of bright colors contrasts with the character's black and white appearance": 1,
+          "creating a visually striking and emotionally intense image. The style is reminiscent of modern digital anime art": 1,
+          "with a focus on movement and abstract elements.": 1,
+          "This digital artwork features a vibrant": 1,
+          "surreal portrait of a woman with an intense": 1,
+          "almost chaotic expression. She has long": 1,
+          "curly black hair adorned with colorful": 1,
+          "neon-like patterns that blend into the background. Her skin is pale": 1,
+          "and she has striking blue eyes that are wide open": 1,
+          "adding to her intense expression. She is wearing a green dress with white sleeves": 1,
+          "which contrasts sharply with the colorful": 1,
+          "abstract elements surrounding her.\n\nThe background is completely black": 1,
+          "making the bright colors and neon patterns stand out even more. Neon-like rings and abstract shapes in red": 1,
+          "green": 3,
+          "and blue surround her head": 1,
+          "creating a sense of movement and energy. These shapes and colors are scattered and overlapping": 1,
+          "adding to the chaotic": 1,
+          "almost explosive feel of the artwork.\n\nHer mouth is slightly open": 1,
+          "revealing a small": 1,
+          "sharp tooth": 1,
+          "which adds to her intense": 1,
+          "almost fierce expression. The overall style of the artwork is digital": 1,
+          "with a highly saturated": 1,
+          "neon-like color palette and a chaotic": 1,
+          "abstract composition that emphasizes the intensity and energy of the subject. The use of neon colors and abstract shapes gives the portrait a futuristic": 1,
+          "almost cyberpunk aesthetic.": 1,
+          "This digital artwork in a vibrant": 1,
+          "dynamic anime style features a young": 1,
+          "green-eyed": 1,
+          "white-haired character with a small": 1,
+          "pointed nose and slightly parted lips": 1,
+          "appearing to be in mid-air. The character's hair is adorned with blue and green highlights": 1,
+          "and they are dressed in a form-fitting": 1,
+          "blue and black futuristic suit with metallic accents. The character's eyes are wide with a sense of urgency or surprise. Surrounding them are swirling": 1,
+          "colorful": 1,
+          "abstract patterns and shapes in blue": 1,
+          "and white": 1,
+          "resembling water or energy. The background is a stark black with a small": 1,
+          "bright orange circle": 1,
+          "possibly a sun or planet": 1,
+          "in the upper right. The character's pose is diagonal": 1,
+          "with their head and upper body in the lower left and legs in the upper right": 1,
+          "adding a sense of motion and depth. The texture is smooth with a glossy finish": 1,
+          "emphasizing the digital medium. The overall composition is energetic and chaotic": 1,
+          "with a strong emphasis on the character's expression and the swirling patterns around them.": 1,
+          "This digital anime-style artwork depicts a close-up": 1,
+          "rain-splashed window through which a young woman with medium-length": 1,
+          "dark brown hair and blue eyes is partially visible. She is holding a black umbrella with her right hand": 1,
+          "which is slightly blurred due to the raindrops on the window. Her expression is a mix of sadness and determination": 1,
+          "with slightly teary eyes and a small": 1,
+          "determined smile. The background is a blurry": 1,
+          "grayish-blue urban setting": 1,
+          "suggesting a rainy city night. Water droplets are clearly visible on the window": 1,
+          "adding a sense of realism and motion to the image. The woman's face is centered": 1,
+          "with her eyes and mouth being the most prominent features. The overall color palette is muted": 1,
+          "with blues": 1,
+          "grays": 1,
+          "and blacks dominating": 1,
+          "enhancing the melancholic": 1,
+          "rainy-night atmosphere. The artist uses soft": 1,
+          "diffused lighting to highlight the woman's face and the raindrops": 1,
+          "creating a gentle": 1,
+          "yet emotional": 1,
+          "visual effect.": 1,
+          "This digital anime-style illustration features a white-haired": 1,
+          "green-eyed girl with a black halo floating above her head. She is lying on her back in a complex": 1,
+          "industrial-looking setting with numerous white": 1,
+          "cylindrical pipes in the background. The girl is dressed in a black": 1,
+          "oversized": 1,
+          "long-sleeved shirt that covers her arms and has multiple straps and buckles. Her black": 1,
+          "thigh-high socks are visible": 1,
+          "and her pale skin contrasts with her dark clothing. Her expression is calm yet slightly curious as she looks towards the viewer. Light and shadow play across her face and body": 1,
+          "adding depth to the image. The overall color palette is muted with whites": 1,
+          "blacks": 1,
+          "and greys dominating": 1,
+          "giving a somewhat cold": 1,
+          "mechanical feel. The background pipes are intricately detailed": 1,
+          "adding a sense of complexity to the industrial setting. The girl's hair is slightly messy": 1,
+          "and a small red flower is tucked behind her right ear": 1,
+          "adding a subtle touch of color and softness to the otherwise stark image. The composition and lighting emphasize her central position": 1,
+          "making her the focal point amidst the industrial backdrop.": 1,
+          "This is a digital artwork in an anime style featuring a close-up of a young woman with a pale": 1,
+          "almost porcelain-like skin tone. She has large": 1,
+          "expressive green eyes with subtle reflections and a small": 1,
+          "slightly parted pink mouth. Her short": 1,
+          "bob-style hair is split into two colors: the left side is black": 1,
+          "while the right side is white. Her face is adorned with vibrant": 1,
+          "colorful paint splatters in yellow": 1,
+          "which also appear on her right cheek and neck. Her left eye is partially covered by a black paint smear. The background is a deep black": 1,
+          "contrasting with the bright paint and her white hair. There are abstract": 1,
+          "splatter-like patterns surrounding her head": 1,
+          "adding a dynamic and energetic feel to the image. Her bare shoulders are visible": 1,
+          "suggesting she might be topless. The overall composition is striking": 1,
+          "with a focus on the contrast between her pale skin": 1,
+          "colorful paint": 1,
+          "and the dark background. The texture of the paint and splatters is vivid": 1,
+          "with visible brushstrokes adding a sense of motion and spontaneity to the artwork.": 1,
+          "This digital artwork depicts two stylized": 1,
+          "anthropomorphic characters with a futuristic": 1,
+          "cybernetic aesthetic. The character on the left has short": 1,
+          "spiky hair": 1,
+          "and a slender": 1,
+          "androgynous build with pale skin. They are dressed in a black": 1,
+          "form-fitting": 1,
+          "long-sleeve top with orange accents and black pants. Their expression is serious": 1,
+          "and they are looking slightly to the right.\n\nThe character on the right has a more dragon-like or reptilian appearance": 1,
+          "with grey": 1,
+          "scaled skin": 1,
+          "and sharp": 1,
+          "angular features. They have a similar slender build and are also dressed in a black": 1,
+          "cybernetic-style outfit with orange highlights. Their head is adorned with a metallic": 1,
+          "helmet-like structure that has a pointed": 1,
+          "horn-like protrusion. They are holding the left character's waist with a mechanical arm.\n\nBoth characters are standing on a set of orange and black mechanical or robotic legs": 1,
+          "which are partially visible. The background is a blurred": 1,
+          "abstract mix of grey and white with black": 1,
+          "fragmented shapes": 1,
+          "suggesting motion or a dynamic": 1,
+          "chaotic environment. The overall style is highly detailed with a focus on sharp lines and contrasting colors": 1,
+          "giving a sense of futuristic": 1,
+          "cybernetic fantasy. The image has a dynamic": 1,
+          "almost action-packed feel": 1,
+          "with a sense of movement and tension.": 1,
+          "This is a digital black-and-white illustration depicting a fantastical": 1,
+          "mermaid-like creature with intricate": 1,
+          "fish-scale patterns on her arms and legs. She has long": 1,
+          "flowing hair adorned with small": 1,
+          "circular ornaments. Her upper body is human-like": 1,
+          "with a modest bust": 1,
+          "and she has a fish-like tail with a fin at the bottom. Her face is partially hidden by her hair and a large": 1,
+          "fish-like mask with prominent eyes and a small mouth. The background is a simple gray with subtle": 1,
+          "wavy patterns": 1,
+          "keeping the focus on the central figure. The creature's arms and legs are wrapped in elaborate": 1,
+          "scale-like textures": 1,
+          "adding a sense of movement and fluidity. The overall style is reminiscent of Japanese anime with a fantasy twist": 1,
+          "emphasizing detailed": 1,
+          "textured patterns and a graceful": 1,
+          "ethereal form. The image is highly stylized": 1,
+          "with a focus on contrast and texture to create a visually striking effect.": 1,
+          "This digital anime-style artwork depicts a blue-haired girl with short hair": 1,
+          "lying on a reflective": 1,
+          "neon-lit floor. She is dressed in a black": 1,
+          "high-neck dress with a belt": 1,
+          "and her arms are positioned above her head": 1,
+          "resting on a vertical metallic pole. Her eyes are half-open": 1,
+          "giving a slightly dazed or relaxed expression. The background is blurred but features pink neon butterfly shapes and a white": 1,
+          "patterned cloth draped over a surface. The floor reflects the neon lights": 1,
+          "adding a futuristic": 1,
+          "almost cyberpunk aesthetic. To the right": 1,
+          "a silver": 1,
+          "circular object": 1,
+          "possibly a ring or small ornament": 1,
+          "rests on the floor. The overall color palette is dominated by purple": 1,
+          "and blue neon lights": 1,
+          "creating a vibrant": 1,
+          "yet moody atmosphere. The girl's pale skin contrasts with the dark dress and the bright neon lights. The image combines elements of fantasy and modern": 1,
+          "futuristic styles": 1,
+          "emphasizing a sense of calm within a vibrant": 1,
+          "neon-lit environment.": 1
+        }
+      },
+      "ss_full_fp16": "False",
+      "ss_network_module": "networks.lora",
+      "ss_num_train_images": "39",
+      "ss_v2": "False",
+      "name": "epoch_10",
+      "civitai_gpu_vram_gb": "24",
+      "ss_text_encoder_lr": "0",
+      "ss_gradient_checkpointing": "True",
+      "ss_num_reg_images": "0",
+      "modelspec.architecture": "krea2/lora",
+      "modelspec.title": "Yoneyama_Mai",
+      "modelspec.resolution": "1024x1024",
+      "ss_batch_size": "1",
+      "ss_network_alpha": "32",
+      "ss_unet_lr": "0.0001",
+      "ss_sd_model_name": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+      "ss_optimizer": "bitsandbytes.optim.adamw.AdamW8bit(weight_decay=0.0001)",
+      "ss_lowram": "False",
+      "civitai_gpu_architecture": "ada",
+      "training_info": {
+        "step": 2000,
+        "epoch": 17
+      },
+      "modelspec.sai_model_spec": "1.0.0",
+      "sshs_legacy_hash": "4b9c0572",
+      "ss_max_grad_norm": "1",
+      "software": {
+        "name": "ai-toolkit",
+        "repo": "https://github.com/ostris/ai-toolkit",
+        "version": "0.13.42"
+      },
+      "ss_cache_latents": "False",
+      "ss_epoch": "10",
+      "notes": "Epoch 10 training via Civitai Spine Controller",
+      "ss_dataset_dirs": {
+        "dataset": {
+          "n_repeats": 1,
+          "img_count": 39
+        }
+      },
+      "ss_num_epochs": "10",
+      "sshs_model_hash": "aee3be091bd01b440952e8191cfb10e9708a9c93a337a57092b9e3970d26b157",
+      "ss_max_train_steps": "2000",
+      "ss_steps": "2000",
+      "ss_mixed_precision": "bf16",
+      "modelspec.implementation": "diffusers",
+      "ss_base_model_version": "krea2",
+      "ss_lr_scheduler": "constant",
+      "version": "1.0",
+      "_sha256": "dd1c32c01e318aefe6e8703fd6e443c4df70dfef182bcd818dbf600a36c33f68"
+    },
+    "civitai": {
+      "id": 3496371,
+      "modelId": 1100018,
+      "name": "v1.0",
+      "nsfwLevel": 3,
+      "createdAt": "2026-11-30T19:04:08.957Z",
+      "updatedAt": "2026-11-30T19:29:58.819Z",
+      "status": "Published",
+      "publishedAt": "2026-11-30T19:29:58.807Z",
+      "trainedWords": [],
+      "trainingStatus": null,
+      "trainingDetails": null,
+      "baseModel": "Krea 2 Turbo",
+      "baseModelType": "Standard",
+      "description": null,
+      "uploadType": "Created",
+      "usageControl": "Download",
+      "licensingFee": 1,
+      "licensingFeeType": "PerImageBuzz",
+      "paidAccess": null,
+      "air": "urn:air:krea2:lora:civitai:1100018@3496371",
+      "stats": {
+        "downloadCount": 626,
+        "thumbsUpCount": 58
+      },
+      "model": {
+        "name": "Yoneyama Mai | Style LoRa",
+        "type": "LORA",
+        "nsfw": false,
+        "poi": false
+      },
+      "files": [
+        {
+          "id": 3407528,
+          "sizeKB": 223270.359375,
+          "name": "yoneyama-mai-krea-2-base-epoch-10.safetensors",
+          "overrideName": null,
+          "type": "Model",
+          "pickleScanResult": "Success",
+          "pickleScanMessage": null,
+          "virusScanResult": "Success",
+          "virusScanMessage": null,
+          "scannedAt": "2026-11-30T19:05:10.160Z",
+          "metadata": {
+            "format": "SafeTensor",
+            "fp": "bf16"
+          },
+          "hashes": {
+            "AutoV1": "112616B5",
+            "AutoV2": "DD1C32C01E",
+            "SHA256": "DD1C32C01E318AEFE6E8703FD6E443C4DF70DFEF182BCD818DBF600A36C33F68",
+            "CRC32": "C20BF808",
+            "BLAKE3": "6D9E010686D346FC0AE2EFDF76C6552F092A81A1BD01DEE44A57824CFEEEE51C",
+            "AutoV3": "AEE3BE091BD0",
+            "SHA256_12": "DD1C32C01E31"
+          },
+          "primary": true,
+          "downloadUrl": "https://civitai.com/api/download/models/3496371?fileId=3407528"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cab77612-a206-4ffd-84d0-ac6b98263a8a/original=true/150726321.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "U7AwJZM{Il-=00I8%FM_jA54IS=$^-xVIAXq",
+          "type": "image",
+          "metadata": {
+            "hash": "U7AwJZM{Il-=00I8%FM_jA54IS=$^-xVIAXq",
+            "size": 2573585,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 3615672529,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,Create a surreal experimental anime fashion illustration of a mysterious girl suspended upside down in an endless black liquid void, wearing an oversized midnight-blue technical jacket, sculptural futuristic headphones, iridescent accessories and layered avant-garde streetwear. Her enormous luminous aqua-green eyes look directly at the viewer through a circular whirlpool of liquid chrome and translucent blue glass. Compose the image with extreme close-up perspective, dramatic foreshortening and unexpected cropping, placing her face near the lower-left corner while immense fluid ribbons sweep diagonally across the frame. Thick reflective mercury-blue liquid spirals around her body, interrupted by tiny holographic butterflies, delicate golden botanical ornaments and intricate fluorescent hand-drawn symbols. Build a carefully controlled complementary palette of deep ultramarine and molten amber-gold, enriched with electric cyan highlights and tiny violet reflections. Render the liquid with physically convincing reflective surfaces, liquid refraction, colorful thin-film interference, stretching highlights and suspended droplets, while the character remains unmistakably hand-drawn anime illustration with exquisitely detailed eyes and confident expressive contours. Add intense analog film grain, chromatic aberration, prismatic color separation, subtle halftone screening, soft lens bloom and delicate optical distortions near the edges. The composition feels hypnotic, luxurious and strangely melancholic, like an experimental anime fashion editorial submerged in liquid light.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3be549a3-37fd-4fd5-8a20-3366956f5768/original=true/150726311.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UQFZ4oE1D%xu~q9GM{jYakjvt7WBRjWUo1Rk",
+          "type": "image",
+          "metadata": {
+            "hash": "UQFZ4oE1D%xu~q9GM{jYakjvt7WBRjWUo1Rk",
+            "size": 2958112,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 3212436491,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,A surreal fashion-editorial photograph of a beautifully illustrated anime girl standing inside a real abandoned Victorian greenhouse overtaken by lush tropical vegetation. The entire greenhouse is photorealistic: aged iron framework, dusty broken glass, water-covered tiles, giant monstera leaves, translucent hanging plants, condensation droplets and dramatic shafts of late-afternoon sunlight. The anime girl has long white-blonde hair tied with thin green ribbons, luminous jade eyes and a thoughtful expression. Her outfit combines modern Japanese streetwear with botanical couture: an oversized pale linen shirt, dark forest-green technical corset, asymmetric skirt, transparent rainproof sleeves, intricate botanical embroidery and leather platform shoes. Frame her through enormous out-of-focus leaves in the immediate foreground, using a striking circular composition that draws the eye toward her face. The camera is positioned slightly below her eye level, making the glass roof tower dramatically behind her. Use a restrained harmony of emerald, desaturated mint, champagne ivory and muted terracotta, with warm sunlight creating delicate complementary highlights. Keep the anime character elegantly illustrated with delicate contours while all plants, glass and architecture retain convincing real-world photographic texture. Use a 50mm cinematic lens, shallow depth of field, creamy botanical bokeh, realistic atmospheric mist, soft halation, delicate chromatic aberration and organic 35mm film grain. Luxurious, mysterious and beautifully dreamlike.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e0107e42-15cb-4e28-8e13-de218b26e68f/original=true/150726295.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UCNmNtES_MksH;IUyY%dF:VBtiwQ?vD*-T-;",
+          "type": "image",
+          "metadata": {
+            "hash": "UCNmNtES_MksH;IUyY%dF:VBtiwQ?vD*-T-;",
+            "size": 2676418,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 55197307,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,Create a wildly imaginative high-end anime editorial portrait of a playful girl with voluminous chestnut hair, enormous expressive sapphire-blue eyes and scattered freckles, caught in a dynamic twisting pose as if falling through a shattered digital dream. Dress her in an extravagant fusion of Y2K streetwear, translucent club fashion and experimental idol couture: iridescent ruffled sleeves, a cropped holographic jacket, layered pleated fabric, tiny enamel charms, crystal hair clips and oversized graphic accessories. Her hair spirals into complex weightless shapes around her head, mixed with floating black glass fragments, transparent plastic sheets and miniature colorful symbols. Use a luminous opalescent palette of powder lavender, milky white, soft baby pink and icy turquoise, with strategically placed acid-lime highlights. Introduce subtle RGB separation, analog-video ghosting, chromatic edges, fine halftone patterns and shimmering holographic reflections. Compose the portrait with dramatic foreshortening and selective focus, preserving exquisite detail in the eyes and delicate skin while the outer composition breaks into abstract graphic movement. Combine clean cel-shaded shapes with painterly pastel transitions and intricate reflective materials. The atmosphere is dreamy, futuristic, youthful and slightly surreal, like a luxury Japanese fashion illustration from an alternate digital universe.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e91c8096-a42f-4507-a74b-1a70050c2a81/original=true/150726293.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "U9C$_TqK8#%L0C?q^~M|~oWVD,n6H_r^.5WS",
+          "type": "image",
+          "metadata": {
+            "hash": "U9C$_TqK8#%L0C?q^~M|~oWVD,n6H_r^.5WS",
+            "size": 2645215,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 1668480798,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,Create an extraordinary cinematic anime illustration set on a narrow metal balcony overlooking a sprawling futuristic industrial city at night. A mysterious girl with long windswept olive-green hair leans across a rusty railing, wearing an oversized charcoal utility bomber, layered khaki streetwear, a cropped technical vest, silver ear cuffs and worn platform sneakers. Behind her, a relaxed young man in a dark tailored streetwear coat stands beneath an orange streetlamp, while a distant silhouette watches the city. Compose the scene from a dramatic elevated angle, with enormous architectural beams cutting diagonally through the foreground. Below them, thousands of luminous acid-yellow windows, elevated railways, pipes and neon signs dissolve into atmospheric haze. Build a deliberate split-complementary palette of deep petroleum blue, moss green, radioactive chartreuse and glowing peach-orange. Use soft cinematic bloom, beautiful atmospheric perspective, luminous reflections, subtle film grain and delicate color bleeding. Render the characters with confident anime linework, sophisticated facial anatomy and expressive windblown hair, while the environment combines intricate architectural details with simplified painterly masses. The image should feel nostalgic, restless, urban and strangely romantic, like a breathtaking frame from an experimental animated feature.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a035b73c-e36b-48ac-82d6-3b44d06a123b/original=true/150726184.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UOO3^I9Fx]-;?boe%2of.8t6V@WW~qxuM{oe",
+          "type": "image",
+          "metadata": {
+            "hash": "UOO3^I9Fx]-;?boe%2of.8t6V@WW~qxuM{oe",
+            "size": 1851371,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 2838460874,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,anime girl in a stylized monochrome fashion outfit with vivid orange harness accents, standing on a bright industrial catwalk or scaffold walkway, full-body fashion shot, white structural background with soft atmospheric haze, black fluttering fragments drifting across the frame, long ribbons and straps caught in the wind, hair lifted naturally by a side breeze, elegant but dynamic pose, soft directional sunlight from above and slightly behind, luminous rim light along the silhouette, gentle bloom in the highlights, clean negative space, editorial composition, photogenic low-angle framing, subtle depth of field, restrained palette of white, charcoal, and saturated orange, refined contrast, slightly overexposed whites, airy cinematic atmosphere, soft lens haze, delicate chromatic aberration only at the brightest edges",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1,
+                "unmatched": true
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple",
+            "unmatchedResources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora"
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d0e9d2a2-bfde-46ec-a0fd-30bc1a12daec/original=true/150726288.jpeg",
+          "nsfwLevel": 2,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UGID$$w{0iK5~njcxZNxw|ofOqIq%2aeEgj]",
+          "type": "image",
+          "metadata": {
+            "hash": "UGID$$w{0iK5~njcxZNxw|ofOqIq%2aeEgj]",
+            "size": 2511650,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 1120044839,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,A breathtaking cinematic anime action illustration of a mint-green-haired girl with enormous feathered wings running through a crowded neon-lit entertainment district at night. Her fashion combines celestial mythology with futuristic streetwear: a cropped black technical tank, layered white utility skirt, asymmetric harness straps, polished silver arm guards, sport-tech accessories and high-fashion platform boots. A small luminous orange identification sticker rests against her cheek. Capture her from a daring low-angle perspective as she leaps over the street, one wing unfolding toward the camera and her loose clothing sweeping behind her. Surround the figure with blurred pedestrians, golden shop signs, dangling lanterns, reflections on wet pavement and streaks of colorful city light. The environment should glow with rich amber, vintage yellow and moss-green illumination, while dark charcoal shadows provide depth and restrained coral highlights add excitement. Use complementary green-red tension softened by a predominantly golden atmosphere. Render with delicate but confident anime contours, refined face and feather details, atmospheric bloom, subtle motion blur and light photographic grain. The composition should feel spontaneous, exhilarating and emotional, combining the glamour of a futuristic fashion editorial with the immersive atmosphere of an animated film.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/48ad613f-a49f-4ca5-a982-4457b9bfd4c5/original=true/150726299.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UjMaIyWB~p%Mt2xuxuj=%gxuM{t7xuWYM{of",
+          "type": "image",
+          "metadata": {
+            "hash": "UjMaIyWB~p%Mt2xuxuj=%gxuM{t7xuWYM{of",
+            "size": 1949587,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 3957803714,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,An unconventional anime editorial illustration featuring two stylish characters standing back-to-back within an abstract white urban environment. The first has short windswept black hair, sharp gray-blue eyes and a confident upward gaze. The second has longer feathered dark hair and a quiet mysterious expression. Their outfits combine avant-garde designer streetwear, technical motorcycle clothing and experimental tactical fashion: oversized structured jackets, asymmetrical cropped layers, graphite utility fabrics, vivid orange harness belts, exposed zippers, reflective panels and sculptural sneakers. Capture them through dramatic low-angle perspective with exaggerated foreground proportions, one character slightly closer to the viewer. Behind them, fragmented architectural forms and torn black shapes explode outward like broken silhouettes, while thin orange ribbons connect their poses. Build a striking high-key palette of porcelain white, ink black, muted blue-gray and saturated tangerine, with subtle cold lavender shading along the contours. Use crisp anime faces, strong directional lighting, expressive ink fragments, graphic cel-shading, selective chromatic fringing and beautiful soft lens bloom. The image should feel like a premium futuristic street-fashion cover with incredible visual rhythm, dynamic negative space and experimental editorial energy.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/78cb0326-d4e4-4146-ac2e-2dd6ab6446ae/original=true/150726300.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "UKOWd54=gNsktTIuD*s*_M${xH.7o$%1-n%L",
+          "type": "image",
+          "metadata": {
+            "hash": "UKOWd54=gNsktTIuD*s*_M${xH.7o$%1-n%L",
+            "size": 2705123,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 1832492162,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,A luminous avant-garde anime illustration of a graceful long-haired girl reclining weightlessly among an explosion of flowers, translucent fabrics and floating designer accessories. Her hair is a deep ultramarine blue, twisting into elegant calligraphic ribbons as she turns her face toward the viewer with a quiet knowing smile. Style her in a beautiful fusion of contemporary luxury sportswear and floral couture: a cropped sculptural ivory blouse, a translucent technical jacket, delicate embroidered floral details, luminous white platform shoes, layered ribbon straps and a high-fashion skirt partially hidden by blossoms. Surround her with white lilies, tiny daisies, orange marigolds, lavender-blue flowers, fresh green leaves and delicate floating petals. Use a refined tetradic-inspired harmony built around cobalt blue, pale citron green, vivid marigold orange and soft lavender, unified by creamy ivory negative space. The character's pose should create a dramatic sweeping diagonal through the composition, with floral clusters providing a rhythmic counterbalance. Render with elegant clean anime linework, pearlescent highlights, translucent fabric reflections, subtle watercolor edges, iridescent chromatic shifts and soft luminous bloom. The finished illustration should feel ethereal, extravagant and surprisingly modern, like a dreamlike haute-couture fashion campaign.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8a2a494d-a9c0-4365-b41f-13569ca7208b/original=true/150726303.jpeg",
+          "nsfwLevel": 2,
+          "width": 1152,
+          "height": 1536,
+          "hash": "ULL;Hq,^J5?HVG_4pJD*_MISM^9GpIMw-ox]",
+          "type": "image",
+          "metadata": {
+            "hash": "ULL;Hq,^J5?HVG_4pJD*_MISM^9GpIMw-ox]",
+            "size": 2511814,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 2066852164,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,Create an extraordinary close-up anime fashion illustration of a mischievous young woman with dark forest-green hair, soft lavender highlights and warm amber eyes, leaning dynamically toward the viewer. Her flowing hair sweeps through the composition in enormous elegant curves, decorated with tiny white daisies and glowing botanical particles. Dress her in a creative fusion of experimental urban streetwear and organic fashion: an oversized translucent windbreaker with pale-violet reflections, a dark cropped top, flowing utility straps, transparent technical accessories and delicate botanical embroidery. One hand reaches upward, holding the edge of a transparent visor as ribbons of fabric and leaves spiral around her. Use a high-key palette of milky white, vivid chartreuse, deep forest green and soft periwinkle shadows, with restrained warm coral highlights around the eyes and cheeks. Strong diffused sunlight creates radiant overexposed edges and translucent color projections. Render with sharp expressive anime eyes, fluid ink contours, softly blended cel-shading and painterly flashes of saturated botanical color. Add subtle lens bloom, tiny prismatic edge artifacts, deliberate negative space and motion-driven composition. The image feels fresh, artistic, rebellious and full of youthful springtime energy.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/58b02e11-f361-464c-8aa5-c6c2c51cfea7/original=true/150726305.jpeg",
+          "nsfwLevel": 1,
+          "width": 1152,
+          "height": 1536,
+          "hash": "U7I4n,?w00%29sNZ=}uP0054rWs+9E^kpJS%",
+          "type": "image",
+          "metadata": {
+            "hash": "U7I4n,?w00%29sNZ=}uP0054rWs+9E^kpJS%",
+            "size": 2685914,
+            "width": 1152,
+            "height": 1536,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "RNG": "CPU",
+            "seed": 2182751703,
+            "Model": "krea2_turbo_fp8_scaled",
+            "steps": 8,
+            "width": 1152,
+            "hashes": {
+              "model": "eb4dd8c612",
+              "lora:Yoneyama_Mai": "aee3be091bd0"
+            },
+            "height": 1536,
+            "prompt": "<lora:Yoneyama_Mai:1>,An explosive anime illustration of a silver-haired futuristic street-fashion heroine reaching dramatically toward the viewer, her hand enormously foreshortened in the foreground. Her brilliant amber eyes shine beneath tangled platinum hair, and her face carries a confident almost mischievous expression. Dress her in an original combination of high-fashion ravewear, experimental streetwear and cybernetic couture: translucent pearl-white ruffles, sculptural black shoulder pieces, complex harness straps, metallic orange accessories, iridescent jewelry and fragmented holographic ornaments. Surround her with a chaotic storm of orange rings, suspended chrome shards, broken typography-like graphics, neon ribbons and abstract ink fragments. Use strong contrasting masses of near-black graphite, pearlescent white and vivid molten orange, balanced by subtle ultraviolet and cool lavender reflections. Compose the scene as a dramatic wide-angle shot with exaggerated perspective and sophisticated directional movement. Render the eyes, hands and expression in sharp anime detail, while the environment becomes a whirlwind of hand-painted graphic marks, prism distortions, glossy reflections, halftone textures and soft optical bloom. The final image should feel like an extravagant underground electronic music poster crossed with a luxury futuristic anime fashion campaign.",
+            "Version": "neo-2.33",
+            "sampler": "Euler",
+            "Module 1": "qwen_image_vae",
+            "Module 2": "qwen3vl_4b_fp8_scaled",
+            "cfgScale": 1,
+            "resources": [
+              {
+                "hash": "aee3be091bd0",
+                "name": "Yoneyama_Mai",
+                "type": "lora",
+                "weight": 1
+              },
+              {
+                "hash": "eb4dd8c612",
+                "name": "krea2_turbo_fp8_scaled",
+                "type": "model"
+              }
+            ],
+            "Model hash": "eb4dd8c612",
+            "Schedule type": "Simple"
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        }
+      ],
+      "downloadUrl": "https://civitai.com/api/download/models/3496371",
+      "_sha256": "dd1c32c01e318aefe6e8703fd6e443c4df70dfef182bcd818dbf600a36c33f68",
+      "_civitai_api": "https://civitai.com/api/v1/model-versions/by-hash/dd1c32c01e318aefe6e8703fd6e443c4df70dfef182bcd818dbf600a36c33f68"
+    }
+  },
+  "baseModelFile": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+  "trainedWords": [
+    {
+      "word": "white",
+      "count": 6,
+      "metadata": true
+    },
+    {
+      "word": "yellow",
+      "count": 4,
+      "metadata": true
+    },
+    {
+      "word": "blue",
+      "count": 4,
+      "metadata": true
+    },
+    {
+      "word": "orange",
+      "count": 4,
+      "metadata": true
+    },
+    {
+      "word": "frilled",
+      "count": 3,
+      "metadata": true
+    },
+    {
+      "word": "green",
+      "count": 3,
+      "metadata": true
+    },
+    {
+      "word": "translucent",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "sleeveless",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "and blue",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "red",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "pink",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "with a gentle",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "almost magical",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "black",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork depicting a blonde",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blue-eyed girl with a small nose and delicate features",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gazing through a rusty",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "brown metal fence with visible cracks and wear. The girl's expression is sorrowful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with slightly teary eyes reflecting sunlight. She wears a white headband with a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pink bow. The background shows a clear",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blue sky with a soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "warm gradient and a distant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blurred green landscape. The sunlight casts a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "golden glow over the scene",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "highlighting the girl's face and the fence's texture. The image has a nostalgic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost melancholic atmosphere",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing the girl's emotional state and her confinement within the fenced area.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This is a digital artwork featuring a dynamic and abstract composition. At the center is a young woman with long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing hair and striking yellow eyes. She is dressed in a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "short-sleeved dress with a blue ribbon at the waist. Her right hand is raised",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fingers spread",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "as if casting a spell or reaching out. Surrounding her are numerous bright orange and yellow geometric shapes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "including triangles and circles",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "that are scattered and appear to be in motion. Her left arm is partially obscured by a blue",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "crystalline structure that resembles a gem or magical artifact. The background is a chaotic mix of dark green and black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with abstract patterns and lines that add to the sense of motion and energy. The overall style is highly detailed and vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on contrasting colors and dynamic composition. The image has a futuristic and magical feel",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with elements that suggest a combination of science fiction and fantasy. The artist uses a bright",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost neon color palette to create a sense of excitement and energy.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork depicting a young woman with long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark green hair and braided sections. She has a slender",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "delicate face with a serious expression and is wearing a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sleeveless top with gold jewelry",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "including bracelets and rings. Her right hand is partially raised",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fingers slightly curled. The background is a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "golden-yellow with swirling",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flame-like patterns and floating",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "spherical particles. Her hair and some particles are illuminated by a bright",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white light source from the upper right. The image has a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost fluid composition",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a curved",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white border on the left. The overall style is reminiscent of Japanese anime",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on warm",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing colors and fluid motion.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork depicting a nighttime cityscape viewed from a high balcony. In the foreground",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a blonde woman with long hair and blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wearing a dark",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "form-fitting dress with a white cross",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "stands with her back to the viewer",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "looking over the city. Her hair is illuminated by a glowing orange light. To her right",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a brown-haired man in a dark suit with a white shirt and red tie stands",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "looking at her with a surprised expression. The balcony has a black metal railing. The background showcases a brightly lit",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "green-hued city with numerous yellow and white lights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and tall",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "orange-lit buildings. The sky is dark green with scattered stars",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and the overall mood is mysterious and slightly dramatic. The artist uses dynamic lighting and vivid colors to create a sense of depth and atmosphere.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital artwork of a young woman with pale skin and striking blue eyes. She has short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white hair with black and gold streaks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her face is adorned with gold and black paint-like markings. Her expression is neutral",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with slightly parted lips. Black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ink-like swirls and splashes surround her head",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost magical effect. She is wearing a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "off-shoulder top",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and the background is a simple white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "making her and the black swirls stand out prominently. The style is modern and slightly abstract",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on contrasting colors and textures. The image has a slightly ethereal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "mystical quality.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style artwork depicts a dynamic nighttime scene in a brightly lit",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bustling urban alleyway. The central figure is a young woman with teal green hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "large white wings",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a surprised expression. She is dressed in a black and white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "form-fitting outfit with bandages on her arms and legs",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "suggesting a warrior or angelic character. Her eyes are wide",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small bandage is visible on her left cheek. She is mid-air",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her right arm raised and her left arm bent",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "as if she is being pulled or has just been pushed. The background is filled with neon signs in Japanese",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing in vibrant colors like red",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "illuminating the alleyway. The alley is lined with buildings",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and the light from the neon signs creates a warm",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "yellow-orange glow. In the foreground",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "on the right",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "there is a silhouette of another person with dark hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "partially obscured. The overall composition is dynamic and energetic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on the central character's surprise and the vivid",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful urban environment. The artist uses a combination of bright and dark colors to create a sense of motion and surprise.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style illustration of a young girl with short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wavy brown hair and large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "expressive blue eyes. She is lying down with her head slightly tilted to the right",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gazing downward with a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost melancholic expression. Her right hand is partially visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "resting near her face. The background is a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful garden with a mix of green",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and yellow hues",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "featuring small flowers and a blurred",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bokeh-like effect. The girl's face is illuminated by a soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "warm light",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a contrast with the darker",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "shadowed areas of her hair. The overall style is reminiscent of Japanese anime",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with bold",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dynamic lines and a rich",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful palette. The image has a dreamy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "surreal quality",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing the girl's serene",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "contemplative mood.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style drawing of two female characters standing together. The character on the left has long pink hair with yellow highlights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "red horns",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and blue eyes. She wears a pink jacket with black straps",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white high-waisted pants with pink stripes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and white sneakers. Her right arm is raised",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "holding a pink and blue staff with a yellow tip. The character on the right has short blue hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a black beret. She wears a blue off-shoulder top",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "black high-waisted skirt with white stripes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and white sneakers with blue accents. She holds a white jacket with blue and pink stripes in her left hand and a blue bead necklace in her right. Both characters have fair skin and slender builds. The background is a simple white with a subtle gray marble pattern. The overall style is modern and futuristic with a focus on contrasting colors and accessories.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This is a digital anime-style illustration depicting a young girl with curly brown hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wearing a dark blue sailor-style school uniform with a red necktie. She is shown from a top-down perspective",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her head tilted back and eyes looking upwards",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of depth and motion. Her right hand is reaching forward with fingers spread",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "while her left hand holds a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heart-shaped object. White",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "paper-like fragments are scattered around her",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a dynamic and somewhat chaotic feel to the image. Her skin is fair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her expression is slightly curious",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heart-shaped tongue piercing visible on her lower lip. The background is a blurred",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark gradient",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "focusing attention on the girl. The overall composition and use of light and shadow give a three-dimensional effect",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "enhancing the sense of movement and depth. The illustration is highly detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with careful attention to the texture of her hair and the folds in her uniform. The color palette is primarily dark with contrasting red and white elements",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding to the visual impact.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style illustration features a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "androgynous character with a striking",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dynamic pose. The character has light blue and black curly hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with the blue strands flowing upwards and the black strands falling to the sides. They have large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "expressive green eyes that are focused intently forward. The character's skin is pale",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and they are wearing a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sleeveless shirt with a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "V-shaped pattern on the chest. Their hands are clenched into fists",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and they are holding a long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "thin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "black-and-yellow spear that is angled upward. \n\nSurrounding the character are abstract",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "swirling patterns in black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and yellow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a sense of motion and energy. These patterns resemble broken glass or fractured light",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a sense of chaos and intensity to the image. The background is a blurred",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gradient mix of white and light grey",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which helps to highlight the character and the vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dynamic elements around them. An exclamation mark is prominently displayed above the character's head",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing a moment of surprise or realization. The overall style is highly detailed and dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on movement and emotional expression. The image is both visually striking and emotionally intense.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital artwork of a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "light-skinned",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "androgynous child with short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blonde hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and blue eyes. The child is gazing upward with a serene expression",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "surrounded by small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white butterflies. They are wearing a detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "black and white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Victorian-style dress with lace and floral patterns. The child's delicate hands are partially visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "resting near their chest. The background is a soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gray gradient with subtle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "circular",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white patterns. The child's skin is smooth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and their facial features are soft with a slight blush on their cheeks. The butterflies are in various positions",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "some near the child's face and others near their hands. The overall style is delicate and ethereal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pastel color palette. The image has a soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and gentle atmosphere.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style illustration of a young girl with long brown hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adorned with a white and blue ribbon. She has large blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a small nose",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a slight blush on her cheeks. She is wearing a white frilled dress with a purple bow at the chest",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and yellow earrings. Her right arm is raised",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her fingers slightly curled. The background is blurred with floating black and colorful fragments",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a dynamic and slightly chaotic effect. The girl's expression is focused and determined. The overall color palette is soft with white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and purple hues. The style is reminiscent of Japanese anime with detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "expressive facial features and a sense of movement in the hair and background elements.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital drawing of a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "androgynous character with large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "shimmering purple eyes. They have short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "messy black and white hair with light reflecting off it. The character's expression is slightly surprised or curious",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with their mouth slightly open. They have light freckles on their cheeks. The background is a simple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "solid gray",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "making the character's face and eyes the focal point. The drawing uses a monochromatic color scheme with subtle purple highlights in the eyes and light reflections. The character's hair and eyes are detailed with white highlights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a sense of depth and movement. The overall style is semi-realistic with a focus on expressive",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "large eyes and a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost ethereal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "light effect. The character's upper body is partially visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "showing a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ribbon-like accessory. The image has a soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost magical quality",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "enhanced by the light reflections and the character's gentle expression.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork depicting a female angel with white wings",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark brown hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and blue skin. She is crouched with a playful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "mischievous smile",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "looking to the side. She wears a red dress with a large ribbon tied at the back. The background features blurred red metal structures",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "suggesting an industrial setting. Sunlight filters through",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a warm",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing effect. Her wings are large and detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with feathers clearly defined. The image has a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "slightly chaotic feel",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with wind-blown hair and ribbon adding motion. The overall color palette includes reds",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "whites",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blues",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and warm light tones.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style artwork depicts a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "androgynous character with white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "spiky hair and red eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sitting amidst a chaotic scene. The character has black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "feathered wings extending from their back and is dressed in a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "short-sleeved shirt with red straps",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and black pants. Their expression is intense",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with slightly parted lips and a focused gaze. The character is surrounded by white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "crumpled papers that are flying in various directions",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of movement and disorder. They are positioned in the lower left of the image",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with their knees drawn up to their chest. The background features a metallic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "industrial-looking structure with vertical and horizontal bars",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a sense of confinement. The colors are predominantly white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and red",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with subtle grey and blue hues in the background. The lighting is bright",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "highlighting the character's white hair and the red in their eyes and straps. The overall composition is dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with the flying papers adding a sense of motion and tension. The artwork uses a combination of sharp lines and soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blurred edges to create a sense of depth and realism.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork depicting a close-up of a young woman with light brown hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "partially covered by a frilled white hair accessory. She is lying on her side with her eyes gently closed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "resting her cheek on a patterned black and white surface. Her right hand",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with slender fingers",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "is gently touching a small white flower near her mouth. The background is blurred with soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pastel colors and scattered white petals",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a dreamy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "serene atmosphere. The woman's skin is fair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her facial features are delicate with a slight",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "peaceful expression. The overall composition emphasizes a sense of tranquility and gentle beauty.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork of a young woman with short black hair and pale skin. She wears a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sleeveless top with a choker. Her eyes are large and brown",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and she has a subtle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gentle smile. She stands in a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "softly blurred background filled with a variety of colorful flowers",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "including red",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and purple blooms. Her right hand is partially visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fingers gently curled. The flowers are hanging in clusters",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a floral",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "atmosphere. The woman's delicate",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "slender frame and the soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pastel colors give the image a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ethereal feel. The artist's signature",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "\"Kiyomizu",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "\" is visible in the bottom right corner.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style artwork depicts a close-up of a young person with short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark purple hair and large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "reflective blue eyes. The subject's face is turned slightly upward",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with tears streaming down their cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of sadness or emotional distress. The person's skin is pale",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and their facial expression is calm yet melancholic. Soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white petals are gently falling around their face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a delicate",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost ethereal touch to the scene. The background is blurred and light",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "focusing attention on the subject's emotional expression. The artist uses a pastel color palette",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with subtle gradients and soft lighting to enhance the emotional impact. The overall composition is delicate and evocative",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "capturing a moment of quiet sorrow. The image is highly detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with careful attention to the subject's eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which are slightly teary and reflect light",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding to the sense of vulnerability. The petals and gentle lighting contribute to a serene",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost dream-like atmosphere.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style illustration depicts a young woman with long brown hair and pink eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "falling upside down against a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "turquoise-blue background. She wears a blue and white school uniform with a pink tie",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a beige cardigan",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and white socks with blue shoes. Her expression is one of surprise or distress",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her mouth slightly open and her eyes wide. Surrounding her are various pastries and desserts",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "including a croissant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "macaron",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "chocolate truffle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and strawberry",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "all floating in mid-air. Her right hand is raised to her face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her left leg is bent at the knee",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her foot prominently in the foreground. The pastries are detailed with realistic textures",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "contrasting with the soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful background. The composition is dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with the desserts and her body creating a sense of motion and chaos. The overall color palette is bright and cheerful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "despite the woman's surprised expression. The image uses a combination of sharp and blurred elements to create a sense of depth and movement. The artist's signature is not visible.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital artwork featuring a close-up",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "intimate portrait of two women with blue skin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "facing each other with their foreheads almost touching. Both women have dark",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wavy hair partially covering their eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which are highlighted with pink and red hues. Their expressions are calm and slightly reflective. The background is a gradient of warm yellow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and pink",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blending into cooler blue and purple tones. The women's skin has a subtle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "textured pattern resembling scales. The image uses vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "contrasting colors and soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing light to create a surreal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost dream-like atmosphere. The style is reminiscent of contemporary digital art with a focus on emotional and visual contrast.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork depicting two characters on a rooftop at night. The foreground character",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a young man with short black hair and a black school uniform",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sits with a contemplative expression. In the background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a girl with long silver hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "red eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a white and black school uniform is crouched",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ready to leap. Her uniform is slightly disheveled",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and she has a determined look. The rooftop is metallic with railings",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and the cityscape below is illuminated by neon lights in blue",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "purple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and pink hues. Tall buildings with bright windows and signs are visible in the distance. Red and pink clouds in the night sky add a dramatic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost futuristic atmosphere. The overall color palette is dark with vibrant neon accents",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of tension and movement. The composition emphasizes the contrast between the characters' emotions and the bustling city below.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style illustration features a young woman with short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "light brown hair adorned with a delicate white flower headband. She has fair skin and is depicted in a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "action-oriented pose",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "holding a large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "metallic chain with both hands. Her expression is determined and slightly open-mouthed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "as if she is shouting or calling out. She is dressed in a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sleeveless top with a frilled",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ruffled edge",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her bare shoulders and upper arms are visible. The background is a bright",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gradient blue",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of depth and movement. Small white petals are scattered around her",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a touch of whimsy to the scene. The chain she holds is prominently positioned in the foreground",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "slightly blurred to emphasize its motion. Her right arm is raised higher than her left",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her body is slightly turned to the right. The overall color palette is soft with warm and cool tones",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and the light source appears to be from the upper left",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "casting subtle shadows. The image conveys a sense of urgency and strength",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost ethereal quality due to the soft colors and delicate details.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style illustration of a young woman with long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing pink hair adorned with red and pink flowers. She has blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a slight smile showing her teeth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a bandage on her cheek. Her outfit is pink and futuristic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with glowing elements and cables. She's wearing a pink scarf and has a pink heart-shaped accessory on her chest. The background is a solid",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bright teal color. Her hair and clothing have a shiny",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost plastic-like texture. The image has a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "slightly blurred effect",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a sense of motion. The overall style is vibrant and futuristic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on pink and teal colors.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork of a young woman with blue-black wavy hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "looking upwards with wide",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "green eyes. Her face is partially illuminated by underwater light",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a blue-purple gradient. Bubbles are floating around her",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her slightly open mouth shows a small bubble. She wears a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "net-like garment around her neck. The background is a deep blue",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "resembling an underwater scene. Her hair and eyes reflect light",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a shiny",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wet texture. The overall style is vibrant and dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on the woman's expressive face and the surrounding bubbles.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style illustration of a blue-haired woman with long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "partially nude",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "surrounded by an explosion of colorful flowers and greenery. She is lying on her side",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her legs bent and arms crossed over her chest",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "partially covering her small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bare breasts. Her skin is fair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and she has a slender",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "delicate build. Her eyes are closed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a serene expression. The background is a chaotic mix of white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and green floral elements",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "including lilies",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "roses",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and other flowers",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with some ribbon-like orange and white tendrils. The flowers and greenery are vividly colored",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a sense of movement and liveliness to the image. The woman's blue hair contrasts sharply with the colorful flowers. The overall composition is dynamic and vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on the natural beauty and elegance of both the woman and the floral elements. The style is highly detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on bright",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "contrasting colors and fluid",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "graceful lines.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style artwork of a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white-haired girl with blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "standing on a narrow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "metal walkway. She is dressed in a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "short dress with orange ribbon accents and a matching belt. Her dress has multiple ruffled layers and she is barefoot. She holds an orange ribbon in her right hand",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which is raised. Black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bird-like creatures with orange ribbons are flying around her. The background features a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "metal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "grid-like structure. The image has a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "somewhat chaotic feel with the ribbons and birds in motion. The girl's expression is focused and slightly determined. The overall color palette is black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and orange with a high-contrast",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost monochromatic style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This is a digital anime-style illustration featuring a close-up of a young woman's face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "partially obscured by out-of-focus tree branches. The woman has light blue",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "hair that is slightly tousled and falls just past her shoulders. Her large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "expressive eyes are a soft pinkish-purple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and she has long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "delicate eyelashes. Her skin is fair with a subtle blush on her cheeks. She is looking to the left with a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost melancholic expression. The background is blurred",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "muted colors of brown and pink",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing the tree branches in the foreground. The light source appears to be natural",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "casting a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pinkish glow on her face. The overall style is soft and ethereal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a pastel color palette and a focus on gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emotional expression. The illustration has a slightly dreamy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost magical quality to it",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a gentle blur effect adding to the sense of depth and focus on the woman's face.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Digital anime-style illustration of a grey-haired",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blue-eyed woman in a tight",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "shiny red and black futuristic bodysuit",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "lying on her side. She holds a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "shadowy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "phallic-shaped object in her right hand",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "positioned near her crotch. Her expression is slightly annoyed or indifferent. The background is a simple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white gradient with a grey shadow. The bodysuit is highly reflective",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing her curves and muscular build. Her left arm is bent",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her right arm is extended forward. The image has a minimalist",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "slightly moody aesthetic with a focus on the woman's form and the object she holds.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style illustration features a young woman with a delicate and ethereal appearance. She has long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing green hair with light brown highlights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "expressive eyes are a striking blue. Her skin is fair and her facial expression is one of subtle sadness or contemplation. She is wearing a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "strappy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "off-shoulder top that reveals her slender shoulders and part of her chest. Her right arm is raised",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "holding a transparent umbrella that is partially open",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "allowing light to filter through. \n\nThe background is a bright",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and slightly blurred",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a sense of motion and light. Green leaves and small white flowers are gently floating around her",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a touch of nature to the scene. The light and colors are soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on pastel greens and blues",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a calm and somewhat melancholic atmosphere. The artist uses a semi-realistic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "yet highly stylized approach",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with smooth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing lines and a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost watercolor-like texture. The overall composition is dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with the woman's head slightly tilted to the left and her gaze directed upwards. The image conveys a sense of gentle movement and quiet emotion.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital artwork depicts a stylized",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "monochromatic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "skeletal-like female character in a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost ethereal pose. The character stands with legs apart and arms crossed over her chest",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of tension and confidence. She has a short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bob-style haircut with a large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "decorative bow on the left side of her head. Her eyes are large and expressive",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a touch of liveliness to her otherwise skeletal appearance.\n\nHer skeletal structure is prominently displayed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with visible ribcage",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "spine",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and joint details. Her arms and legs are elongated and slender",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her fingers and toes slightly curled. She wears a complex",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "patterned dress that flows down to her knees",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "featuring intricate",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ribbon-like extensions that add a sense of movement and elegance. Her dress is adorned with a large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "vertical",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ribbon-like element that runs from her waist to her knees.\n\nThe background is solid black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which contrasts sharply with the white and grey skeletal elements of the character",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "making her stand out prominently. The overall style is reminiscent of Japanese anime or manga",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost mechanical",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "anatomy and a sense of surreal beauty. The image is highly detailed and uses a monochromatic color scheme to emphasize the skeletal and decorative elements.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital artwork features a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "abstract-style illustration of a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "androgynous character with a slender",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost ethereal build. The character has long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing white hair with black highlights and is dressed in a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "torn",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and partially disintegrating outfit that exposes their pale skin. They are floating or falling amidst a chaotic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful array of geometric",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "crystalline shapes and blue ribbons that swirl around them. The character's eyes are closed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and their facial expression is one of intense",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost painful emotion. Their bare feet are visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and their toes are slightly curled. The background is a stark white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "making the colorful shapes and the character's black outfit stand out sharply. The overall composition is highly dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a sense of motion and disintegration. The use of bright colors contrasts with the character's black and white appearance",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a visually striking and emotionally intense image. The style is reminiscent of modern digital anime art",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on movement and abstract elements.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital artwork features a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "surreal portrait of a woman with an intense",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost chaotic expression. She has long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "curly black hair adorned with colorful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "neon-like patterns that blend into the background. Her skin is pale",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and she has striking blue eyes that are wide open",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding to her intense expression. She is wearing a green dress with white sleeves",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which contrasts sharply with the colorful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "abstract elements surrounding her.\n\nThe background is completely black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "making the bright colors and neon patterns stand out even more. Neon-like rings and abstract shapes in red",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and blue surround her head",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a sense of movement and energy. These shapes and colors are scattered and overlapping",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding to the chaotic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost explosive feel of the artwork.\n\nHer mouth is slightly open",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "revealing a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sharp tooth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which adds to her intense",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost fierce expression. The overall style of the artwork is digital",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a highly saturated",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "neon-like color palette and a chaotic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "abstract composition that emphasizes the intensity and energy of the subject. The use of neon colors and abstract shapes gives the portrait a futuristic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost cyberpunk aesthetic.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital artwork in a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dynamic anime style features a young",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "green-eyed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "white-haired character with a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pointed nose and slightly parted lips",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "appearing to be in mid-air. The character's hair is adorned with blue and green highlights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and they are dressed in a form-fitting",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blue and black futuristic suit with metallic accents. The character's eyes are wide with a sense of urgency or surprise. Surrounding them are swirling",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "abstract patterns and shapes in blue",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "resembling water or energy. The background is a stark black with a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bright orange circle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "possibly a sun or planet",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in the upper right. The character's pose is diagonal",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with their head and upper body in the lower left and legs in the upper right",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a sense of motion and depth. The texture is smooth with a glossy finish",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing the digital medium. The overall composition is energetic and chaotic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a strong emphasis on the character's expression and the swirling patterns around them.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style artwork depicts a close-up",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "rain-splashed window through which a young woman with medium-length",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark brown hair and blue eyes is partially visible. She is holding a black umbrella with her right hand",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which is slightly blurred due to the raindrops on the window. Her expression is a mix of sadness and determination",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with slightly teary eyes and a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "determined smile. The background is a blurry",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "grayish-blue urban setting",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "suggesting a rainy city night. Water droplets are clearly visible on the window",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a sense of realism and motion to the image. The woman's face is centered",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with her eyes and mouth being the most prominent features. The overall color palette is muted",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with blues",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "grays",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and blacks dominating",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "enhancing the melancholic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "rainy-night atmosphere. The artist uses soft",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "diffused lighting to highlight the woman's face and the raindrops",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a gentle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "yet emotional",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "visual effect.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style illustration features a white-haired",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "green-eyed girl with a black halo floating above her head. She is lying on her back in a complex",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "industrial-looking setting with numerous white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "cylindrical pipes in the background. The girl is dressed in a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "oversized",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "long-sleeved shirt that covers her arms and has multiple straps and buckles. Her black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "thigh-high socks are visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her pale skin contrasts with her dark clothing. Her expression is calm yet slightly curious as she looks towards the viewer. Light and shadow play across her face and body",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding depth to the image. The overall color palette is muted with whites",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blacks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and greys dominating",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a somewhat cold",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "mechanical feel. The background pipes are intricately detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a sense of complexity to the industrial setting. The girl's hair is slightly messy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small red flower is tucked behind her right ear",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a subtle touch of color and softness to the otherwise stark image. The composition and lighting emphasize her central position",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "making her the focal point amidst the industrial backdrop.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This is a digital artwork in an anime style featuring a close-up of a young woman with a pale",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost porcelain-like skin tone. She has large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "expressive green eyes with subtle reflections and a small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "slightly parted pink mouth. Her short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bob-style hair is split into two colors: the left side is black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "while the right side is white. Her face is adorned with vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful paint splatters in yellow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which also appear on her right cheek and neck. Her left eye is partially covered by a black paint smear. The background is a deep black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "contrasting with the bright paint and her white hair. There are abstract",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "splatter-like patterns surrounding her head",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a dynamic and energetic feel to the image. Her bare shoulders are visible",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "suggesting she might be topless. The overall composition is striking",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on the contrast between her pale skin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "colorful paint",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and the dark background. The texture of the paint and splatters is vivid",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with visible brushstrokes adding a sense of motion and spontaneity to the artwork.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital artwork depicts two stylized",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "anthropomorphic characters with a futuristic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "cybernetic aesthetic. The character on the left has short",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "spiky hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a slender",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "androgynous build with pale skin. They are dressed in a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "form-fitting",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "long-sleeve top with orange accents and black pants. Their expression is serious",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and they are looking slightly to the right.\n\nThe character on the right has a more dragon-like or reptilian appearance",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with grey",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "scaled skin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and sharp",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "angular features. They have a similar slender build and are also dressed in a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "cybernetic-style outfit with orange highlights. Their head is adorned with a metallic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "helmet-like structure that has a pointed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "horn-like protrusion. They are holding the left character's waist with a mechanical arm.\n\nBoth characters are standing on a set of orange and black mechanical or robotic legs",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "which are partially visible. The background is a blurred",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "abstract mix of grey and white with black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fragmented shapes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "suggesting motion or a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "chaotic environment. The overall style is highly detailed with a focus on sharp lines and contrasting colors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a sense of futuristic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "cybernetic fantasy. The image has a dynamic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost action-packed feel",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a sense of movement and tension.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This is a digital black-and-white illustration depicting a fantastical",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "mermaid-like creature with intricate",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fish-scale patterns on her arms and legs. She has long",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flowing hair adorned with small",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "circular ornaments. Her upper body is human-like",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a modest bust",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and she has a fish-like tail with a fin at the bottom. Her face is partially hidden by her hair and a large",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fish-like mask with prominent eyes and a small mouth. The background is a simple gray with subtle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wavy patterns",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "keeping the focus on the central figure. The creature's arms and legs are wrapped in elaborate",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "scale-like textures",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a sense of movement and fluidity. The overall style is reminiscent of Japanese anime with a fantasy twist",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing detailed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "textured patterns and a graceful",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ethereal form. The image is highly stylized",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with a focus on contrast and texture to create a visually striking effect.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "This digital anime-style artwork depicts a blue-haired girl with short hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "lying on a reflective",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "neon-lit floor. She is dressed in a black",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "high-neck dress with a belt",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and her arms are positioned above her head",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "resting on a vertical metallic pole. Her eyes are half-open",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giving a slightly dazed or relaxed expression. The background is blurred but features pink neon butterfly shapes and a white",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "patterned cloth draped over a surface. The floor reflects the neon lights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "adding a futuristic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "almost cyberpunk aesthetic. To the right",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a silver",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "circular object",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "possibly a ring or small ornament",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "rests on the floor. The overall color palette is dominated by purple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and blue neon lights",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "creating a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "yet moody atmosphere. The girl's pale skin contrasts with the dark dress and the bright neon lights. The image combines elements of fantasy and modern",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "futuristic styles",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "emphasizing a sense of calm within a vibrant",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "neon-lit environment.",
+      "count": 1,
+      "metadata": true
+    }
+  ],
+  "sha256": "dd1c32c01e318aefe6e8703fd6e443c4df70dfef182bcd818dbf600a36c33f68",
+  "name": "Yoneyama Mai | Style LoRa - v1.0",
+  "type": "LORA",
+  "baseModel": "Krea 2 Turbo",
+  "links": [
+    "https://civitai.com/models/1100018?modelVersionId=3496371",
+    "https://civitai.com/api/v1/model-versions/by-hash/dd1c32c01e318aefe6e8703fd6e443c4df70dfef182bcd818dbf600a36c33f68"
+  ],
+  "hasInfoFile": true,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\yoneyama-mai-krea-2-base-epoch-10.safetensors",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "userNote": "【02_画师风格 · #07】画师 米山舞 (Yoneyama Mai) 风格\n效果：视觉冲击力极强的时尚前卫动漫风：夸张广角/俯仰透视、液态金属与玻璃折射、高饱和撞色与灵动线条。\n触发词/提示：无强制触发词（配合夸张透视/流动材质词更佳）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

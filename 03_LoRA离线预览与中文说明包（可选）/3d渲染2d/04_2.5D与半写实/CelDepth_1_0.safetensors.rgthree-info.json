@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\04_2.5D与半写实\\CelDepth_1_0.safetensors",
+  "modified": 1797085015265.579,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\04_2.5D与半写实\\CelDepth_1_0.safetensors",
+  "hasInfoFile": true,
+  "name": "赛璐璐立体景深 2.5D 风 [04_2.5D与半写实]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2916626?modelVersionId=3299636"
+  ],
+  "userNote": "【04_2.5D与半写实 · #15】赛璐璐立体景深 2.5D 风\n效果：保留二次元干净赛璐璐脸型与线条，同时注入半写实的体积光影与空间景深，兼顾“2D 美型 + 3D 空间感”。\n触发词/提示：无强制触发词\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\04_2.5D与半写实\\CelDepth_1_0.safetensors"
+    }
+  ]
+}

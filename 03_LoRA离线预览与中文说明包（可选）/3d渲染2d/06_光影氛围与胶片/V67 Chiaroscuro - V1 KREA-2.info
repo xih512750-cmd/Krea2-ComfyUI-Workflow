@@ -1,0 +1,13 @@
+{
+  "modelId": 2509646,
+  "id": 3197696,
+  "name": "V67 古典油画明暗对照法 (卡拉瓦乔/伦勃朗)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "V67 古典油画明暗对照法 (卡拉瓦乔/伦勃朗)",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【06_光影氛围与胶片 · #36】V67 古典油画明暗对照法 (卡拉瓦乔/伦勃朗)</strong></p><p>专攻暗色调强明暗对照（tenebrism）、体积光束、油画笔触与戏剧性阴影，赋予画面古典大师级雕塑性光影。</p><p><strong>触发词/提示：</strong>(chiaroscuro), dramatic, lighting, tenebrism, Rembrandt（置句首）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#36 V67 古典油画明暗对照法 (卡拉瓦乔/伦勃朗)",
+  "anomalous_custom_notes": "【06_光影氛围与胶片 · #36】V67 古典油画明暗对照法 (卡拉瓦乔/伦勃朗)\n效果：专攻暗色调强明暗对照（tenebrism）、体积光束、油画笔触与戏剧性阴影，赋予画面古典大师级雕塑性光影。\n触发词/提示：(chiaroscuro), dramatic, lighting, tenebrism, Rembrandt（置句首）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8"
+}

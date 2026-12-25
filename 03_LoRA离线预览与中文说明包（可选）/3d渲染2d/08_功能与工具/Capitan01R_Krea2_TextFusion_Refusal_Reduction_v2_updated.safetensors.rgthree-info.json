@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\08_功能与工具\\Capitan01R_Krea2_TextFusion_Refusal_Reduction_v2_updated.safetensors",
+  "modified": 1797328373802.2146,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\08_功能与工具\\Capitan01R_Krea2_TextFusion_Refusal_Reduction_v2_updated.safetensors",
+  "hasInfoFile": true,
+  "name": "文本融合层去拒画 / 提示词遵循度强化 [08_功能与工具]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.5,
+  "strengthMax": 1.0,
+  "links": [
+    "https://civitai.com/models/3008549?modelVersionId=3416236"
+  ],
+  "userNote": "【08_功能与工具 · #45】文本融合层去拒画 / 提示词遵循度强化\n效果：仅作用于 txtfusion 层（仅 29MB、几乎不改画风），大幅缓解 Krea 2 内置的过度保守/拒画倾向，恢复复杂动作与表情执行力。\n触发词/提示：无需触发词，推荐作为底层常驻 LoRA 叠用\n规格：`r64`, 29MB | 推荐权重：0.5～1.0",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\08_功能与工具\\Capitan01R_Krea2_TextFusion_Refusal_Reduction_v2_updated.safetensors"
+    }
+  ]
+}

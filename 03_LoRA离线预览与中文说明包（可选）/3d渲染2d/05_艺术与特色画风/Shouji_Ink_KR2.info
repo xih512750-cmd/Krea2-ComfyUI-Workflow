@@ -1,0 +1,13 @@
+{
+  "modelId": 2931180,
+  "id": 3317450,
+  "name": "都市暗潮墨线时尚漫画风 (Shouji Ink)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "都市暗潮墨线时尚漫画风 (Shouji Ink)",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【05_艺术与特色画风 · #26】都市暗潮墨线时尚漫画风 (Shouji Ink)</strong></p><p>并非传统水墨，而是偏都市另类潮流漫画插画风：硬朗墨线、皮革/绑带/纹身元素与高对比时尚杂志布光。</p><p><strong>触发词/提示：</strong>无强制触发词（配合都市潮流/时尚漫画词）</p><p><strong>规格：</strong>`r16`, 109MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#26 都市暗潮墨线时尚漫画风 (Shouji Ink)",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #26】都市暗潮墨线时尚漫画风 (Shouji Ink)\n效果：并非传统水墨，而是偏都市另类潮流漫画插画风：硬朗墨线、皮革/绑带/纹身元素与高对比时尚杂志布光。\n触发词/提示：无强制触发词（配合都市潮流/时尚漫画词）\n规格：`r16`, 109MB | 推荐权重：0.3～0.95"
+}

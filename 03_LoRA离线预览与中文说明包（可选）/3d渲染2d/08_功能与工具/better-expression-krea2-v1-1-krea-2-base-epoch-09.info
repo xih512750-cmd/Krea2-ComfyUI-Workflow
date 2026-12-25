@@ -1,0 +1,16 @@
+{
+  "modelId": 3072027,
+  "id": 3506157,
+  "name": "自然到夸张颜艺表情 & 侧面视角修正",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "自然到夸张颜艺表情 & 侧面视角修正",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "comical_expression"
+  ],
+  "description": "<p><strong>【08_功能与工具 · #44】自然到夸张颜艺表情 & 侧面视角修正</strong></p><p>大幅增强喜剧/夸张表情（鼓腮暴食、震惊、嫌弃、汗滴、灵魂出窍等），并修复写侧面/四分之三视角时容易转回正脸的问题。</p><p><strong>触发词/提示：</strong>comical_expression（2.5D 用 0.6–0.7；纯动漫用 0.8–1.2）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.4～1.2</p>",
+  "anomalous_custom_name": "#44 自然到夸张颜艺表情 & 侧面视角修正",
+  "anomalous_custom_notes": "【08_功能与工具 · #44】自然到夸张颜艺表情 & 侧面视角修正\n效果：大幅增强喜剧/夸张表情（鼓腮暴食、震惊、嫌弃、汗滴、灵魂出窍等），并修复写侧面/四分之三视角时容易转回正脸的问题。\n触发词/提示：comical_expression（2.5D 用 0.6–0.7；纯动漫用 0.8–1.2）\n规格：`r32`, 218MB | 推荐权重：0.4～1.2"
+}

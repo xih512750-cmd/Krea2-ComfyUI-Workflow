@@ -1,0 +1,13 @@
+{
+  "modelId": 2937585,
+  "id": 3325490,
+  "name": "面部表情与五官控制滑块 (Face Slider)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "面部表情与五官控制滑块 (Face Slider)",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【08_功能与工具 · #47】面部表情与五官控制滑块 (Face Slider)</strong></p><p>轻量级面部微调滑块：通过正负权重平滑调节眼部神采、嘴型、笑容弧度与面部神态张力，无需改提示词即可微调。</p><p><strong>触发词/提示：</strong>无需触发词，直接通过正负权重连续微调</p><p><strong>规格：</strong>`r4`, 27MB ｜ <strong>推荐权重：</strong>-1.0～1.0</p>",
+  "anomalous_custom_name": "#47 面部表情与五官控制滑块 (Face Slider)",
+  "anomalous_custom_notes": "【08_功能与工具 · #47】面部表情与五官控制滑块 (Face Slider)\n效果：轻量级面部微调滑块：通过正负权重平滑调节眼部神采、嘴型、笑容弧度与面部神态张力，无需改提示词即可微调。\n触发词/提示：无需触发词，直接通过正负权重连续微调\n规格：`r4`, 27MB | 推荐权重：-1.0～1.0"
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 128568,
+  "id": 3465556,
+  "name": "赛博朋克动漫风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "赛博朋克动漫风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "cyberpunk anime"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #21】赛博朋克动漫风</strong></p><p>高密度未来赛博都市、霓虹品红/青蓝光效、义体机械结构与硬核科幻动漫涂装质感。</p><p><strong>触发词/提示：</strong>cyberpunk anime</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#21 赛博朋克动漫风",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #21】赛博朋克动漫风\n效果：高密度未来赛博都市、霓虹品红/青蓝光效、义体机械结构与硬核科幻动漫涂装质感。\n触发词/提示：cyberpunk anime\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

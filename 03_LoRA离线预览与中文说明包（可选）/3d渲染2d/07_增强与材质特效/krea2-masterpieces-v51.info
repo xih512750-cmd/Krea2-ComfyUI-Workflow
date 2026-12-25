@@ -1,0 +1,17 @@
+{
+  "modelId": 929497,
+  "id": 3077110,
+  "name": "综合美学与画质上限提升器 (Masterpiece v5.1)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "综合美学与画质上限提升器 (Masterpiece v5.1)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "masterpiece",
+    "very aesthetic"
+  ],
+  "description": "<p><strong>【07_增强与材质特效 · #41】综合美学与画质上限提升器 (Masterpiece v5.1)</strong></p><p>全面拉高构图完成度、服饰与特效精细度及商业级二次元审美表现，最常用的通用“画质兜底”增强模型。</p><p><strong>触发词/提示：</strong>masterpiece, very aesthetic（Turbo 底模官方推荐权重 1.5）</p><p><strong>规格：</strong>`r32`, 205MB ｜ <strong>推荐权重：</strong>0.3～1.5</p>",
+  "anomalous_custom_name": "#41 综合美学与画质上限提升器 (Masterpiece v5.1)",
+  "anomalous_custom_notes": "【07_增强与材质特效 · #41】综合美学与画质上限提升器 (Masterpiece v5.1)\n效果：全面拉高构图完成度、服饰与特效精细度及商业级二次元审美表现，最常用的通用“画质兜底”增强模型。\n触发词/提示：masterpiece, very aesthetic（Turbo 底模官方推荐权重 1.5）\n规格：`r32`, 205MB | 推荐权重：0.3～1.5"
+}

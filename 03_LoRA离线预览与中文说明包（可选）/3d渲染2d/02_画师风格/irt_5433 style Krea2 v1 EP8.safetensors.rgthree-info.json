@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\02_画师风格\\irt_5433 style Krea2 v1 EP8.safetensors",
+  "modified": 1797593485885.0498,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\irt_5433 style Krea2 v1 EP8.safetensors",
+  "hasInfoFile": true,
+  "name": "插画师 Irt (irt_5433) 风格 [02_画师风格]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2688386?modelVersionId=3168112"
+  ],
+  "trainedWords": [
+    {
+      "word": "irt_5433 style",
+      "user": true
+    }
+  ],
+  "userNote": "【02_画师风格 · #04】插画师 Irt (irt_5433) 风格\n效果：柔和粉润的韩漫/轻小说封面质感，线条精致纤细、涂色温润顺滑，极擅长华丽古典与奇幻服饰。\n触发词/提示：irt_5433 style（常与 linanime 叠用）\n规格：`r32`, 224MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\irt_5433 style Krea2 v1 EP8.safetensors"
+    }
+  ]
+}

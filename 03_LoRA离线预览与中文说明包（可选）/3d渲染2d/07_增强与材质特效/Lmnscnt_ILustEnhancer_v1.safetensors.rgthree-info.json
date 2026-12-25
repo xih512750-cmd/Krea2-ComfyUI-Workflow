@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\07_增强与材质特效\\Lmnscnt_ILustEnhancer_v1.safetensors",
+  "modified": 1797257202763.3232,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\07_增强与材质特效\\Lmnscnt_ILustEnhancer_v1.safetensors",
+  "hasInfoFile": true,
+  "name": "插画光影精修增强器 (Illustration Lighting) [07_增强与材质特效]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/3063627?modelVersionId=3487525"
+  ],
+  "userNote": "【07_增强与材质特效 · #42】插画光影精修增强器 (Illustration Lighting)\n效果：润色并强化插画整体布光层次、线条精度、画面肌理清晰度与通透柔和发光感，让普通画面更具“完稿精修”光泽。\n触发词/提示：无强制触发词\n规格：`r32`, 448MB | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\07_增强与材质特效\\Lmnscnt_ILustEnhancer_v1.safetensors"
+    }
+  ]
+}

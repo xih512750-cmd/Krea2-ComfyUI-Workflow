@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\03_二次元与平涂线稿\\nnegret_krea2_linanime_v3.safetensors",
+  "modified": 1797061652872.6182,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\nnegret_krea2_linanime_v3.safetensors",
+  "hasInfoFile": true,
+  "name": "极简锐利线稿平涂 / 去 3D 主力 (v3) [03_二次元与平涂线稿]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2741033?modelVersionId=3415176"
+  ],
+  "trainedWords": [
+    {
+      "word": "linanime",
+      "user": true
+    }
+  ],
+  "userNote": "【03_二次元与平涂线稿 · #13】极简锐利线稿平涂 / 去 3D 主力 (v3)\n效果：3D 渲染转 2D 核心主力：消除 3D 油腻高光与塑料感，输出“如空气切割机般明确锐利”的闭合线稿与干净赛璐璐平涂。\n触发词/提示：linanime\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\nnegret_krea2_linanime_v3.safetensors"
+    }
+  ]
+}

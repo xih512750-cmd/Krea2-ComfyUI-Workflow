@@ -1,0 +1,16 @@
+{
+  "modelId": 3061670,
+  "id": 3484633,
+  "name": "二次元细节与色彩增强器 (HailoKnight)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "二次元细节与色彩增强器 (HailoKnight)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "AniHai"
+  ],
+  "description": "<p><strong>【07_增强与材质特效 · #39】二次元细节与色彩增强器 (HailoKnight)</strong></p><p>显著细化动漫发丝层次、眼神表现力、饱和和谐的丰富配色以及梦幻氛围光效，提升整体精致度。</p><p><strong>触发词/提示：</strong>AniHai</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#39 二次元细节与色彩增强器 (HailoKnight)",
+  "anomalous_custom_notes": "【07_增强与材质特效 · #39】二次元细节与色彩增强器 (HailoKnight)\n效果：显著细化动漫发丝层次、眼神表现力、饱和和谐的丰富配色以及梦幻氛围光效，提升整体精致度。\n触发词/提示：AniHai\n规格：`r32`, 218MB | 推荐权重：0.2～0.8"
+}

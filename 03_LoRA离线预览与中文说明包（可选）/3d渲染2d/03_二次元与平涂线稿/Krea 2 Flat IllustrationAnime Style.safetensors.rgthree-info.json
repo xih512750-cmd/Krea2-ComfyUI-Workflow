@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\03_二次元与平涂线稿\\Krea 2 Flat IllustrationAnime Style.safetensors",
+  "modified": 1797009339571.9055,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\Krea 2 Flat IllustrationAnime Style.safetensors",
+  "hasInfoFile": true,
+  "name": "现代扁平插画 / 平面动漫风 [03_二次元与平涂线稿]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2744176?modelVersionId=3086495"
+  ],
+  "trainedWords": [
+    {
+      "word": "ambleton_style",
+      "user": true
+    }
+  ],
+  "userNote": "【03_二次元与平涂线稿 · #11】现代扁平插画 / 平面动漫风\n效果：强色块平涂、干净类矢量轮廓线、大幅弱化 3D 体积阴影，呈现现代潮牌、杂志封面与平面插画风格。\n触发词/提示：无强制触发词（可选 ambleton_style）\n规格：`r16`, 109MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\Krea 2 Flat IllustrationAnime Style.safetensors"
+    }
+  ]
+}

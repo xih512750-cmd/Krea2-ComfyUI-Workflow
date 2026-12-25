@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\06_光影氛围与胶片\\zzrkrea2T-jiaopian.safetensors",
+  "modified": 1797063277193.3267,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\zzrkrea2T-jiaopian.safetensors",
+  "hasInfoFile": true,
+  "name": "日系复古胶片摄影质感 (Carlzzr) [06_光影氛围与胶片]",
+  "type": "LORA",
+  "baseModel": "Krea 2 Turbo",
+  "baseModelFile": "Krea-2-Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/2816521?modelVersionId=3176686"
+  ],
+  "userNote": "【06_光影氛围与胶片 · #38】日系复古胶片摄影质感 (Carlzzr)\n效果：官方名 Krea2_Japanese film style：赋予画面日系模拟胶片色彩曲线、细腻颗粒感、柔和动态范围与怀旧实拍镜头氛围。\n触发词/提示：无强制触发词（基于 Krea-2-Turbo 训练）\n规格：`r32`, 224MB, Turbo | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\zzrkrea2T-jiaopian.safetensors"
+    }
+  ]
+}

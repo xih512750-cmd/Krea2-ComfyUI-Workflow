@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\03_二次元与平涂线稿\\translucentAnimeStyle_v1.safetensors",
+  "modified": 1797069236888.5837,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\translucentAnimeStyle_v1.safetensors",
+  "hasInfoFile": true,
+  "name": "通透光感绘本二次元风 [03_二次元与平涂线稿]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3061354?modelVersionId=3484184"
+  ],
+  "trainedWords": [
+    {
+      "word": "translucent",
+      "user": true
+    }
+  ],
+  "userNote": "【03_二次元与平涂线稿 · #14】通透光感绘本二次元风\n效果：融合柔和透光感、戏剧化明暗大反差与细腻手绘色彩，发丝与薄纱呈现半透明光晕，适合奇幻/童话氛围。\n触发词/提示：translucent\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\translucentAnimeStyle_v1.safetensors"
+    }
+  ]
+}

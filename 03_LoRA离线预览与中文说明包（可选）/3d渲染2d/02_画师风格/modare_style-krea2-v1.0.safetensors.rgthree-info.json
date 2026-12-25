@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\02_画师风格\\modare_style-krea2-v1.0.safetensors",
+  "modified": 1797069115176.3037,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\modare_style-krea2-v1.0.safetensors",
+  "hasInfoFile": true,
+  "name": "画师 モ誰 (Modare) 风格 [02_画师风格]",
+  "type": "LORA",
+  "baseModel": "Krea 2 Turbo",
+  "baseModelFile": "Krea-2-Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3071157?modelVersionId=3498283"
+  ],
+  "trainedWords": [
+    {
+      "word": "modare_style",
+      "user": true
+    }
+  ],
+  "userNote": "【02_画师风格 · #06】画师 モ誰 (Modare) 风格\n效果：笔触松弛潇洒的现代发光感厚涂动漫风，色彩清亮明快、光影对比干脆，极具人气二次元商稿质感。\n触发词/提示：modare_style（基于 Krea-2-Turbo 训练）\n规格：`r32`, 224MB, Turbo | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\modare_style-krea2-v1.0.safetensors"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 3001800,
+  "id": 3518667,
+  "name": "极光旧梦 v1.3（SVD 轻量 r16 修复版）",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "极光旧梦 v1.3（SVD 轻量 r16 修复版）",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "极光旧梦"
+  ],
+  "description": "<p><strong>【06_光影氛围与胶片 · #33】极光旧梦 v1.3（SVD 轻量 r16 修复版）</strong></p><p>重点修复服饰结构错乱与 Krea 2 底模常见的“阴阳脸”半脸阴影分界，画面更整洁有序；r16 档位更省显存。</p><p><strong>触发词/提示：</strong>无需触发词（可选 极光旧梦）；权重 1.0–1.5，euler/simple/10步</p><p><strong>规格：</strong>`r16`, 109MB ｜ <strong>推荐权重：</strong>0.4～1.5</p>",
+  "anomalous_custom_name": "#33 极光旧梦 v1.3（SVD 轻量 r16 修复版）",
+  "anomalous_custom_notes": "【06_光影氛围与胶片 · #33】极光旧梦 v1.3（SVD 轻量 r16 修复版）\n效果：重点修复服饰结构错乱与 Krea 2 底模常见的“阴阳脸”半脸阴影分界，画面更整洁有序；r16 档位更省显存。\n触发词/提示：无需触发词（可选 极光旧梦）；权重 1.0–1.5，euler/simple/10步\n规格：`r16`, 109MB | 推荐权重：0.4～1.5"
+}

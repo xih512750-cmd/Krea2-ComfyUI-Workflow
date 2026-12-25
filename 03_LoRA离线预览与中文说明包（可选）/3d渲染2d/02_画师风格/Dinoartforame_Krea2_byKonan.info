@@ -1,0 +1,16 @@
+{
+  "modelId": 2849333,
+  "id": 3217427,
+  "name": "画师 Dino (dinoartforame) 风格",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "画师 Dino (dinoartforame) 风格",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "dinoartforame_style"
+  ],
+  "description": "<p><strong>【02_画师风格 · #03】画师 Dino (dinoartforame) 风格</strong></p><p>强笔触厚涂与粗犷块面油画感，边缘带微弱色散、强明暗反差与速涂张力，人物眼神清冷有故事感。</p><p><strong>触发词/提示：</strong>dinoartforame_style（可叠加 painterly, thick impasto）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#03 画师 Dino (dinoartforame) 风格",
+  "anomalous_custom_notes": "【02_画师风格 · #03】画师 Dino (dinoartforame) 风格\n效果：强笔触厚涂与粗犷块面油画感，边缘带微弱色散、强明暗反差与速涂张力，人物眼神清冷有故事感。\n触发词/提示：dinoartforame_style（可叠加 painterly, thick impasto）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

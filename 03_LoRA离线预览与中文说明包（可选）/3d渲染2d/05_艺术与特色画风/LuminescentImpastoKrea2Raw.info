@@ -1,0 +1,16 @@
+{
+  "modelId": 1389180,
+  "id": 3221423,
+  "name": "发光厚涂油画风 (Luminescent Impasto)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "发光厚涂油画风 (Luminescent Impasto)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "luminescent"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #24】发光厚涂油画风 (Luminescent Impasto)</strong></p><p>致敬 Leonid Afremov / Jeremy Mann 风格：刮刀厚涂油画堆叠肌理叠加绚丽荧光与夜景反光，笔触张力十足。</p><p><strong>触发词/提示：</strong>无强制触发词（可加 luminescent impasto）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#24 发光厚涂油画风 (Luminescent Impasto)",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #24】发光厚涂油画风 (Luminescent Impasto)\n效果：致敬 Leonid Afremov / Jeremy Mann 风格：刮刀厚涂油画堆叠肌理叠加绚丽荧光与夜景反光，笔触张力十足。\n触发词/提示：无强制触发词（可加 luminescent impasto）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

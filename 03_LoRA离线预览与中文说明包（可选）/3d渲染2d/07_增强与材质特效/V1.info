@@ -1,0 +1,16 @@
+{
+  "modelId": 2859882,
+  "id": 3230397,
+  "name": "湿润 / 水珠材质特效（⚠ 文件名仅叫 V1）",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "湿润 / 水珠材质特效（⚠ 文件名仅叫 V1）",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "wet"
+  ],
+  "description": "<p><strong>【07_增强与材质特效 · #43】湿润 / 水珠材质特效（⚠ 文件名仅叫 V1）</strong></p><p>元数据与 C 站原名均为 wet：为皮肤、头发、衣物与物体表面增加淋湿贴肤感、晶莹水珠、水渍反光与潮湿高光。</p><p><strong>触发词/提示：</strong>wet（强烈建议改名为 wet_V1.safetensors 防混淆）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#43 湿润 / 水珠材质特效（⚠ 文件名仅叫 V1）",
+  "anomalous_custom_notes": "【07_增强与材质特效 · #43】湿润 / 水珠材质特效（⚠ 文件名仅叫 V1）\n效果：元数据与 C 站原名均为 wet：为皮肤、头发、衣物与物体表面增加淋湿贴肤感、晶莹水珠、水渍反光与潮湿高光。\n触发词/提示：wet（强烈建议改名为 wet_V1.safetensors 防混淆）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8"
+}

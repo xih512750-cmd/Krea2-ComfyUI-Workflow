@@ -1,0 +1,16 @@
+{
+  "modelId": 3032139,
+  "id": 3444795,
+  "name": "DRKM4GE 电影级明暗对照光影",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "DRKM4GE 电影级明暗对照光影",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "DRKM4GE"
+  ],
+  "description": "<p><strong>【06_光影氛围与胶片 · #31】DRKM4GE 电影级明暗对照光影</strong></p><p>压暗环境背景并突出局部强光源，拉大明暗反差、强化材质肌理与电影暗调戏剧张力。</p><p><strong>触发词/提示：</strong>DRKM4GE</p><p><strong>规格：</strong>`r16`, 112MB ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#31 DRKM4GE 电影级明暗对照光影",
+  "anomalous_custom_notes": "【06_光影氛围与胶片 · #31】DRKM4GE 电影级明暗对照光影\n效果：压暗环境背景并突出局部强光源，拉大明暗反差、强化材质肌理与电影暗调戏剧张力。\n触发词/提示：DRKM4GE\n规格：`r16`, 112MB | 推荐权重：0.2～0.8"
+}

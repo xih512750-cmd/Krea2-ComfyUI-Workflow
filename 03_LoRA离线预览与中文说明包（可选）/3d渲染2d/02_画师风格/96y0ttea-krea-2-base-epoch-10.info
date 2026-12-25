@@ -1,0 +1,13 @@
+{
+  "modelId": 1031927,
+  "id": 3470964,
+  "name": "画师 96yottea 风格迁移",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "画师 96yottea 风格迁移",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【02_画师风格 · #01】画师 96yottea 风格迁移</strong></p><p>干净锐利的日系轻厚涂/半写实插画风，柔和粉彩色调（浅粉、浅蓝高光），人物神态静谧细腻，适合清新氛围人像。</p><p><strong>触发词/提示：</strong>无强制触发词（自然语言描述驱动）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#01 画师 96yottea 风格迁移",
+  "anomalous_custom_notes": "【02_画师风格 · #01】画师 96yottea 风格迁移\n效果：干净锐利的日系轻厚涂/半写实插画风，柔和粉彩色调（浅粉、浅蓝高光），人物神态静谧细腻，适合清新氛围人像。\n触发词/提示：无强制触发词（自然语言描述驱动）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

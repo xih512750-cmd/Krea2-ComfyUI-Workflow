@@ -1,0 +1,35 @@
+{
+  "file": "3d渲染2d\\03_二次元与平涂线稿\\Jujutsu_Kaisen_krea2.safetensors",
+  "modified": 1797179144131.213,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\Jujutsu_Kaisen_krea2.safetensors",
+  "hasInfoFile": true,
+  "name": "《咒术回战》动画截图风 [03_二次元与平涂线稿]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2896043?modelVersionId=3274022"
+  ],
+  "trainedWords": [
+    {
+      "word": "cel-shaded animation style",
+      "user": true
+    },
+    {
+      "word": "jujutsu kaisen screencap",
+      "user": true
+    },
+    {
+      "word": "jjkcapstyle",
+      "user": true
+    }
+  ],
+  "userNote": "【03_二次元与平涂线稿 · #10】《咒术回战》动画截图风\n效果：还原 MAPPA 动画/剧场版质感：冷峻赛璐璐硬阴影、利落动态线稿、低饱和暗调都市与强张力特写。\n触发词/提示：jjkcapstyle, jujutsu kaisen screencap, cel-shaded animation style\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\03_二次元与平涂线稿\\Jujutsu_Kaisen_krea2.safetensors"
+    }
+  ]
+}

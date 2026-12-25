@@ -1,0 +1,13 @@
+{
+  "modelId": 3006800,
+  "id": 3507301,
+  "name": "Krea 2 通用纯正二次元转换器 (V4)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "Krea 2 通用纯正二次元转换器 (V4)",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【03_二次元与平涂线稿 · #12】Krea 2 通用纯正二次元转换器 (V4)</strong></p><p>将 Krea 2 底模原本偏写实/3D 渲染的倾向整体拉回标准日系二次元画风，泛用性极高且不易锁死单一画风。</p><p><strong>触发词/提示：</strong>无强制触发词</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#12 Krea 2 通用纯正二次元转换器 (V4)",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #12】Krea 2 通用纯正二次元转换器 (V4)\n效果：将 Krea 2 底模原本偏写实/3D 渲染的倾向整体拉回标准日系二次元画风，泛用性极高且不易锁死单一画风。\n触发词/提示：无强制触发词\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

@@ -1,0 +1,2729 @@
+{
+  "file": "3d渲染2d\\08_功能与工具\\better-expression-krea2-v1-1-krea-2-base-epoch-09.safetensors",
+  "modified": 1798132154603.7627,
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\08_功能与工具\\better-expression-krea2-v1-1-krea-2-base-epoch-09.safetensors"
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7cf4fe22-d3a1-4665-a185-b710f2a8d793/original=true/151408820.jpeg",
+      "civitaiUrl": "https://civitai.com/images/151408820",
+      "width": 928,
+      "height": 1152,
+      "type": "image",
+      "nsfwLevel": 2,
+      "seed": 123456,
+      "positive": "comical_expression, Three-quarter view upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, crimson eyes, wearing a white fitted tank top with black suspenders and fingerless gloves at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her, enthusiastically shoving a giant forkful of tavern food into her mouth with enormously puffed-out stuffed cheeks, wide ecstatic eyes, rosy blush, and crumbs on her chin, in lush 2.5D semi-realistic digital painting style.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "euler",
+      "cfg": 1,
+      "model": null,
+      "resources": []
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/971826f0-a4b6-4496-9070-75c089967792/original=true/151408779.jpeg",
+      "civitaiUrl": "https://civitai.com/images/151408779",
+      "width": 1482,
+      "height": 1934,
+      "type": "image",
+      "nsfwLevel": 4,
+      "seed": null,
+      "positive": null,
+      "negative": null,
+      "steps": null,
+      "sampler": null,
+      "cfg": null,
+      "model": null,
+      "resources": null
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/19c747e7-8d39-4e2c-960a-40b6e33f9ec8/original=true/151408819.jpeg",
+      "civitaiUrl": "https://civitai.com/images/151408819",
+      "width": 928,
+      "height": 1152,
+      "type": "image",
+      "nsfwLevel": 4,
+      "seed": 123456,
+      "positive": "comical_expression, Three-quarter view upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, crimson eyes, wearing a white fitted tank top with black suspenders and fingerless gloves leaning at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her, recoiling slightly backward in pure visceral comedic disgust, dark gloom shadow over narrowed half-lidded eyes, deeply furrowed brows, wrinkled nose, and a twisted cringing sneer, in lush 2.5D semi-realistic digital painting style.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "euler",
+      "cfg": 1,
+      "model": null,
+      "resources": []
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0de65969-81de-4131-896c-33386e540ddf/original=true/151408822.jpeg",
+      "civitaiUrl": "https://civitai.com/images/151408822",
+      "width": 928,
+      "height": 1152,
+      "type": "image",
+      "nsfwLevel": 2,
+      "seed": 123456,
+      "positive": "comical_expression, Side profile upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, crimson eyes, wearing a white fitted tank top with black suspenders and fingerless gloves at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her, screaming in utter bug-eyed comedic shock with an enormously bulging wide white eye, tiny pinprick pupil, unhinged jaw-drop open mouth, and flying cartoon sweatdrops, in lush 2.5D semi-realistic digital painting style.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "euler",
+      "cfg": 1,
+      "model": null,
+      "resources": []
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5de8579-7f03-44ce-a03c-be867996e890/original=true/151408821.jpeg",
+      "civitaiUrl": "https://civitai.com/images/151408821",
+      "width": 928,
+      "height": 1152,
+      "type": "image",
+      "nsfwLevel": 2,
+      "seed": 123456,
+      "positive": "comical_expression, Three-quarter view upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, wearing a white fitted tank top with black suspenders and fingerless gloves slumped exhaustedly at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her as her soul leaves her body, blank white rolled-up eyes, dark vertical gloom shadow across her forehead, gaping drooling open mouth, and a comical glowing translucent white ghost spirit drifting upward out of her mouth, in lush 2.5D semi-realistic digital painting style.",
+      "negative": null,
+      "steps": 8,
+      "sampler": "euler",
+      "cfg": 1,
+      "model": null,
+      "resources": []
+    }
+  ],
+  "raw": {
+    "metadata": {
+      "sshs_legacy_hash": "ac88af03",
+      "ss_num_train_images": "125",
+      "training_info": {
+        "step": 2250,
+        "epoch": 5
+      },
+      "ss_text_encoder_lr": "0",
+      "software": {
+        "name": "ai-toolkit",
+        "repo": "https://github.com/ostris/ai-toolkit",
+        "version": "0.13.42"
+      },
+      "name": "epoch_9",
+      "ss_max_grad_norm": "1",
+      "ss_dataset_dirs": {
+        "dataset": {
+          "n_repeats": 1,
+          "img_count": 125
+        }
+      },
+      "ss_gradient_accumulation_steps": "1",
+      "modelspec.architecture": "krea2/lora",
+      "civitai_gpu_architecture": "ada",
+      "ss_lr_scheduler": "constant",
+      "ss_network_module": "networks.lora",
+      "ss_unet_lr": "0.0001",
+      "ss_network_dim": "32",
+      "ss_num_batches_per_epoch": "125",
+      "ss_max_train_steps": "2500",
+      "ss_epoch": "9",
+      "ss_steps": "2500",
+      "ss_sd_model_name": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+      "ss_num_epochs": "10",
+      "ss_full_fp16": "False",
+      "ss_lowram": "False",
+      "modelspec.implementation": "diffusers",
+      "ss_cache_latents": "False",
+      "ss_output_name": "better_expression_krea2_v1.1",
+      "ss_tag_frequency": {
+        "dataset": {
+          "comical_expression": 125,
+          "Three-quarter view close-up portrait of an orange-haired adult woman looking back over her shoulder with intense horrified disgust": 1,
+          "wild spiral dizzy eyes": 1,
+          "heavy dark cross-hatched shadow across her face": 1,
+          "sweatdrops": 13,
+          "and a grimacing frown outdoors on a ship deck": 1,
+          "in vibrant anime style.": 6,
+          "Three-quarter view dramatic low-angle close-up portrait of a brown-haired adult man in a collared shirt and coat flashing a wildly stretched": 1,
+          "glowing toothy unhinged manic grin with drool": 1,
+          "crazed bloodshot eyes": 1,
+          "and heavy dark shadow across his upper face": 1,
+          "in high-contrast full-color manhwa style.": 1,
+          "Front-facing upper-body shot of a pink-haired woman in a red-and-cream outfit leaning forward in irritated visceral disgust": 1,
+          "bright red popping anger vein on her forehead": 1,
+          "narrowed furrowed brows": 1,
+          "disgusted sideways glare": 1,
+          "and clenched grimacing sneer indoors": 1,
+          "in 2000s shonen anime style.": 5,
+          "Three-quarter view bust shot of two young women in sailor uniforms": 1,
+          "one brown-haired with a ponytail and one blonde with twin hair buns": 1,
+          "looking upward with wide goofy upturned eyes": 1,
+          "light blush": 4,
+          "and big cheesy toothy grins by classroom windows": 1,
+          "in vintage 1990s cel-shaded anime style.": 24,
+          "Front-facing close-up portrait of a reddish-brown-haired adult woman glaring forward while intensely flustered": 1,
+          "teary determined eyes": 1,
+          "bright pink blush across her cheeks": 1,
+          "and a tightly quivering smirk": 1,
+          "in crisp modern anime style.": 45,
+          "Front-facing close-up bust shot of a fiery orange-haired woman with a black headband and large round gold earrings wearing a dark cape": 1,
+          "staring sideways in deadpan exasperation with wide flat slit-pupil eyes": 1,
+          "gloom lines": 1,
+          "and a small frowning mouth": 1,
+          "Three-quarter view close-up portrait of a blonde elf woman with pointed ears and blue mage cloak giving a disgusted annoyed glare with furrowed brows": 1,
+          "narrowed green eyes": 1,
+          "a sweatdrop": 1,
+          "and a grimacing open mouth in snowy surroundings": 1,
+          "Three-quarter view close-up bust shot of a dark purple-haired adult woman in a light blue ruffled dress tilting her head back lifelessly as her soul leaves her body": 1,
+          "eyes rolled completely white and white ectoplasm foam drifting from her slack open mouth": 1,
+          "in modern anime style.": 2,
+          "Three-quarter view close-up portrait of a black-haired woman with a red ribbon intensely flustered and holding back a reaction": 1,
+          "face violently scrunched with squeezed-shut eyes": 1,
+          "heavy blushing": 1,
+          "flying sweatdrops": 1,
+          "and a tiny pinched mouth against chaotic black-and-white manga speedlines": 1,
+          "Side profile close-up of a spiky yellow-and-orange-haired young man with shut eyes and enormously puffed blushing cheeks eagerly slurping a thick bundle of ramen noodles from chopsticks in a warm lantern-lit noodle stall": 1,
+          "in vibrant glossy anime illustration style.": 1,
+          "Front-facing close-up bust shot of an orange-haired adult woman with pink sunglasses perched on her head screaming in explosive comedic rage": 1,
+          "fierce white angular eyes and a giant wide-open mouth filled with jagged shark teeth": 1,
+          "Three-quarter view upper-body shot of a short teal-haired adult woman in a futuristic red-lit cockpit leaning forward looking flustered and embarrassed": 1,
+          "wide red eyes": 1,
+          "bright blush across her cheeks": 1,
+          "and a small stunned open mouth": 1,
+          "in stylized modern anime style.": 2,
+          "Three-quarter view close-up bust shot of a black-haired adult man in a dark navy uniform with gold trim roaring in explosive comedic rage with a cigarette dangling in his open mouth": 1,
+          "bulging popping veins on his cheeks and forehead": 1,
+          "and furious wide eyes against a dark backdrop": 1,
+          "in modern shonen anime style.": 5,
+          "Front-facing close-up bust shot of a black-haired young man in a red Chinese tunic throwing his arms up and wailing comically with giant bulging tear-filled eyes and a massively stretched open mouth": 1,
+          "Front-facing close-up bust shot of a black-haired young man in a green collared shirt holding a soccer ball while grimacing in panicked horror": 1,
+          "wide pinprick-pupil eyes": 2,
+          "furrowed shadowed brow": 1,
+          "and a massively stretched toothy screaming mouth outdoors on a city street": 1,
+          "Three-quarter view bust shot of a swept-back red-haired adult man with star and teardrop cheek markings in a sleeveless purple-and-white outfit leaning forward with a half-lidded deadpan exasperated stare": 1,
+          "furrowed brows": 3,
+          "and a slightly open mouth outdoors": 1,
+          "Three-quarter view medium shot of two young men": 1,
+          "one black-haired and one spiky pink-haired": 1,
+          "sitting side by side at a wooden table competitively stuffing giant pizza and noodles into their inflated cheeks with fierce glaring cartoon eyes and dramatic speedlines": 1,
+          "in 2000s anime style.": 11,
+          "Three-quarter view upper-body shot of a messy brown-haired young man in a green-and-black tracksuit collapsed flat on the ground as if his soul left his body": 1,
+          "with blank rolled-up white eyes": 1,
+          "a gaping drooling open mouth": 1,
+          "and limp outstretched arms": 1,
+          "Three-quarter view close-up bust shot of a slicked-back black-haired young man in a green collared jacket looking sideways with a goofy deadpan half-lidded stare": 1,
+          "tiny dot pupils": 1,
+          "and a small open mouth against a blue sky": 1,
+          "Three-quarter view bust shot of a dark green-haired woman in a green robe recoiling behind her raised sleeve in pure visceral disgust": 1,
+          "dark gloom shadow over narrowed eyes": 1,
+          "and a cringing frown against a dark swirling background": 1,
+          "Three-quarter view close-up bust shot of a shirtless black-haired young man with a yellow bandana recoiling in panicked terror against icy blue speedlines": 1,
+          "huge wide bulging eyes": 1,
+          "tears": 1,
+          "and a massively open screaming mouth": 1,
+          "Three-quarter view close-up bust shot of a wavy silver-haired adult man in a black-and-white kimono casually picking his nose while flashing a shameless smug dead-fish-eyed open-mouth grin against a bright blue sky with clouds": 1,
+          "Three-quarter view upper-body shot of a black-haired young man in a red Chinese shirt casually clipping his fingernails with an utterly unimpressed half-lidded deadpan stare indoors by wooden shoji doors": 1,
+          "Three-quarter view close-up of a spiky blue-haired muscular adult man with cheek scars in a white tunic flashing an enormously wide blushing goofy curved grin with squeezed-up happy eyes indoors": 1,
+          "in vibrant 2010s shonen anime style.": 2,
+          "Front-facing bust shot of a scruffy black-haired young man in a red vest covered in cartoon scuff marks staring straight ahead with a completely blank deadpan expression": 1,
+          "tiny flat narrow eyes": 1,
+          "flared nostrils": 1,
+          "and a flat unimpressed mouth against a warm golden backdrop": 1,
+          "Three-quarter view upper-body shot of a blonde adult man in a white collared shirt raising both hands in flustered panic with wide blue eyes": 1,
+          "panicked open mouth": 1,
+          "and comical flying white sweatdrops bursting from his head indoors": 1,
+          "Three-quarter view close-up bust shot of a blue-haired woman with a braided ponytail": 1,
+          "red bow": 1,
+          "and purple scarf flashing a huge awkward cheesy toothy grin while glancing sideways outdoors by green trees and mountains": 1,
+          "in vintage 1980s cel-shaded anime style.": 2,
+          "Front-facing close-up bust shot of a brown-haired young man in a white shirt with a thick white cartoon outline staring straight ahead in tense comical shock": 1,
+          "huge wide eyes": 1,
+          "and tightly clenched wide gritted teeth against a colorful pop background": 1,
+          "in vibrant modern anime style.": 3,
+          "Front-facing close-up bust shot of an orange-haired woman in a fantasy cloak scratching the back of her head while laughing goofily with squeezed-shut crescent eyes": 1,
+          "and a wide open mouth indoors": 1,
+          "Three-quarter view extreme close-up of a spiky blue-haired adult man with cheek scars swooning ecstatically with giant glossy pink heart-shaped eyes": 1,
+          "heavy blush lines": 1,
+          "and a huge open-mouthed joyful grin": 1,
+          "Three-quarter view close-up of a long orange-haired adult woman with braided bangs in a red-and-gold regal dress glaring in fierce disgust with heavily shadowed wide red eyes": 1,
+          "and a sneering gritted-teeth frown inside an ornate hall": 1,
+          "Three-quarter view close-up bust shot of a blue-haired adult woman in fantasy attire crying in panicked terror at night": 1,
+          "teary wide eyes": 1,
+          "raised shoulder": 1,
+          "and wide open bawling mouth against a dark blue forested background": 1,
+          "Three-quarter view low-angle bust shot of a slicked-back black-haired young man in a teal tunic raising a fist in a dark arena while flashing an absurdly wide smug scheming smirk with tiny dot eyes": 1,
+          "Three-quarter view close-up portrait of a blue-haired adult woman wearing a jeweled circlet glaring sideways in dramatic disgust": 1,
+          "jagged shadowed face": 1,
+          "wide irritated eyes": 1,
+          "and a deeply downturned grimacing frown against a dark night sky": 1,
+          "Front-facing upper-body shot of a black-haired young man in a straw hat and red vest sitting at a feast table with enormously stuffed round cheeks": 1,
+          "wide goofy eyes": 1,
+          "holding a fork in one hand and a giant meat bone in the other in a tiled tavern": 1,
+          "Three-quarter view close-up portrait of a bleached-blonde adult man in a light blue collared shirt clutching both sides of his head in utter horrified panic": 1,
+          "heavily cross-hatched brow": 1,
+          "and a wide screaming mouth": 1,
+          "in gritty late-1990s cel-shaded anime style.": 4,
+          "Three-quarter view upper-body shot of two young women in sailor uniforms outdoors": 1,
+          "one brown-haired and one blonde with a red hair bow": 1,
+          "recoiling in wide-eyed comedic shock with giant white cartoon eyes": 1,
+          "tiny pupils": 2,
+          "and grimacing mouths": 1,
+          "Three-quarter view close-up of a red-haired young woman with a black bat hairclip staring blankly with scribbled white-out eyes as a literal glowing white ghost soul floats comically out of her mouth": 1,
+          "Front-facing close-up bust shot of a blonde young man with a mechanical arm exploding in comical fury against blazing red speedlines": 1,
+          "multiple popping anger veins on his forehead": 1,
+          "furious white angular eyes": 1,
+          "and a giant roaring mouth full of jagged shark teeth": 1,
+          "Front-facing close-up bust shot of a short dark blue-haired woman in a pink shirt and teal vest hunched forward in explosive comedic rage": 1,
+          "glowing blue aura around her": 1,
+          "huge furious white eyes": 1,
+          "and a snarling fanged open mouth indoors": 1,
+          "Front-facing close-up bust shot of a wild white-haired adult man wearing a horned metal headband and red robe giving an enthusiastic double thumbs-up with a huge goofy toothy open-mouth grin": 1,
+          "one wide blank white eye and one winking eye": 1,
+          "Front-facing close-up portrait of a long black-haired adult woman in a white shirt looking utterly flustered and stunned": 1,
+          "huge wide red eyes": 1,
+          "bright blushing across her nose and cheeks": 1,
+          "and a large rounded open mouth": 1,
+          "Front-facing close-up portrait of a pink-haired woman in a pink tracksuit collapsed lifelessly on gray concrete as her soul leaves her body": 1,
+          "glazed rolled-up eyes with sketchy dark outlines": 1,
+          "and a slack wavy drooling mouth": 1,
+          "Front-facing bust shot of a spiky-haired blonde adult man wearing red pointed sunglasses and a pink feather coat unleashing a wild": 1,
+          "blood-streaked wide-mouthed villainous manic laugh with bulging forehead veins": 1,
+          "Three-quarter view bust shot of a blue-haired adult woman in a white off-shoulder top holding up a small card while tilting her chin up with a condescending smug smirk and half-lidded eyes indoors": 1,
+          "Three-quarter view close-up bust shot of a short dark teal-haired adult woman in tactical gear leaning forward in fierce comedic rage inside a red-lit cabin": 1,
+          "wide furious red eyes and a snarling jagged-toothed grimace": 1,
+          "Front-facing extreme close-up portrait of a blonde woman with messy bangs grinning maniacally with crazed narrow golden cat-slit eyes": 1,
+          "dark forehead shadow": 1,
+          "heavy red blush": 1,
+          "and a wildly stretched fanged smirk": 1,
+          "Front-facing high-angle full-body shot of a blue-haired adult woman in blue-and-white fantasy attire standing on a dirt path freaking out in comical panic": 1,
+          "ruffled wild hair": 1,
+          "blank white eyes": 1,
+          "hands clenching in distress": 1,
+          "and wide screaming mouth": 1,
+          "Three-quarter view close-up bust shot of a braided blonde young man in a red coat and black collar frozen in chibi comical shock on a plain white background": 1,
+          "huge wide flat white eyes with tiny dot pupils": 1,
+          "and a tiny triangular open mouth": 1,
+          "Front-facing close-up bust shot of a short-haired blonde adult man in a white-and-orange jacket sitting in a car frozen in horrified comical shock": 1,
+          "wide spiral white eyes": 1,
+          "dark shadow across his brow": 1,
+          "and tightly clenched teeth": 1,
+          "Three-quarter view close-up portrait of a long straight black-haired adult man in a dark green sleeveless tunic with gold buttons giving a blank half-lidded deadpan unimpressed stare with a flat frowning mouth against a blue sky": 1,
+          "Three-quarter view close-up bust shot of a blue-haired adult woman in blue-and-white fantasy attire crying pathetically with teary trembling eyes": 1,
+          "blushed cheeks": 2,
+          "and a scrunched wavy pouting mouth": 1,
+          "looking up toward a brown-haired person in the foreground on a stone floor": 1,
+          "Front-facing upper-body shot of a red-haired person in a dark jacket staring blankly in shell-shocked horror against dark gloomy vertical lines as their soul floats out of their open mouth as a glowing white cartoon skull-ghost": 1,
+          "Front-facing fisheye close-up bust shot of a bleached-blonde adult man in a gray suit and gold chain clutching behind his head in grotesque panicked distress": 1,
+          "eyes rolled upward and giant gritted teeth in a classroom": 1,
+          "Front-facing upper-body shot of a black-haired young man in a straw hat stuffing his mouth wide open with a massive hunk of meat while holding a huge rice ball": 1,
+          "his cheeks comically ballooned outward with two guards watching in the background": 1,
+          "Front-facing extreme close-up low-angle portrait of a blonde woman in dim moody lighting leaning forward with huge crazed wide eyes": 1,
+          "heavy dark rings under her eyes": 1,
+          "and an eerily massive curved toothy manic grin": 1,
+          "in stylized 2000s anime style.": 1,
+          "Front-facing bust shot of a buzz-cut adult man with sideburns and chin beard in an orange kimono pointing both thumbs at himself with a slimy smug scheming cat-mouth grin and half-lidded eyes indoors against a dark wooden wall": 1,
+          "in semi-realistic modern anime style.": 1,
+          "Front-facing upper-body shot of a brown-haired adult man in a dark suit and white cravat clapping his hands together with an unhinged": 1,
+          "widely stretched toothy manic scammer grin and crazy wide eyes against a glowing red spark background": 1,
+          "in full-color manhwa style.": 1,
+          "Three-quarter view close-up bust shot of a blonde woman with twin-tails clasping her hands under her chin in lovesick swooning": 1,
+          "giant glossy pink hearts replacing both eyes": 1,
+          "bright red blushing cheeks": 2,
+          "and a wide open delighted mouth": 1,
+          "Three-quarter view close-up bust shot of an orange-haired woman with gold orb earrings and a dark fantasy cloak holding a fork while chewing with a grumpy half-lidded deadpan side-eye and puffed pouty cheek": 1,
+          "Three-quarter view close-up of a silver-haired adult elf woman with long pointed ears": 1,
+          "red drop earrings": 1,
+          "and a gold choker looking sideways in pure visceral disgust with narrowed half-lidded green eyes": 1,
+          "furrowed brow": 2,
+          "and a tiny grimacing frown on a plain light background": 1,
+          "Front-facing upper-body shot of an orange-haired woman in a dark fantasy cloak and gloves hunched over a tavern table stacked with empty bowls": 1,
+          "aggressively grinning with squeezed-shut eyes and sweatdrops while shoveling noodles with chopsticks": 1,
+          "Front-facing close-up bust shot of a blonde adult woman clutching both sides of her head in horrified crying panic": 1,
+          "dark gloom shadow over wide blue eyes": 1,
+          "streaming tears": 3,
+          "and a clenched grimacing mouth in a purple-lit room": 1,
+          "Three-quarter view bust shot of a short dark blue-haired woman in a white collared shirt raising her hands in stunned comical shock indoors": 1,
+          "huge oversized blank white eyes with tiny dot pupils and a small open mouth": 1,
+          "in bright modern anime style.": 2,
+          "Three-quarter view upper-body shot of a brown-haired young woman with a high ponytail and green hair baubles in a white sailor uniform clutching a pink heart-shaped envelope": 1,
+          "blushing heavily with giant wide white-out shocked flustered eyes and a tiny open mouth": 1,
+          "Three-quarter view bust shot of a braided blonde elf woman in blue mage robes gripping a wooden staff in terrified panic": 1,
+          "dark vertical shadow lines on her forehead": 1,
+          "wide frightened green eyes": 1,
+          "and a screaming open mouth in a dim stone dungeon": 1,
+          "Three-quarter view upper-body shot of a spiky-haired blonde adult man in a bright red buckled trench coat tilting his head back in a wildly goofy manic laugh with tightly shut eyes": 1,
+          "huge toothy grin": 1,
+          "and long tongue hanging out against rocky desert ground": 1,
+          "in late-1990s cel-shaded anime style.": 2,
+          "Front-facing upper-body shot of a wild white-haired adult man wearing a horned headband and heart-patterned red kimono holding a brush and scroll while making a goofy blushing wide-mouthed yell with blank white eyes on a plain white background": 1,
+          "Front-facing close-up bust shot of a spiky-haired blonde young man with a forehead headband and black jacket sweating profusely in silent panicked dread": 1,
+          "tiny dot eyes surrounded by horizontal tension lines and a tightly quivering wavy mouth indoors": 1,
+          "Three-quarter view bust shot of a wavy silver-haired adult man in a white kimono glancing back over his shoulder with a cheeky shit-eating smug toothy grin and narrow sly eyes against a blue sky with clouds": 1,
+          "Three-quarter view upper-body shot of a black-haired young man in a white tank top and head bandage stuffing a giant slab of meat into his mouth with hugely inflated cheeks while fast asleep with a cartoon snot bubble at a wooden banquet table stacked with dishes": 1,
+          "Front-facing close-up bust shot of a neatly groomed blonde adult man in a dark suit jacket staring in exhausted deadpan disbelief": 1,
+          "heavy vertical purple gloom shadow across his forehead": 1,
+          "half-lidded eyes": 1,
+          "a sweatdrop on his cheek": 1,
+          "and a small open mouth indoors by bright windows": 1,
+          "Front-facing close-up bust shot of a turquoise-haired adult woman throwing her arms out in frantic comical terror": 1,
+          "huge bulging white eyes": 1,
+          "wildly stretched screaming mouth": 1,
+          "and flying sweatdrops against a pitch-black background": 1,
+          "Side profile medium close-up of a row of five young women with varied hairstyles leaning forward together outdoors": 1,
+          "four of them swooning with giant pink heart-shaped eyes and rosy blushed cheeks while one gazes wide-eyed in the middle": 1,
+          "Three-quarter view close-up portrait of a braided blonde elf woman in blue mage robes clutching her cheeks in horrified panic": 1,
+          "huge wide green eyes": 1,
+          "dark purple gloom shadow across her forehead": 1,
+          "and a wide screaming open mouth outdoors by a stone wall and trees": 1,
+          "Front-facing close-up bust shot of a spiky-haired blonde young man wearing a metal forehead headband and black jacket bawling dramatically with blank white eyes": 1,
+          "twin waterfalls of tears": 1,
+          "a runny nose": 1,
+          "and a wide boxy open mouth": 1,
+          "against a dark background": 1,
+          "Front-facing upper-body shot of a short dark blue-haired woman in a frilly apron standing in a doorway radiating fiery red-orange comedic rage": 1,
+          "face heavily cross-hatched in dark shadow with glowing furious white eyes and a tiny furious scowl": 1,
+          "Front-facing close-up bust shot of a spiky pale-green-haired young man in a beige lab-style tunic flashing a scheming evil-genius smug smirk with half-lidded eyes and furrowed brow against a swirling purple background": 1,
+          "Three-quarter view close-up of a spiky red-haired young man looking sideways with a dark cross-hatched shadow across his bloodshot wide-open eye and a tense unhinged manic gritted-teeth grin against a dark streaked background": 1,
+          "Three-quarter view close-up bust shot of a wavy silver-haired adult man in a black-and-red collared jacket screaming in frantic terrified panic": 1,
+          "bloodshot wide eyes": 1,
+          "heavy cold sweat": 1,
+          "and wide open screaming mouth against stormy dark clouds": 1,
+          "Front-facing close-up bust shot of a brown-haired young man in a red-and-white shirt pressing both hands outward with huge sparkling lovesick eyes": 1,
+          "blushing cheeks": 2,
+          "and a puckered kissy mouth against a bright pink heart-patterned background": 1,
+          "Three-quarter view bust shot of a brown-haired young man in a green-and-gold fantasy cloak frozen in stunned comical shock at night": 1,
+          "wide blank eyes with tiny dot pupils": 1,
+          "and a small triangular open mouth": 1,
+          "Front-facing upper-body shot of a blue-haired adult woman in blue-and-white fantasy attire standing outdoors under a blue sky and trees with comically puffed-out chipmunk cheeks stuffed full of food and crumbs on her face": 1,
+          "Front-facing close-up bust shot of a silver-haired woman with a dark headband cradling her cheeks with both hands in an obsessive blushing lovesick gaze": 1,
+          "glowing pink heart pupils in her wide eyes against a blue sky with clouds": 1,
+          "Three-quarter view close-up bust shot of a long red-haired adult woman glaring furiously over her shoulder in intense rage": 1,
+          "dark shadow across her face": 1,
+          "one huge wide crazed eye with tiny pupil": 1,
+          "and tightly gritted teeth outdoors by a stone building": 1,
+          "Three-quarter view close-up portrait of a black-haired woman with a red ribbon intensely flustered and embarrassed": 1,
+          "sweatdrop": 1,
+          "and a tightly puffed wavy pouting mouth against dramatic roaring flames": 1,
+          "Front-facing bust shot of a brown-haired woman in a yellow-brown collared outfit with a ribbon clutching her cheeks in ecstatic lovesick swooning": 1,
+          "giant pink hearts replacing both eyes": 1,
+          "heavy blush": 2,
+          "and a huge open mouth framed by an orange comic starburst": 1,
+          "Three-quarter view bust shot of a black-haired young man with a braided pigtail in a red Chinese shirt giving a grumpy deadpan scowl with half-lidded side-eye": 1,
+          "and downturned frown outdoors": 1,
+          "Front-facing close-up bust shot of a blonde adult woman with red hair clips in fantasy armor looking utterly flustered and overwhelmed": 1,
+          "spiral dizzy eyes": 1,
+          "heavy blushing cheeks": 1,
+          "and a wide trembling open mouth indoors": 1,
+          "Three-quarter view close-up of a long black-haired adult woman in a purple-and-yellow shirt shoving a steaming spoonful of hot rice into her comically giant stretched-open mouth with squeezed-shut eyes": 1,
+          "and a sweatdrop": 1,
+          "Three-quarter view close-up bust shot of a braided pink-haired woman in a red Chinese shirt frozen in comical shock against dark blue vertical gloom lines": 1,
+          "huge oversized white eyes with tiny pinprick pupils and a tiny stunned open mouth": 1,
+          "Three-quarter view close-up portrait of a white-haired elf woman hugging a pillow and crying dramatically with scribbled shut eyes": 1,
+          "and an exaggeratedly wide wavy open mouth on a wooden floor": 1,
+          "in clean modern anime style.": 1,
+          "Front-facing extreme close-up portrait of a pink-haired woman submerged up to her chin in water with her soul seemingly drained": 1,
+          "heavy dark shadowed rings around lifeless half-open blue eyes and dark drool trickling from her slack open mouth": 1,
+          "Front-facing close-up bust shot of a pink-haired woman in a red vest showing annoyed disgust with a popping red anger vein on her forehead": 1,
+          "half-lidded blue-shadowed glare": 1,
+          "and a scrunched gritted-teeth open mouth outdoors": 1,
+          "Three-quarter view close-up portrait of a long black-haired adult woman with a white hairband and gold earrings recoiling in horrified panic": 1,
+          "dark shadow across her wide red eyes": 1,
+          "and a trembling wavy open mouth indoors": 1,
+          "Side profile close-up of a red-haired young woman with a black bat hairclip tilting her chin high upward with a shamelessly smug scheming smirk and confident pink eyes surrounded by glowing golden sparkles": 1,
+          "Three-quarter view upper-body shot of a blonde adult woman wearing cat-ear headband and blue-and-white outfit clutching her cheeks in theatrical crying": 1,
+          "huge sparkly teardrop eyes": 1,
+          "and a wide wavy open mouth against a dramatic purple-blue gloom backdrop": 1,
+          "Front-facing close-up bust shot of a bleached-blonde adult man in a dark jacket and gold chain flashing a peace sign with a wildly goofy": 1,
+          "squinting": 1,
+          "heavily blushing smug-silly smirk indoors": 1,
+          "Front-facing upper-body shot of a wavy silver-haired adult man in a black-and-white kimono holding both hands up with pointing fingers while making a ridiculous puckered-lip goofy trolling face with half-lidded eyes on a street": 1,
+          "Front-facing bust shot of a messy dark green-haired young man in a green-and-white top holding up a grilled fish with chopsticks while staring ahead with an utterly hollow": 1,
+          "soulless blank white-eyed smile as if his mind has shut down": 1,
+          "Three-quarter view bust shot of a long dark purple-haired adult sorceress wearing a gold jeweled circlet holding one hand dramatically to her cheek while unleashing a haughty": 1,
+          "wide-mouthed manic cackling laugh indoors": 1,
+          "Side profile close-up of a blonde young woman with twin hair buns in a blue-and-white sailor outfit screaming in utter bug-eyed shock with an enormously bulging white eye": 1,
+          "pinprick pupil": 1,
+          "and unhinged open mouth while a cartoon skeleton grabs her against red-and-white starburst speedlines": 1,
+          "Three-quarter view upper-body shot of a long orange-haired adult woman in a white top leaning forward in monstrous comedic rage against a dark blue night sky": 1,
+          "giant red popping anger vein on her forehead": 1,
+          "furious white eyes": 1,
+          "and a massively elongated mouth full of sharp shark teeth": 1,
+          "Three-quarter view close-up bust shot of a spiky-haired blonde young man with a forehead headband clasping his hands together in lovesick swooning": 1,
+          "glossy red hearts replacing both eyes": 1,
+          "and a delighted open-mouth grin against a warm bokeh background": 1,
+          "Front-facing extreme close-up portrait of a dark-haired young man with a bandaged cheek crying in horrified despair": 1,
+          "wide shadowed eyes with frantic scribbled pupils": 1,
+          "thick streaming tears": 1,
+          "and a tightly trembling grimacing mouth": 1,
+          "in dark modern anime style.": 1,
+          "Front-facing close-up bust shot of a spiky-haired blonde adult man in a red trench coat screaming in frantic comical panic": 1,
+          "tightly squinted eyes": 1,
+          "wildly stretched boxy screaming mouth": 1,
+          "and dramatic sky behind him": 1,
+          "Three-quarter view bust shot of a black-haired woman with a red ribbon in a dark collared outfit holding her hands up in a blushing flustered meltdown": 1,
+          "wide spiral eyes": 1,
+          "teary corners": 1,
+          "and a boxy open mouth against bright orange-and-white radial speedlines": 1,
+          "Front-facing bust shot of a black-haired young man in a straw hat and red vest throwing his head back in an explosive unhinged manic open-mouth laugh with squeezed-shut teary eyes": 1,
+          "wide gaping jaws": 1,
+          "and energetic radial yellow lines on a plain white background": 1,
+          "Three-quarter view close-up bust shot of a long pink-haired woman with a black hair bow raising both hands near her blushing cheeks in lovesick adoration": 1,
+          "pink heart pupils in her wide eyes surrounded by floating pink hearts and bright starburst lines": 1,
+          "Three-quarter view close-up bust shot of a brown-haired pompadour adult man in a blue jacket unleashing a wildly grotesque comedic rage scream against colorful vertical speedlines": 1,
+          "bulging furious eyes": 1,
+          "a snot drop": 1,
+          "and an absurdly giant open toothy mouth": 1,
+          "Three-quarter view close-up bust shot of a spiky black-haired young man in a maroon collared jacket with a bandaged cheek staring in comical shock": 1,
+          "huge round wide eyes with tiny dot pupils": 1,
+          "and an open amazed mouth indoors": 1,
+          "Front-facing close-up bust shot of a black-haired young man in a straw hat raising a clenched fist while crying intensely with wide watering eyes": 1,
+          "streaming glowing tears": 1,
+          "and gritted teeth in a dramatic open-mouthed wail against a dark spotlight background": 1,
+          "Three-quarter view upper-body shot of a messy black-haired young man in a teal t-shirt with wide goofy cartoon eyes and hugely inflated cheeks chomping hungrily into a giant dripping cheesy pizza": 1,
+          "in vibrant manga color illustration style.": 1,
+          "Three-quarter view close-up bust shot of a fiery orange-haired woman in a dark fantasy cloak pointing an accusing finger in explosive comedic rage": 1,
+          "giant red anger vein on her temple": 1,
+          "wild furious eyes": 1,
+          "and gritted jagged teeth outdoors": 1,
+          "Three-quarter view extreme close-up low-angle portrait of a brown-haired adult woman looking down in pure visceral disgust and contempt": 1,
+          "dark shadow across her brow": 1,
+          "narrowed cold eyes": 1,
+          "and a recoiling sneering mouth showing gritted teeth": 1,
+          "Three-quarter view upper-body portrait of a spiky green-haired muscular adult man in an open dark green robe holding giant rice balls while chewing furiously with enormously puffed-out stuffed cheeks": 1,
+          "blush": 1,
+          "and a grumpy narrowed-eye glare on a plain cream background": 1,
+          "in hand-drawn watercolor illustration style.": 1,
+          "Three-quarter view close-up of a long silver-haired young adult with a black choker giving a condescending half-lidded smug stare with a mischievous cat-shaped smirk indoors": 1,
+          "Front-facing extreme close-up portrait of a red-haired woman with a black headband and gold orb earrings showing deadpan exasperation": 1,
+          "narrow flat horizontal eyes": 1,
+          "a giant sweatdrop on her temple": 1,
+          "vertical gloom lines": 1,
+          "and a flat unimpressed mouth": 1,
+          "Three-quarter view close-up bust shot of a long black-haired adult woman in a red sweater covering her mouth with both hands in overwhelming blushing adoration": 1,
+          "huge sparkling wide red eyes and heavy pink blush lines": 1,
+          "Front-facing upper-body shot of a long blue-haired adult woman in a fantasy priestess outfit with a green bow sitting on a dark tufted couch": 1,
+          "throwing her head back and bawling hysterically with shut eyes": 1,
+          "huge open wailing mouth": 1,
+          "and streaming waterfall tears": 1,
+          "Front-facing close-up portrait of a fiery orange-haired woman with gold orb earrings flashing a huge mischievous smug cat-mouth smile with closed crescent eyes and blushed cheeks": 1,
+          "Front-facing upper-body shot of a blonde adult man in a black suit": 1,
+          "green shirt": 1,
+          "and striped tie throwing his arms up in lovesick swooning": 1,
+          "a giant red heart replacing his visible eye": 1,
+          "floating pink hearts around his head": 1,
+          "and a huge open-mouthed grin against a blue sky": 1,
+          "Three-quarter view extreme close-up portrait of a messy black-haired adult man crying hysterically in comedic agony": 1,
+          "face heavily cross-hatched and scrunched with squeezed-shut teary eyes and a wide screaming mouth": 1,
+          "in high-contrast dramatic gag-anime style.": 1,
+          "Three-quarter view upper-body shot of a short brown-haired woman in a red-and-gold fantasy dress and black choker looking down with a shameless smug scheming grin": 1,
+          "shadowed half-lidded red eyes and a crooked self-satisfied smirk against a bright blue sky": 1,
+          "Front-facing fisheye close-up bust shot of a bleached-blonde adult man in a gray suit and gold chain screaming in horrified panic in a classroom": 1,
+          "bulging bloodshot eyes": 1,
+          "cross-hatched forehead": 1,
+          "clenched fists": 1,
+          "and huge wide-open screaming mouth": 1
+        }
+      },
+      "ss_network_alpha": "32",
+      "ss_learning_rate": "0.0001",
+      "ss_optimizer": "bitsandbytes.optim.adamw.AdamW8bit(weight_decay=0.0001)",
+      "ss_batch_size": "1",
+      "ss_caption_dropout_rate": "0.05",
+      "civitai_gpu_vram_gb": "24",
+      "modelspec.date": "2026-12-06T06:57:29",
+      "version": "1.0",
+      "modelspec.sai_model_spec": "1.0.0",
+      "ss_gradient_checkpointing": "True",
+      "ss_v2": "False",
+      "notes": "Epoch 9 training via Civitai Spine Controller",
+      "modelspec.resolution": "1024x1024",
+      "ss_mixed_precision": "bf16",
+      "format": "pt",
+      "ss_noise_offset": "0",
+      "ss_num_reg_images": "0",
+      "modelspec.title": "better_expression_krea2_v1.1",
+      "ss_base_model_version": "krea2",
+      "sshs_model_hash": "13c760cd0d82e27206efbcbd82f300e8438168dc598c38f71112e881f00acfbf",
+      "_sha256": "67ddff612bea442fd724cbe7211f4089c98a2ee4f5866aa6ce2f4e99bfc76931"
+    },
+    "civitai": {
+      "id": 3506157,
+      "modelId": 3072027,
+      "name": "v2.0 (krea2)",
+      "nsfwLevel": 6,
+      "createdAt": "2026-12-07T03:27:23.941Z",
+      "updatedAt": "2026-12-07T03:31:57.755Z",
+      "status": "Published",
+      "publishedAt": "2026-12-07T03:31:57.743Z",
+      "trainedWords": [],
+      "trainingStatus": null,
+      "trainingDetails": null,
+      "baseModel": "Krea 2",
+      "baseModelType": "Standard",
+      "description": "<p>What's New in v1.1 (Krea 2)</p><ul><li><p><strong>Expanded &amp; Rebalanced Dataset (104 → 125 images):</strong> Added 21 new angled shots to reinforce previously thinner expression buckets — biggest improvements on <strong>Eating / Stuffing Face (+67%)</strong>, <strong>Visceral Disgust (+50%)</strong>, <strong>Soul Leaving Body (+40%)</strong>, and <strong>Shock (+29%)</strong>.</p></li><li><p><strong>Better Camera Angle Control:</strong> Re-audited and explicitly tagged every image in the dataset as <code>Front-facing</code>, <code>Three-quarter view</code>, or <code>Side profile</code> (plus added true side-profile references), so angled prompts no longer snap back to straight-on portraits.</p></li></ul><p>Recommended Settings</p><ul><li><p><strong>Trigger Word:</strong> <code>comical_expression</code></p></li><li><p><strong>Weight:</strong> <code>0.6 – 1.2</code></p><ul><li><p><code>0.6 – 0.7</code> — Best for <strong>2.5D / semi-realistic / photorealistic</strong> styles (strong gag expressions while keeping original rendering intact).</p></li><li><p><code>0.8 – 1.2</code> — Best for <strong>full anime / manga</strong> extreme exaggeration.</p></li></ul></li></ul>",
+      "uploadType": "Created",
+      "usageControl": "Download",
+      "licensingFee": null,
+      "licensingFeeType": null,
+      "paidAccess": null,
+      "air": "urn:air:krea2:lora:civitai:3072027@3506157",
+      "stats": {
+        "downloadCount": 505,
+        "thumbsUpCount": 47
+      },
+      "model": {
+        "name": "Better Expressions — Natural to Exaggerated",
+        "type": "LORA",
+        "nsfw": false,
+        "poi": false
+      },
+      "files": [
+        {
+          "id": 3420130,
+          "sizeKB": 223263.625,
+          "name": "better-expression-krea2-v1-1-krea-2-base-epoch-09.safetensors",
+          "overrideName": null,
+          "type": "Model",
+          "pickleScanResult": "Success",
+          "pickleScanMessage": null,
+          "virusScanResult": "Success",
+          "virusScanMessage": null,
+          "scannedAt": "2026-12-07T03:28:42.490Z",
+          "metadata": {
+            "format": "SafeTensor",
+            "fp": "bf16"
+          },
+          "hashes": {
+            "AutoV1": "7D999FA0",
+            "AutoV2": "67DDFF612B",
+            "SHA256": "67DDFF612BEA442FD724CBE7211F4089C98A2EE4F5866AA6CE2F4E99BFC76931",
+            "CRC32": "984F16CE",
+            "BLAKE3": "12BD781BB12FEFAD13E29EDB68DF023DFB47B6ACB9217E1679A4A1F461AC9B47",
+            "AutoV3": "13C760CD0D82",
+            "SHA256_12": "67DDFF612BEA"
+          },
+          "primary": true,
+          "downloadUrl": "https://civitai.com/api/download/models/3506157?fileId=3420130"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7cf4fe22-d3a1-4665-a185-b710f2a8d793/original=true/151408820.jpeg",
+          "nsfwLevel": 2,
+          "width": 928,
+          "height": 1152,
+          "hash": "UDExFc}:9E$*Z}xZ-:s.0fV]%1R+Te9vDjM}",
+          "type": "image",
+          "metadata": {
+            "hash": "UDExFc}:9E$*Z}xZ-:s.0fV]%1R+Te9vDjM}",
+            "size": 214009,
+            "width": 928,
+            "height": 1152,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 123456,
+            "extra": {},
+            "steps": 8,
+            "width": 928,
+            "height": 1152,
+            "prompt": "comical_expression, Three-quarter view upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, crimson eyes, wearing a white fitted tank top with black suspenders and fingerless gloves at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her, enthusiastically shoving a giant forkful of tavern food into her mouth with enormously puffed-out stuffed cheeks, wide ecstatic eyes, rosy blush, and crumbs on her chin, in lush 2.5D semi-realistic digital painting style.",
+            "sampler": "euler",
+            "cfgScale": 1,
+            "resources": [],
+            "Created Date": "2026-12-07T0308:40.0813670Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072332
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/971826f0-a4b6-4496-9070-75c089967792/original=true/151408779.jpeg",
+          "nsfwLevel": 4,
+          "width": 1482,
+          "height": 1934,
+          "hash": "U5DRyo}S?G^HX8IU-p9Z^*IUxuayI9IU%1$%",
+          "type": "image",
+          "metadata": {
+            "hash": "U5DRyo}S?G^HX8IU-p9Z^*IUxuayI9IU%1$%",
+            "size": 678440,
+            "width": 1482,
+            "height": 1934
+          },
+          "minor": false,
+          "poi": false,
+          "meta": null,
+          "availability": "Public",
+          "hasMeta": false,
+          "hasPositivePrompt": false,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/19c747e7-8d39-4e2c-960a-40b6e33f9ec8/original=true/151408819.jpeg",
+          "nsfwLevel": 4,
+          "width": 928,
+          "height": 1152,
+          "hash": "UEEUcE}=ITw[9ZRk%Mt70~IrV[NH=|NIn5Ip",
+          "type": "image",
+          "metadata": {
+            "hash": "UEEUcE}=ITw[9ZRk%Mt70~IrV[NH=|NIn5Ip",
+            "size": 182510,
+            "width": 928,
+            "height": 1152
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 123456,
+            "extra": {},
+            "steps": 8,
+            "width": 928,
+            "height": 1152,
+            "prompt": "comical_expression, Three-quarter view upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, crimson eyes, wearing a white fitted tank top with black suspenders and fingerless gloves leaning at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her, recoiling slightly backward in pure visceral comedic disgust, dark gloom shadow over narrowed half-lidded eyes, deeply furrowed brows, wrinkled nose, and a twisted cringing sneer, in lush 2.5D semi-realistic digital painting style.",
+            "sampler": "euler",
+            "cfgScale": 1,
+            "resources": [],
+            "Created Date": "2026-12-07T0309:30.2293575Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072332
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0de65969-81de-4131-896c-33386e540ddf/original=true/151408822.jpeg",
+          "nsfwLevel": 2,
+          "width": 928,
+          "height": 1152,
+          "hash": "UDD*-5}=D$rqE1R*x]Nw0gEOjbEM%MI;MyV[",
+          "type": "image",
+          "metadata": {
+            "hash": "UDD*-5}=D$rqE1R*x]Nw0gEOjbEM%MI;MyV[",
+            "size": 214480,
+            "width": 928,
+            "height": 1152,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 123456,
+            "extra": {},
+            "steps": 8,
+            "width": 928,
+            "height": 1152,
+            "prompt": "comical_expression, Side profile upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, crimson eyes, wearing a white fitted tank top with black suspenders and fingerless gloves at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her, screaming in utter bug-eyed comedic shock with an enormously bulging wide white eye, tiny pinprick pupil, unhinged jaw-drop open mouth, and flying cartoon sweatdrops, in lush 2.5D semi-realistic digital painting style.",
+            "sampler": "euler",
+            "cfgScale": 1,
+            "resources": [],
+            "Created Date": "2026-12-07T0309:37.1664922Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072332
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5de8579-7f03-44ce-a03c-be867996e890/original=true/151408821.jpeg",
+          "nsfwLevel": 2,
+          "width": 928,
+          "height": 1152,
+          "hash": "UCD[qaH=w@~B~B9Z?H%15T9bxbNHxuNHRQNI",
+          "type": "image",
+          "metadata": {
+            "hash": "UCD[qaH=w@~B~B9Z?H%15T9bxbNHxuNHRQNI",
+            "size": 188655,
+            "width": 928,
+            "height": 1152,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 123456,
+            "extra": {},
+            "steps": 8,
+            "width": 928,
+            "height": 1152,
+            "prompt": "comical_expression, Three-quarter view upper-body shot of Tifa Lockhart, an adult woman in her 20s with long straight dark brown hair, wearing a white fitted tank top with black suspenders and fingerless gloves slumped exhaustedly at the warm wooden bar counter of a cozy dimly lit tavern with glowing bottles behind her as her soul leaves her body, blank white rolled-up eyes, dark vertical gloom shadow across her forehead, gaping drooling open mouth, and a comical glowing translucent white ghost spirit drifting upward out of her mouth, in lush 2.5D semi-realistic digital painting style.",
+            "sampler": "euler",
+            "cfgScale": 1,
+            "resources": [],
+            "Created Date": "2026-12-07T0309:21.7431099Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072332
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        }
+      ],
+      "downloadUrl": "https://civitai.com/api/download/models/3506157",
+      "_sha256": "67ddff612bea442fd724cbe7211f4089c98a2ee4f5866aa6ce2f4e99bfc76931",
+      "_civitai_api": "https://civitai.com/api/v1/model-versions/by-hash/67ddff612bea442fd724cbe7211f4089c98a2ee4f5866aa6ce2f4e99bfc76931"
+    }
+  },
+  "baseModelFile": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+  "trainedWords": [
+    {
+      "word": "comical_expression",
+      "count": 125,
+      "metadata": true
+    },
+    {
+      "word": "in crisp modern anime style.",
+      "count": 45,
+      "metadata": true
+    },
+    {
+      "word": "in vintage 1990s cel-shaded anime style.",
+      "count": 24,
+      "metadata": true
+    },
+    {
+      "word": "sweatdrops",
+      "count": 13,
+      "metadata": true
+    },
+    {
+      "word": "in 2000s anime style.",
+      "count": 11,
+      "metadata": true
+    },
+    {
+      "word": "in vibrant anime style.",
+      "count": 6,
+      "metadata": true
+    },
+    {
+      "word": "in 2000s shonen anime style.",
+      "count": 5,
+      "metadata": true
+    },
+    {
+      "word": "in modern shonen anime style.",
+      "count": 5,
+      "metadata": true
+    },
+    {
+      "word": "light blush",
+      "count": 4,
+      "metadata": true
+    },
+    {
+      "word": "in gritty late-1990s cel-shaded anime style.",
+      "count": 4,
+      "metadata": true
+    },
+    {
+      "word": "furrowed brows",
+      "count": 3,
+      "metadata": true
+    },
+    {
+      "word": "in vibrant modern anime style.",
+      "count": 3,
+      "metadata": true
+    },
+    {
+      "word": "streaming tears",
+      "count": 3,
+      "metadata": true
+    },
+    {
+      "word": "in modern anime style.",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "in stylized modern anime style.",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "wide pinprick-pupil eyes",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "in vibrant 2010s shonen anime style.",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "in vintage 1980s cel-shaded anime style.",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "tiny pupils",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "blushed cheeks",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "bright red blushing cheeks",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "furrowed brow",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "in bright modern anime style.",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "in late-1990s cel-shaded anime style.",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "blushing cheeks",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "heavy blush",
+      "count": 2,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of an orange-haired adult woman looking back over her shoulder with intense horrified disgust",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wild spiral dizzy eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy dark cross-hatched shadow across her face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a grimacing frown outdoors on a ship deck",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view dramatic low-angle close-up portrait of a brown-haired adult man in a collared shirt and coat flashing a wildly stretched",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing toothy unhinged manic grin with drool",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "crazed bloodshot eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and heavy dark shadow across his upper face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in high-contrast full-color manhwa style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a pink-haired woman in a red-and-cream outfit leaning forward in irritated visceral disgust",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bright red popping anger vein on her forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "narrowed furrowed brows",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "disgusted sideways glare",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and clenched grimacing sneer indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of two young women in sailor uniforms",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "one brown-haired with a ponytail and one blonde with twin hair buns",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "looking upward with wide goofy upturned eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and big cheesy toothy grins by classroom windows",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up portrait of a reddish-brown-haired adult woman glaring forward while intensely flustered",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "teary determined eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bright pink blush across her cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a tightly quivering smirk",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a fiery orange-haired woman with a black headband and large round gold earrings wearing a dark cape",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "staring sideways in deadpan exasperation with wide flat slit-pupil eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "gloom lines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small frowning mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a blonde elf woman with pointed ears and blue mage cloak giving a disgusted annoyed glare with furrowed brows",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "narrowed green eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a sweatdrop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a grimacing open mouth in snowy surroundings",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a dark purple-haired adult woman in a light blue ruffled dress tilting her head back lifelessly as her soul leaves her body",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "eyes rolled completely white and white ectoplasm foam drifting from her slack open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a black-haired woman with a red ribbon intensely flustered and holding back a reaction",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "face violently scrunched with squeezed-shut eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy blushing",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flying sweatdrops",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a tiny pinched mouth against chaotic black-and-white manga speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Side profile close-up of a spiky yellow-and-orange-haired young man with shut eyes and enormously puffed blushing cheeks eagerly slurping a thick bundle of ramen noodles from chopsticks in a warm lantern-lit noodle stall",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in vibrant glossy anime illustration style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of an orange-haired adult woman with pink sunglasses perched on her head screaming in explosive comedic rage",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "fierce white angular eyes and a giant wide-open mouth filled with jagged shark teeth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a short teal-haired adult woman in a futuristic red-lit cockpit leaning forward looking flustered and embarrassed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide red eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bright blush across her cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small stunned open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a black-haired adult man in a dark navy uniform with gold trim roaring in explosive comedic rage with a cigarette dangling in his open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bulging popping veins on his cheeks and forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and furious wide eyes against a dark backdrop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a black-haired young man in a red Chinese tunic throwing his arms up and wailing comically with giant bulging tear-filled eyes and a massively stretched open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a black-haired young man in a green collared shirt holding a soccer ball while grimacing in panicked horror",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "furrowed shadowed brow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a massively stretched toothy screaming mouth outdoors on a city street",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a swept-back red-haired adult man with star and teardrop cheek markings in a sleeveless purple-and-white outfit leaning forward with a half-lidded deadpan exasperated stare",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a slightly open mouth outdoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view medium shot of two young men",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "one black-haired and one spiky pink-haired",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sitting side by side at a wooden table competitively stuffing giant pizza and noodles into their inflated cheeks with fierce glaring cartoon eyes and dramatic speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a messy brown-haired young man in a green-and-black tracksuit collapsed flat on the ground as if his soul left his body",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "with blank rolled-up white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a gaping drooling open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and limp outstretched arms",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a slicked-back black-haired young man in a green collared jacket looking sideways with a goofy deadpan half-lidded stare",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "tiny dot pupils",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small open mouth against a blue sky",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a dark green-haired woman in a green robe recoiling behind her raised sleeve in pure visceral disgust",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark gloom shadow over narrowed eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a cringing frown against a dark swirling background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a shirtless black-haired young man with a yellow bandana recoiling in panicked terror against icy blue speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge wide bulging eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "tears",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a massively open screaming mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a wavy silver-haired adult man in a black-and-white kimono casually picking his nose while flashing a shameless smug dead-fish-eyed open-mouth grin against a bright blue sky with clouds",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a black-haired young man in a red Chinese shirt casually clipping his fingernails with an utterly unimpressed half-lidded deadpan stare indoors by wooden shoji doors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a spiky blue-haired muscular adult man with cheek scars in a white tunic flashing an enormously wide blushing goofy curved grin with squeezed-up happy eyes indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing bust shot of a scruffy black-haired young man in a red vest covered in cartoon scuff marks staring straight ahead with a completely blank deadpan expression",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "tiny flat narrow eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "flared nostrils",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a flat unimpressed mouth against a warm golden backdrop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a blonde adult man in a white collared shirt raising both hands in flustered panic with wide blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "panicked open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and comical flying white sweatdrops bursting from his head indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a blue-haired woman with a braided ponytail",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "red bow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and purple scarf flashing a huge awkward cheesy toothy grin while glancing sideways outdoors by green trees and mountains",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a brown-haired young man in a white shirt with a thick white cartoon outline staring straight ahead in tense comical shock",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge wide eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and tightly clenched wide gritted teeth against a colorful pop background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of an orange-haired woman in a fantasy cloak scratching the back of her head while laughing goofily with squeezed-shut crescent eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide open mouth indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view extreme close-up of a spiky blue-haired adult man with cheek scars swooning ecstatically with giant glossy pink heart-shaped eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy blush lines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a huge open-mouthed joyful grin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a long orange-haired adult woman with braided bangs in a red-and-gold regal dress glaring in fierce disgust with heavily shadowed wide red eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a sneering gritted-teeth frown inside an ornate hall",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a blue-haired adult woman in fantasy attire crying in panicked terror at night",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "teary wide eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "raised shoulder",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and wide open bawling mouth against a dark blue forested background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view low-angle bust shot of a slicked-back black-haired young man in a teal tunic raising a fist in a dark arena while flashing an absurdly wide smug scheming smirk with tiny dot eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a blue-haired adult woman wearing a jeweled circlet glaring sideways in dramatic disgust",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "jagged shadowed face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide irritated eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a deeply downturned grimacing frown against a dark night sky",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a black-haired young man in a straw hat and red vest sitting at a feast table with enormously stuffed round cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide goofy eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "holding a fork in one hand and a giant meat bone in the other in a tiled tavern",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a bleached-blonde adult man in a light blue collared shirt clutching both sides of his head in utter horrified panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavily cross-hatched brow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide screaming mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of two young women in sailor uniforms outdoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "one brown-haired and one blonde with a red hair bow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "recoiling in wide-eyed comedic shock with giant white cartoon eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and grimacing mouths",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a red-haired young woman with a black bat hairclip staring blankly with scribbled white-out eyes as a literal glowing white ghost soul floats comically out of her mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a blonde young man with a mechanical arm exploding in comical fury against blazing red speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "multiple popping anger veins on his forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "furious white angular eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a giant roaring mouth full of jagged shark teeth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a short dark blue-haired woman in a pink shirt and teal vest hunched forward in explosive comedic rage",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing blue aura around her",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge furious white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a snarling fanged open mouth indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a wild white-haired adult man wearing a horned metal headband and red robe giving an enthusiastic double thumbs-up with a huge goofy toothy open-mouth grin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "one wide blank white eye and one winking eye",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up portrait of a long black-haired adult woman in a white shirt looking utterly flustered and stunned",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge wide red eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bright blushing across her nose and cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a large rounded open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up portrait of a pink-haired woman in a pink tracksuit collapsed lifelessly on gray concrete as her soul leaves her body",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glazed rolled-up eyes with sketchy dark outlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a slack wavy drooling mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing bust shot of a spiky-haired blonde adult man wearing red pointed sunglasses and a pink feather coat unleashing a wild",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blood-streaked wide-mouthed villainous manic laugh with bulging forehead veins",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a blue-haired adult woman in a white off-shoulder top holding up a small card while tilting her chin up with a condescending smug smirk and half-lidded eyes indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a short dark teal-haired adult woman in tactical gear leaning forward in fierce comedic rage inside a red-lit cabin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide furious red eyes and a snarling jagged-toothed grimace",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing extreme close-up portrait of a blonde woman with messy bangs grinning maniacally with crazed narrow golden cat-slit eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark forehead shadow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy red blush",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wildly stretched fanged smirk",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing high-angle full-body shot of a blue-haired adult woman in blue-and-white fantasy attire standing on a dirt path freaking out in comical panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "ruffled wild hair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blank white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "hands clenching in distress",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and wide screaming mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a braided blonde young man in a red coat and black collar frozen in chibi comical shock on a plain white background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge wide flat white eyes with tiny dot pupils",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a tiny triangular open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a short-haired blonde adult man in a white-and-orange jacket sitting in a car frozen in horrified comical shock",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide spiral white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark shadow across his brow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and tightly clenched teeth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a long straight black-haired adult man in a dark green sleeveless tunic with gold buttons giving a blank half-lidded deadpan unimpressed stare with a flat frowning mouth against a blue sky",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a blue-haired adult woman in blue-and-white fantasy attire crying pathetically with teary trembling eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a scrunched wavy pouting mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "looking up toward a brown-haired person in the foreground on a stone floor",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a red-haired person in a dark jacket staring blankly in shell-shocked horror against dark gloomy vertical lines as their soul floats out of their open mouth as a glowing white cartoon skull-ghost",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing fisheye close-up bust shot of a bleached-blonde adult man in a gray suit and gold chain clutching behind his head in grotesque panicked distress",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "eyes rolled upward and giant gritted teeth in a classroom",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a black-haired young man in a straw hat stuffing his mouth wide open with a massive hunk of meat while holding a huge rice ball",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "his cheeks comically ballooned outward with two guards watching in the background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing extreme close-up low-angle portrait of a blonde woman in dim moody lighting leaning forward with huge crazed wide eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy dark rings under her eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and an eerily massive curved toothy manic grin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in stylized 2000s anime style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing bust shot of a buzz-cut adult man with sideburns and chin beard in an orange kimono pointing both thumbs at himself with a slimy smug scheming cat-mouth grin and half-lidded eyes indoors against a dark wooden wall",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in semi-realistic modern anime style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a brown-haired adult man in a dark suit and white cravat clapping his hands together with an unhinged",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "widely stretched toothy manic scammer grin and crazy wide eyes against a glowing red spark background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in full-color manhwa style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a blonde woman with twin-tails clasping her hands under her chin in lovesick swooning",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giant glossy pink hearts replacing both eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide open delighted mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of an orange-haired woman with gold orb earrings and a dark fantasy cloak holding a fork while chewing with a grumpy half-lidded deadpan side-eye and puffed pouty cheek",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a silver-haired adult elf woman with long pointed ears",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "red drop earrings",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a gold choker looking sideways in pure visceral disgust with narrowed half-lidded green eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a tiny grimacing frown on a plain light background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of an orange-haired woman in a dark fantasy cloak and gloves hunched over a tavern table stacked with empty bowls",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "aggressively grinning with squeezed-shut eyes and sweatdrops while shoveling noodles with chopsticks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a blonde adult woman clutching both sides of her head in horrified crying panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark gloom shadow over wide blue eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a clenched grimacing mouth in a purple-lit room",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a short dark blue-haired woman in a white collared shirt raising her hands in stunned comical shock indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge oversized blank white eyes with tiny dot pupils and a small open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a brown-haired young woman with a high ponytail and green hair baubles in a white sailor uniform clutching a pink heart-shaped envelope",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blushing heavily with giant wide white-out shocked flustered eyes and a tiny open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a braided blonde elf woman in blue mage robes gripping a wooden staff in terrified panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark vertical shadow lines on her forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide frightened green eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a screaming open mouth in a dim stone dungeon",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a spiky-haired blonde adult man in a bright red buckled trench coat tilting his head back in a wildly goofy manic laugh with tightly shut eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge toothy grin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and long tongue hanging out against rocky desert ground",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a wild white-haired adult man wearing a horned headband and heart-patterned red kimono holding a brush and scroll while making a goofy blushing wide-mouthed yell with blank white eyes on a plain white background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a spiky-haired blonde young man with a forehead headband and black jacket sweating profusely in silent panicked dread",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "tiny dot eyes surrounded by horizontal tension lines and a tightly quivering wavy mouth indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a wavy silver-haired adult man in a white kimono glancing back over his shoulder with a cheeky shit-eating smug toothy grin and narrow sly eyes against a blue sky with clouds",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a black-haired young man in a white tank top and head bandage stuffing a giant slab of meat into his mouth with hugely inflated cheeks while fast asleep with a cartoon snot bubble at a wooden banquet table stacked with dishes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a neatly groomed blonde adult man in a dark suit jacket staring in exhausted deadpan disbelief",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy vertical purple gloom shadow across his forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "half-lidded eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a sweatdrop on his cheek",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small open mouth indoors by bright windows",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a turquoise-haired adult woman throwing her arms out in frantic comical terror",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge bulging white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wildly stretched screaming mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and flying sweatdrops against a pitch-black background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Side profile medium close-up of a row of five young women with varied hairstyles leaning forward together outdoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "four of them swooning with giant pink heart-shaped eyes and rosy blushed cheeks while one gazes wide-eyed in the middle",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a braided blonde elf woman in blue mage robes clutching her cheeks in horrified panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge wide green eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark purple gloom shadow across her forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide screaming open mouth outdoors by a stone wall and trees",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a spiky-haired blonde young man wearing a metal forehead headband and black jacket bawling dramatically with blank white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "twin waterfalls of tears",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a runny nose",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide boxy open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "against a dark background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a short dark blue-haired woman in a frilly apron standing in a doorway radiating fiery red-orange comedic rage",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "face heavily cross-hatched in dark shadow with glowing furious white eyes and a tiny furious scowl",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a spiky pale-green-haired young man in a beige lab-style tunic flashing a scheming evil-genius smug smirk with half-lidded eyes and furrowed brow against a swirling purple background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a spiky red-haired young man looking sideways with a dark cross-hatched shadow across his bloodshot wide-open eye and a tense unhinged manic gritted-teeth grin against a dark streaked background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a wavy silver-haired adult man in a black-and-red collared jacket screaming in frantic terrified panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bloodshot wide eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy cold sweat",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and wide open screaming mouth against stormy dark clouds",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a brown-haired young man in a red-and-white shirt pressing both hands outward with huge sparkling lovesick eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a puckered kissy mouth against a bright pink heart-patterned background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a brown-haired young man in a green-and-gold fantasy cloak frozen in stunned comical shock at night",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide blank eyes with tiny dot pupils",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a small triangular open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a blue-haired adult woman in blue-and-white fantasy attire standing outdoors under a blue sky and trees with comically puffed-out chipmunk cheeks stuffed full of food and crumbs on her face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a silver-haired woman with a dark headband cradling her cheeks with both hands in an obsessive blushing lovesick gaze",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glowing pink heart pupils in her wide eyes against a blue sky with clouds",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a long red-haired adult woman glaring furiously over her shoulder in intense rage",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark shadow across her face",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "one huge wide crazed eye with tiny pupil",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and tightly gritted teeth outdoors by a stone building",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a black-haired woman with a red ribbon intensely flustered and embarrassed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "sweatdrop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a tightly puffed wavy pouting mouth against dramatic roaring flames",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing bust shot of a brown-haired woman in a yellow-brown collared outfit with a ribbon clutching her cheeks in ecstatic lovesick swooning",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giant pink hearts replacing both eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a huge open mouth framed by an orange comic starburst",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a black-haired young man with a braided pigtail in a red Chinese shirt giving a grumpy deadpan scowl with half-lidded side-eye",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and downturned frown outdoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a blonde adult woman with red hair clips in fantasy armor looking utterly flustered and overwhelmed",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "spiral dizzy eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy blushing cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide trembling open mouth indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a long black-haired adult woman in a purple-and-yellow shirt shoving a steaming spoonful of hot rice into her comically giant stretched-open mouth with squeezed-shut eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a sweatdrop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a braided pink-haired woman in a red Chinese shirt frozen in comical shock against dark blue vertical gloom lines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge oversized white eyes with tiny pinprick pupils and a tiny stunned open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a white-haired elf woman hugging a pillow and crying dramatically with scribbled shut eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and an exaggeratedly wide wavy open mouth on a wooden floor",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in clean modern anime style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing extreme close-up portrait of a pink-haired woman submerged up to her chin in water with her soul seemingly drained",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavy dark shadowed rings around lifeless half-open blue eyes and dark drool trickling from her slack open mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a pink-haired woman in a red vest showing annoyed disgust with a popping red anger vein on her forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "half-lidded blue-shadowed glare",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a scrunched gritted-teeth open mouth outdoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up portrait of a long black-haired adult woman with a white hairband and gold earrings recoiling in horrified panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark shadow across her wide red eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a trembling wavy open mouth indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Side profile close-up of a red-haired young woman with a black bat hairclip tilting her chin high upward with a shamelessly smug scheming smirk and confident pink eyes surrounded by glowing golden sparkles",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a blonde adult woman wearing cat-ear headband and blue-and-white outfit clutching her cheeks in theatrical crying",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge sparkly teardrop eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a wide wavy open mouth against a dramatic purple-blue gloom backdrop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a bleached-blonde adult man in a dark jacket and gold chain flashing a peace sign with a wildly goofy",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "squinting",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "heavily blushing smug-silly smirk indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a wavy silver-haired adult man in a black-and-white kimono holding both hands up with pointing fingers while making a ridiculous puckered-lip goofy trolling face with half-lidded eyes on a street",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing bust shot of a messy dark green-haired young man in a green-and-white top holding up a grilled fish with chopsticks while staring ahead with an utterly hollow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "soulless blank white-eyed smile as if his mind has shut down",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a long dark purple-haired adult sorceress wearing a gold jeweled circlet holding one hand dramatically to her cheek while unleashing a haughty",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide-mouthed manic cackling laugh indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Side profile close-up of a blonde young woman with twin hair buns in a blue-and-white sailor outfit screaming in utter bug-eyed shock with an enormously bulging white eye",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pinprick pupil",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and unhinged open mouth while a cartoon skeleton grabs her against red-and-white starburst speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a long orange-haired adult woman in a white top leaning forward in monstrous comedic rage against a dark blue night sky",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giant red popping anger vein on her forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "furious white eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a massively elongated mouth full of sharp shark teeth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a spiky-haired blonde young man with a forehead headband clasping his hands together in lovesick swooning",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "glossy red hearts replacing both eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a delighted open-mouth grin against a warm bokeh background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing extreme close-up portrait of a dark-haired young man with a bandaged cheek crying in horrified despair",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide shadowed eyes with frantic scribbled pupils",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "thick streaming tears",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a tightly trembling grimacing mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in dark modern anime style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a spiky-haired blonde adult man in a red trench coat screaming in frantic comical panic",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "tightly squinted eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wildly stretched boxy screaming mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and dramatic sky behind him",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view bust shot of a black-haired woman with a red ribbon in a dark collared outfit holding her hands up in a blushing flustered meltdown",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide spiral eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "teary corners",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a boxy open mouth against bright orange-and-white radial speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing bust shot of a black-haired young man in a straw hat and red vest throwing his head back in an explosive unhinged manic open-mouth laugh with squeezed-shut teary eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wide gaping jaws",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and energetic radial yellow lines on a plain white background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a long pink-haired woman with a black hair bow raising both hands near her blushing cheeks in lovesick adoration",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "pink heart pupils in her wide eyes surrounded by floating pink hearts and bright starburst lines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a brown-haired pompadour adult man in a blue jacket unleashing a wildly grotesque comedic rage scream against colorful vertical speedlines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bulging furious eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a snot drop",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and an absurdly giant open toothy mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a spiky black-haired young man in a maroon collared jacket with a bandaged cheek staring in comical shock",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge round wide eyes with tiny dot pupils",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and an open amazed mouth indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up bust shot of a black-haired young man in a straw hat raising a clenched fist while crying intensely with wide watering eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "streaming glowing tears",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and gritted teeth in a dramatic open-mouthed wail against a dark spotlight background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a messy black-haired young man in a teal t-shirt with wide goofy cartoon eyes and hugely inflated cheeks chomping hungrily into a giant dripping cheesy pizza",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in vibrant manga color illustration style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a fiery orange-haired woman in a dark fantasy cloak pointing an accusing finger in explosive comedic rage",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "giant red anger vein on her temple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "wild furious eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and gritted jagged teeth outdoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view extreme close-up low-angle portrait of a brown-haired adult woman looking down in pure visceral disgust and contempt",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "dark shadow across her brow",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "narrowed cold eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a recoiling sneering mouth showing gritted teeth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body portrait of a spiky green-haired muscular adult man in an open dark green robe holding giant rice balls while chewing furiously with enormously puffed-out stuffed cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "blush",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a grumpy narrowed-eye glare on a plain cream background",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in hand-drawn watercolor illustration style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up of a long silver-haired young adult with a black choker giving a condescending half-lidded smug stare with a mischievous cat-shaped smirk indoors",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing extreme close-up portrait of a red-haired woman with a black headband and gold orb earrings showing deadpan exasperation",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "narrow flat horizontal eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a giant sweatdrop on her temple",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "vertical gloom lines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a flat unimpressed mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view close-up bust shot of a long black-haired adult woman in a red sweater covering her mouth with both hands in overwhelming blushing adoration",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge sparkling wide red eyes and heavy pink blush lines",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a long blue-haired adult woman in a fantasy priestess outfit with a green bow sitting on a dark tufted couch",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "throwing her head back and bawling hysterically with shut eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "huge open wailing mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and streaming waterfall tears",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing close-up portrait of a fiery orange-haired woman with gold orb earrings flashing a huge mischievous smug cat-mouth smile with closed crescent eyes and blushed cheeks",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing upper-body shot of a blonde adult man in a black suit",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "green shirt",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and striped tie throwing his arms up in lovesick swooning",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "a giant red heart replacing his visible eye",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "floating pink hearts around his head",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and a huge open-mouthed grin against a blue sky",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view extreme close-up portrait of a messy black-haired adult man crying hysterically in comedic agony",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "face heavily cross-hatched and scrunched with squeezed-shut teary eyes and a wide screaming mouth",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "in high-contrast dramatic gag-anime style.",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Three-quarter view upper-body shot of a short brown-haired woman in a red-and-gold fantasy dress and black choker looking down with a shameless smug scheming grin",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "shadowed half-lidded red eyes and a crooked self-satisfied smirk against a bright blue sky",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "Front-facing fisheye close-up bust shot of a bleached-blonde adult man in a gray suit and gold chain screaming in horrified panic in a classroom",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "bulging bloodshot eyes",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "cross-hatched forehead",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "clenched fists",
+      "count": 1,
+      "metadata": true
+    },
+    {
+      "word": "and huge wide-open screaming mouth",
+      "count": 1,
+      "metadata": true
+    }
+  ],
+  "sha256": "67ddff612bea442fd724cbe7211f4089c98a2ee4f5866aa6ce2f4e99bfc76931",
+  "name": "Better Expressions — Natural to Exaggerated - v2.0 (krea2)",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "links": [
+    "https://civitai.com/models/3072027?modelVersionId=3506157",
+    "https://civitai.com/api/v1/model-versions/by-hash/67ddff612bea442fd724cbe7211f4089c98a2ee4f5866aa6ce2f4e99bfc76931"
+  ],
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\08_功能与工具\\better-expression-krea2-v1-1-krea-2-base-epoch-09.safetensors",
+  "hasInfoFile": true,
+  "strengthMin": 0.4,
+  "strengthMax": 1.2,
+  "userNote": "【08_功能与工具 · #44】自然到夸张颜艺表情 & 侧面视角修正\n效果：大幅增强喜剧/夸张表情（鼓腮暴食、震惊、嫌弃、汗滴、灵魂出窍等），并修复写侧面/四分之三视角时容易转回正脸的问题。\n触发词/提示：comical_expression（2.5D 用 0.6–0.7；纯动漫用 0.8–1.2）\n规格：`r32`, 218MB | 推荐权重：0.4～1.2"
+}

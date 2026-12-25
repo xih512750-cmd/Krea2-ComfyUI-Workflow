@@ -1,0 +1,16 @@
+{
+  "modelId": 2988423,
+  "id": 3388392,
+  "name": "明快水彩 + 鲜亮墨线插画风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "明快水彩 + 鲜亮墨线插画风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "bb_style watercolor"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #28】明快水彩 + 鲜亮墨线插画风</strong></p><p>干净清晰的墨线勾边搭配明亮清透的水彩晕染，色彩鲜活不发灰，适合清新绘本、轻快日常与奇幻插图。</p><p><strong>触发词/提示：</strong>bb_style watercolor</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#28 明快水彩 + 鲜亮墨线插画风",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #28】明快水彩 + 鲜亮墨线插画风\n效果：干净清晰的墨线勾边搭配明亮清透的水彩晕染，色彩鲜活不发灰，适合清新绘本、轻快日常与奇幻插图。\n触发词/提示：bb_style watercolor\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

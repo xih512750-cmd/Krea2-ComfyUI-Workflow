@@ -1,0 +1,145 @@
+{
+  "file": "3d渲染2d\\02_画师风格\\Krea2Rella_c1-st8000.safetensors",
+  "modified": 1797136731094.2437,
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\Krea2Rella_c1-st8000.safetensors"
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c039588c-bbc0-4706-af71-5cba11f2560d/original=true/135690341.jpeg",
+      "civitaiUrl": "https://civitai.com/images/135690341",
+      "width": 1440,
+      "height": 2024,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": null,
+      "positive": null,
+      "negative": null,
+      "steps": null,
+      "sampler": null,
+      "cfg": null,
+      "model": null,
+      "resources": null
+    }
+  ],
+  "raw": {
+    "metadata": {
+      "author": "shijingyuan0186",
+      "repoId": "shijingyuan0186/Krea2Rella",
+      "url": "https://www.modelscope.cn/aigc/home",
+      "source": "Modelscope X MuseAI",
+      "base_model": "krea/Krea-2-Turbo",
+      "max_pixels": "1048576",
+      "learning_rate": "0.0001",
+      "time": "2026-07-04 01:57:17",
+      "lora_rank": "32",
+      "training_steps": "8000",
+      "lora_base_model": "dit",
+      "remove_prefix_in_ckpt": "pipe.dit.",
+      "_sha256": "3b5b0876a68f88f5d0a5d8ae597af0c55dcf842b71917d7282c54aae83aa820c"
+    },
+    "civitai": {
+      "id": 3096998,
+      "modelId": 2752705,
+      "name": "v1.0",
+      "nsfwLevel": 1,
+      "createdAt": "2026-07-04T05:44:57.662Z",
+      "updatedAt": "2026-07-04T05:54:48.338Z",
+      "status": "Published",
+      "publishedAt": "2026-07-04T05:54:48.325Z",
+      "trainedWords": [],
+      "trainingStatus": null,
+      "trainingDetails": null,
+      "baseModel": "Krea 2",
+      "baseModelType": "Standard",
+      "description": "<p>Krea2 Rella Style</p>",
+      "uploadType": "Created",
+      "usageControl": "Download",
+      "licensingFee": 0,
+      "licensingFeeType": null,
+      "paidAccess": null,
+      "air": "urn:air:krea2:lora:civitai:2752705@3096998",
+      "stats": {
+        "downloadCount": 5789,
+        "thumbsUpCount": 259
+      },
+      "model": {
+        "name": "Krea2 Rella Style",
+        "type": "LORA",
+        "nsfw": false,
+        "poi": false
+      },
+      "files": [
+        {
+          "id": 2976590,
+          "sizeKB": 229180.25,
+          "name": "Krea2Rella_c1-st8000.safetensors",
+          "overrideName": null,
+          "type": "Model",
+          "pickleScanResult": "Success",
+          "pickleScanMessage": null,
+          "virusScanResult": "Success",
+          "virusScanMessage": null,
+          "scannedAt": "2026-07-04T05:47:08.135Z",
+          "metadata": {
+            "format": "SafeTensor",
+            "fp": "fp16"
+          },
+          "hashes": {
+            "AutoV1": "81C9711E",
+            "AutoV2": "3B5B0876A6",
+            "SHA256": "3B5B0876A68F88F5D0A5D8AE597AF0C55DCF842B71917D7282C54AAE83AA820C",
+            "CRC32": "399D2131",
+            "BLAKE3": "4ACD7573EDEC58CA2F67B79F71BD498191F02DC438CED45E3AEE707C698E0398",
+            "AutoV3": "5C2DF5343282",
+            "SHA256_12": "3B5B0876A68F"
+          },
+          "primary": true,
+          "downloadUrl": "https://civitai.com/api/download/models/3096998?fileId=2976590"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c039588c-bbc0-4706-af71-5cba11f2560d/original=true/135690341.jpeg",
+          "nsfwLevel": 1,
+          "width": 1440,
+          "height": 2024,
+          "hash": "UYL}T:~V_3%N~W%MNHs:-;R*D%Rj?HWBRjoL",
+          "type": "image",
+          "metadata": {
+            "hash": "UYL}T:~V_3%N~W%MNHs:-;R*D%Rj?HWBRjoL",
+            "size": 4044181,
+            "width": 1440,
+            "height": 2024
+          },
+          "minor": false,
+          "poi": false,
+          "meta": null,
+          "availability": "Public",
+          "hasMeta": false,
+          "hasPositivePrompt": false,
+          "onSite": false,
+          "remixOfId": null
+        }
+      ],
+      "downloadUrl": "https://civitai.com/api/download/models/3096998",
+      "_sha256": "3b5b0876a68f88f5d0a5d8ae597af0c55dcf842b71917d7282c54aae83aa820c",
+      "_civitai_api": "https://civitai.com/api/v1/model-versions/by-hash/3b5b0876a68f88f5d0a5d8ae597af0c55dcf842b71917d7282c54aae83aa820c"
+    }
+  },
+  "trainedWords": [],
+  "sha256": "3b5b0876a68f88f5d0a5d8ae597af0c55dcf842b71917d7282c54aae83aa820c",
+  "name": "Krea2 Rella Style - v1.0",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "links": [
+    "https://civitai.com/models/2752705?modelVersionId=3096998",
+    "https://civitai.com/api/v1/model-versions/by-hash/3b5b0876a68f88f5d0a5d8ae597af0c55dcf842b71917d7282c54aae83aa820c"
+  ],
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\Krea2Rella_c1-st8000.safetensors",
+  "hasInfoFile": true,
+  "baseModelFile": "Krea-2-Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "userNote": "【02_画师风格 · #05】知名画师 Rella 风格迁移\n效果：极繁华丽的宝石/琉璃通透质感，梦幻逆光与强色彩张力，适合海报级、神圣感与星光感大插画。\n触发词/提示：无强制触发词（基于 Krea-2-Turbo 训练）\n规格：`r32`, 224MB, Turbo | 推荐权重：0.3～0.95"
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 3043830,
+  "id": 3502385,
+  "name": "画师 Amion 个人画风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "画师 Amion 个人画风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "Kremion"
+  ],
+  "description": "<p><strong>【02_画师风格 · #02】画师 Amion 个人画风</strong></p><p>清爽通透的日系二次元肖像与全身插画，柔和散射光、细腻发丝与蕾丝褶皱细节，偏日系轻奇幻美学。</p><p><strong>触发词/提示：</strong>Kremion</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#02 画师 Amion 个人画风",
+  "anomalous_custom_notes": "【02_画师风格 · #02】画师 Amion 个人画风\n效果：清爽通透的日系二次元肖像与全身插画，柔和散射光、细腻发丝与蕾丝褶皱细节，偏日系轻奇幻美学。\n触发词/提示：Kremion\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

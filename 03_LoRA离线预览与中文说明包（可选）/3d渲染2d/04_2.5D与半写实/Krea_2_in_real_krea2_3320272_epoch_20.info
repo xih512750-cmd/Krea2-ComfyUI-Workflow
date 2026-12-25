@@ -1,0 +1,16 @@
+{
+  "modelId": 1979448,
+  "id": 3341474,
+  "name": "二次元融入真实实拍 (Anime in Real)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "二次元融入真实实拍 (Anime in Real)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "Kani2reR"
+  ],
+  "description": "<p><strong>【04_2.5D与半写实 · #18】二次元融入真实实拍 (Anime in Real)</strong></p><p>打破次元壁效果：将二次元角色/元素自然嵌入真实摄影级光影与实景环境，或将二次元主体半写实摄影化。</p><p><strong>触发词/提示：</strong>Kani2reR</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#18 二次元融入真实实拍 (Anime in Real)",
+  "anomalous_custom_notes": "【04_2.5D与半写实 · #18】二次元融入真实实拍 (Anime in Real)\n效果：打破次元壁效果：将二次元角色/元素自然嵌入真实摄影级光影与实景环境，或将二次元主体半写实摄影化。\n触发词/提示：Kani2reR\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

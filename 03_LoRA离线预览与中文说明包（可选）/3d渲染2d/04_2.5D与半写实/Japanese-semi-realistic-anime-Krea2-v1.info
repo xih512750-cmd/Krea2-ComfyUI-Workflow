@@ -1,0 +1,16 @@
+{
+  "modelId": 2965293,
+  "id": 3359804,
+  "name": "日系半写实动漫风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "日系半写实动漫风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "Japanese semi-realistic anime"
+  ],
+  "description": "<p><strong>【04_2.5D与半写实 · #17】日系半写实动漫风</strong></p><p>偏向日系 CG 与精修 2.5D 立绘审美，五官清秀柔和不过分写实，兼顾东方二次元轮廓与柔和立体渲染。</p><p><strong>触发词/提示：</strong>Japanese semi-realistic anime（推荐权重 1.0 起步）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.6～1.1</p>",
+  "anomalous_custom_name": "#17 日系半写实动漫风",
+  "anomalous_custom_notes": "【04_2.5D与半写实 · #17】日系半写实动漫风\n效果：偏向日系 CG 与精修 2.5D 立绘审美，五官清秀柔和不过分写实，兼顾东方二次元轮廓与柔和立体渲染。\n触发词/提示：Japanese semi-realistic anime（推荐权重 1.0 起步）\n规格：`r32`, 218MB | 推荐权重：0.6～1.1"
+}

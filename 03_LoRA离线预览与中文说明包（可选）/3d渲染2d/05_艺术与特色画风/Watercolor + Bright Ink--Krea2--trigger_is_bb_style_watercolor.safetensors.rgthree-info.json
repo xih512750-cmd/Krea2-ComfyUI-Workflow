@@ -1,0 +1,30 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\Watercolor + Bright Ink--Krea2--trigger_is_bb_style_watercolor.safetensors",
+  "modified": 1797168743112.6692,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\Watercolor + Bright Ink--Krea2--trigger_is_bb_style_watercolor.safetensors",
+  "hasInfoFile": true,
+  "name": "明快水彩 + 鲜亮墨线插画风 [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/2988423?modelVersionId=3388392"
+  ],
+  "trainedWords": [
+    {
+      "word": "bb_style watercolor",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #28】明快水彩 + 鲜亮墨线插画风\n效果：干净清晰的墨线勾边搭配明亮清透的水彩晕染，色彩鲜活不发灰，适合清新绘本、轻快日常与奇幻插图。\n触发词/提示：bb_style watercolor\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/krea2_catalog/img/28_Watercolor_Bright_Ink--Krea2--trigger_is_bb_style_watercolor.jpg"
+    },
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\Watercolor + Bright Ink--Krea2--trigger_is_bb_style_watercolor.safetensors"
+    }
+  ]
+}

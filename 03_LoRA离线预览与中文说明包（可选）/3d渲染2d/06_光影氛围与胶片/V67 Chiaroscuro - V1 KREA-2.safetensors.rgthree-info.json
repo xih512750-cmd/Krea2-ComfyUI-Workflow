@@ -1,0 +1,565 @@
+{
+  "file": "3d渲染2d\\06_光影氛围与胶片\\V67 Chiaroscuro - V1 KREA-2.safetensors",
+  "modified": 1797009334075.621,
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\V67 Chiaroscuro - V1 KREA-2.safetensors"
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0369e87e-3766-4f48-a164-4eca68c6c396/original=true/151967497.jpeg",
+      "civitaiUrl": "https://civitai.com/images/151967497",
+      "width": 1024,
+      "height": 1024,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": null,
+      "positive": "Tenebrist composition, three figures huddled around a rustic heavy oak table, two men and one woman in a tense psychological stalemate, low-angle medium shot, intense chiaroscuro lighting, a single flickering tallow candle acting as the sole light source casting oppressive void-like shadows, volumetric candlelight illuminating only the sharp contours of their faces, deep cavernous shadows engulfing the background, skin textured with visible pores and coarse sweat, coarse linen garments in muted earthy tones, a single silver chalice reflecting a pinpoint of light, heavy impasto brushstrokes, visible oil paint layering, crackled varnish texture, deep ochre and burnt sienna color palette, oppressive midnight atmosphere in a stone-walled cellar, damp subterranean air, scent of melting wax and old parchment, dramatic side-lighting creating a stark division between light and dark, Rembrandt-style golden glow on the forehead and nose, Caravaggio-esque high contrast, deep blacks, saturated amber highlights, shot on 35mm vintage lens, f/2.8 for shallow depth of field, Kodachrome film stock characteristics, moody cinematic grading, heavy atmospheric haze, tactile fabric textures, weathered skin, expressions of silent apprehension, Baroque art movement, theatrical spotlight effect, rich tactileity of oil on canvas, deep spatial depth, somber emotional weight, visceral shadows, luminous skin tones against a void of darkness.",
+      "negative": null,
+      "steps": null,
+      "sampler": null,
+      "cfg": null,
+      "model": null,
+      "resources": null
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e3fc502f-2ba5-42b5-acc5-b2077ea58911/original=true/145447711.jpeg",
+      "civitaiUrl": "https://civitai.com/images/145447711",
+      "width": 1024,
+      "height": 1024,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": null,
+      "positive": "Cinematic noir photography, high-contrast silhouette of a slender woman sitting on a wooden chair, side profile, legs crossed, wearing stiletto high heels, seated in a dark doorway. A single powerful, warm amber light source originates from behind and above the subject, creating a stark rim-light effect on her hair and shoulder. Composition features a dramatic diagonal division of the frame, with the subject positioned in the upper right quadrant. A massive, elongated shadow of the woman and the chair stretches aggressively toward the bottom left foreground, distorting across a gritty, textured concrete floor. Low-angle perspective emphasizing the length of the shadow. Color palette limited to deep obsidian blacks and saturated burnt orange glows. Lighting rig consisting of a single high-intensity tungsten spotlight, hard-edged shadows, no fill light. Shot on 35mm Kodak Tri-X pushed film, Leica M series, 35mm lens, f/8 aperture for deep focus. Textures include raw, weathered industrial concrete with micro-cracks and dust, matte black silhouette against a glowing aperture. Atmosphere is psychological, tense, and lonely, evoking the mood of a mid-century European crime thriller. Visual influence of Caravaggio's chiaroscuro and the cinematography of Gordon MILLs. Environmental setting is a desolate urban alleyway at midnight during a humid autumn evening. Precise anatomy of the silhouette, elegant posture, sharp lines of the chair legs and high heels.",
+      "negative": null,
+      "steps": null,
+      "sampler": null,
+      "cfg": null,
+      "model": null,
+      "resources": null
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a5a35d86-0f27-460d-a207-24368f66ce14/original=true/138736526.jpeg",
+      "civitaiUrl": "https://civitai.com/images/138736526",
+      "width": 1024,
+      "height": 1024,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 2,
+      "positive": "Two 22-year-old twin sisters, identical but with subtle differences in expression, sitting on an old velvet sofa in a dimly lit room, illuminated by a single oil lamp on a coffee table, the warm light catches their faces and hands, leaving the rest in deep shadow, realistic skin texture, natural poses, intimate atmosphere, Caravaggio style, Rembrandt style, oil brushstrokes, impasto",
+      "negative": null,
+      "steps": 20,
+      "sampler": "euler",
+      "cfg": 4,
+      "model": null,
+      "resources": []
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/332a3b7d-21be-44da-8432-ce58b934fb9b/original=true/138736503.jpeg",
+      "civitaiUrl": "https://civitai.com/images/138736503",
+      "width": 1024,
+      "height": 1024,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 0,
+      "positive": "a group of three elegantly dressed people in a dimly lit drawing room, a woman in a silk gown and two men in formal attire, gathered around a small table with a candelabra, dramatic chiaroscuro lighting from the candles illuminating their faces and hands, the background in deep shadow, rich textures of velvet and lace, realistic skin and fabric details, composition inspired by classical painting, v67chiaroscuro",
+      "negative": null,
+      "steps": 20,
+      "sampler": "euler",
+      "cfg": 4,
+      "model": null,
+      "resources": []
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ecb0b000-428e-4089-b3e2-519a80916ae5/original=true/138736544.jpeg",
+      "civitaiUrl": "https://civitai.com/images/138736544",
+      "width": 1024,
+      "height": 1024,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": 1,
+      "positive": "(chiaroscuro:1.2), (Golden Hour:1.3), Digital renaissance, an alluring play of light and shadow, imitation of Renaissance masters and the Italian school of fine arts in color palette and the finest detail of the image, power and tenderness in every brushstroke, conveying mood at the level of anxiety in a state of uncertainty. Profile view of a young Venetian woman waiting by a window overlooking a canal with a single gondolier and the silhouette of one seated passenger. The pre-sunset sensual trembling sunlight gilds everything around, penetrating into the Venetian woman's room. Her romantic yearning on the verge of turning into despair is conveyed in the subtle, barely perceptible expression on her beautiful face, her pose, and the position of her hands. Her rich garments, with every fold, emphasize the movement of the body and the aspirations of the soul. A masterpiece of fine art in a new interpretation of classical art using a complex composition.",
+      "negative": null,
+      "steps": 20,
+      "sampler": "euler",
+      "cfg": 4,
+      "model": null,
+      "resources": []
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f99ac518-35e0-4754-963a-28d1184315e8/original=true/138741119.jpeg",
+      "civitaiUrl": "https://civitai.com/images/138741119",
+      "width": 832,
+      "height": 1216,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": null,
+      "positive": "Cinematic digital painting, moody atmospheric realism, wide shot from a low angle, a lonely elderly man sitting on a simple wooden chair facing a sprawling distant city under a heavy overcast sky, a solitary dog sitting beside him, set on a wet reflective cobblestone terrace of a decaying European-style building, crumbling stucco walls with peeling paint and water-stained concrete, weathered wooden door with a small warm glowing window, a single dim outdoor wall lamp casting a soft amber pool of light, scattered rusted bistro tables and mismatched wooden chairs, rain-slicked ground reflecting the dim gold light and grey sky, a flock of black crows scattered across a brooding leaden sky, distant hazy cityscape fading into a smoggy horizon, muted color palette of charcoal grey, ochre, deep browns, and pale gold, dim twilight lighting, soft diffused natural light from a hidden sun, heavy moisture-laden air, damp textures of wet stone and oxidized metal, melancholy and contemplative mood, psychological solitude, cinematic composition with strong leading lines toward the horizon, shot on 35mm film, Kodak Portra 400 aesthetic, f/8 aperture for deep depth of field, muted saturation, low contrast shadows, inspired by the lighting of Edward Hopper and the atmospheric gloom of Simon Stålenhag, intricate micro-details of weathered masonry and wet reflections, urban decay, rainy autumn evening.",
+      "negative": null,
+      "steps": null,
+      "sampler": null,
+      "cfg": null,
+      "model": null,
+      "resources": null
+    },
+    {
+      "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0d52dd63-2bc7-4b15-9c4d-c08314d65411/original=true/138799329.jpeg",
+      "civitaiUrl": "https://civitai.com/images/138799329",
+      "width": 832,
+      "height": 1216,
+      "type": "image",
+      "nsfwLevel": 1,
+      "seed": null,
+      "positive": "Baroque oil painting, chiaroscuro technique, a young woman in a state of quiet anticipation, three-quarter profile view looking upward, wearing a lavish golden brocade gown with intricate woven damask patterns and floral embroidery, white linen under-sleeves, a sheer ethereal white veil draped over her head and cascading down her back, holding a small lit oil lamp that casts a warm golden glow upwards onto her face, a ceramic water jug held in her other arm, warm incandescent lighting emanating from the lamp, deep tenebrism, pitch black void background, dramatic high-contrast lighting, soft amber and deep gold color palette, rich ochre and cream tones, smooth skin textures with a soft matte finish, heavy impasto brushwork in the highlights of the dress, fine craquelure surface texture of an aged canvas, low-angle medium shot, soulful and hopeful expression, spiritual yearning, reminiscent of Caravaggio and Artemisia Gentileschi, dramatic shadow play, single-point light source, warm candlelight glow, rich fabric folds, subtle gold earring, antique Mediterranean setting, timeless nocturnal atmosphere, deep umber and burnt sienna shadows, luminous highlights on the bridge of the nose and forehead, soft focus on the edges of the veil, classical composition, muted earthy tones, spiritual devotion mood.",
+      "negative": null,
+      "steps": null,
+      "sampler": null,
+      "cfg": null,
+      "model": null,
+      "resources": null
+    }
+  ],
+  "raw": {
+    "metadata": {
+      "ss_steps": "2000",
+      "ss_lr_scheduler": "constant",
+      "ss_unet_lr": "0.0001",
+      "modelspec.architecture": "krea2/lora",
+      "ss_output_name": "training_9925839-20260804130032811",
+      "name": "epoch_1",
+      "sshs_legacy_hash": "153919e3",
+      "ss_text_encoder_lr": "0",
+      "ss_gradient_checkpointing": "True",
+      "ss_noise_offset": "0",
+      "ss_learning_rate": "0.0001",
+      "ss_caption_dropout_rate": "0.05",
+      "ss_num_epochs": "3",
+      "ss_v2": "False",
+      "ss_sd_model_name": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+      "modelspec.date": "2026-08-04T13:04:18",
+      "modelspec.resolution": "1024x1024",
+      "ss_network_dim": "32",
+      "ss_lowram": "False",
+      "ss_dataset_dirs": {
+        "dataset": {
+          "n_repeats": 1,
+          "img_count": 71
+        }
+      },
+      "ss_max_train_steps": "2000",
+      "ss_max_grad_norm": "1",
+      "training_info": {
+        "step": 666,
+        "epoch": 3
+      },
+      "ss_base_model_version": "krea2",
+      "ss_mixed_precision": "bf16",
+      "software": {
+        "name": "ai-toolkit",
+        "repo": "https://github.com/ostris/ai-toolkit",
+        "version": "0.11.2"
+      },
+      "modelspec.sai_model_spec": "1.0.0",
+      "format": "pt",
+      "ss_optimizer": "bitsandbytes.optim.adamw.AdamW8bit(weight_decay=0.0001)",
+      "ss_cache_latents": "False",
+      "notes": "Epoch 1 training via Civitai Spine Controller",
+      "ss_batch_size": "1",
+      "ss_full_fp16": "False",
+      "ss_tag_frequency": {
+        "1_": {
+          "": 1
+        }
+      },
+      "version": "1.0",
+      "ss_epoch": "1",
+      "ss_num_reg_images": "0",
+      "ss_gradient_accumulation_steps": "1",
+      "ss_num_batches_per_epoch": "71",
+      "modelspec.title": "(chiaroscuro:1.2), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, moody, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt",
+      "ss_num_train_images": "71",
+      "sshs_model_hash": "de5fbe95a118b5acf3f281d38ba7d7172b6ca339a7a460118993852af8a95dfe",
+      "ss_network_module": "networks.lora",
+      "modelspec.implementation": "diffusers",
+      "ss_network_alpha": "32",
+      "_sha256": "0d24f8d17087c1757b4ccb7bc6aaf6cc0590990450ef61d0272b64654883e49c"
+    },
+    "civitai": {
+      "id": 3197696,
+      "modelId": 2509646,
+      "name": "V1 KREA-2",
+      "nsfwLevel": 1,
+      "createdAt": "2026-08-04T14:25:30.091Z",
+      "updatedAt": "2026-12-12T11:45:01.785Z",
+      "status": "Published",
+      "publishedAt": "2026-08-04T14:31:59.301Z",
+      "trainedWords": [
+        "(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image"
+      ],
+      "trainingStatus": null,
+      "trainingDetails": null,
+      "baseModel": "Krea 2",
+      "baseModelType": "Standard",
+      "description": "<p><strong>Krea 2 — brief presentation:</strong> Krea 2 responds well to dense, style-forward prompts that combine lighting, texture, art-historical references, and a clear subject. For best results, keep the trigger block at the beginning of the prompt and append a specific scene, composition, and mood.</p><p><strong>Initial presentation / base trigger block for every prompt:</strong><br /><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image</code></p><p><strong>10 Krea 2 prompt examples</strong></p><ol><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a lone scholar bent over an ancient book, single candle flame lighting his face, deep black background, rich warm highlights on wrinkled hands and parchment, intimate Baroque portrait</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a still life of bruised fruit, a copper pitcher, and a half-peeled lemon on a dark wooden table, raking window light, velvet shadows, glistening peel and metallic reflections</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a mythological figure emerging from darkness, torn crimson drapery, muscular form caught in a shaft of light, dust motes in the air, theatrical composition, mythic and ominous atmosphere</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, an old woman praying at a small wooden table, rosary beads catching a thin beam of light, deep shadow swallowing the room, weathered skin, quiet devotion, Rembrandt-like intimacy</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a dark tavern interior with card players, one face illuminated by a low lantern, conspiratorial glances, spilled wine, heavy shadows, Caravaggio-style street realism, tense and cinematic</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a wounded saint collapsing in a forest clearing, pale light breaking through black trees, blood-red cloth, upturned eyes, dramatic diagonal composition, emotional religious painting, thick impasto highlights</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a close-up portrait of an old man with a fur collar and silver beard, one side of the face glowing, the other lost in deep shadow, expressive brushstrokes, psychological depth, Rembrandt self-portrait energy</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a lion’s head emerging from darkness, golden eyes catching a narrow highlight, heavy mane textured with visible brushwork, black background, volumetric animal portrait, majestic and threatening</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, an abandoned chapel interior, a single shaft of light striking a stone altar, dust and smoke in the air, deep architectural shadows, volumetric atmosphere, sacred silence, old-master oil painting</code></p></li><li><p><code>(chiaroscuro), dramatic, lighting, contrast, shadows, highlights, tenebrism, volumetric, evocative, dark, illuminated, chiaroscuro, style, Caravaggio, Rembrandt, oil painting, brushstroke, depth and three-dimensionality of the image, a modern object transformed into a Baroque masterpiece: a vintage camera on a dark table, lens glinting with a sharp highlight, deep folds of black cloth, warm candlelight, painterly brushstrokes, timeless and cinematic still life</code></p></li></ol>",
+      "uploadType": "Created",
+      "usageControl": "Download",
+      "licensingFee": null,
+      "licensingFeeType": null,
+      "paidAccess": null,
+      "air": "urn:air:krea2:lora:civitai:2509646@3197696",
+      "stats": {
+        "downloadCount": 499,
+        "thumbsUpCount": 44
+      },
+      "model": {
+        "name": "V67 Chiaroscuro",
+        "type": "LORA",
+        "nsfw": false,
+        "poi": false
+      },
+      "files": [
+        {
+          "id": 3078776,
+          "sizeKB": 223231.5078125,
+          "name": "V67_Chiaroscuro_epoch_1.safetensors",
+          "overrideName": null,
+          "type": "Model",
+          "pickleScanResult": "Success",
+          "pickleScanMessage": null,
+          "virusScanResult": "Success",
+          "virusScanMessage": null,
+          "scannedAt": "2026-08-04T14:27:33.943Z",
+          "metadata": {
+            "format": "SafeTensor",
+            "fp": "bf16"
+          },
+          "hashes": {
+            "AutoV1": "E2E7DA28",
+            "AutoV2": "0D24F8D170",
+            "SHA256": "0D24F8D17087C1757B4CCB7BC6AAF6CC0590990450EF61D0272B64654883E49C",
+            "CRC32": "D6922EA3",
+            "BLAKE3": "19040976312FE155D1DFE1A624DBA837086BCD3CF52C38568B95B4424169772E",
+            "AutoV3": "DE5FBE95A118",
+            "SHA256_12": "0D24F8D17087"
+          },
+          "primary": true,
+          "downloadUrl": "https://civitai.com/api/download/models/3197696?fileId=3078776"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0369e87e-3766-4f48-a164-4eca68c6c396/original=true/151967497.jpeg",
+          "nsfwLevel": 1,
+          "width": 1024,
+          "height": 1024,
+          "hash": "U35;gYxZ0NsoE3oe=_oe0NR+}?W:^iWC9bR+",
+          "type": "image",
+          "metadata": {
+            "hash": "U35;gYxZ0NsoE3oe=_oe0NR+}?W:^iWC9bR+",
+            "size": 1026031,
+            "width": 1024,
+            "height": 1024,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "prompt": "Tenebrist composition, three figures huddled around a rustic heavy oak table, two men and one woman in a tense psychological stalemate, low-angle medium shot, intense chiaroscuro lighting, a single flickering tallow candle acting as the sole light source casting oppressive void-like shadows, volumetric candlelight illuminating only the sharp contours of their faces, deep cavernous shadows engulfing the background, skin textured with visible pores and coarse sweat, coarse linen garments in muted earthy tones, a single silver chalice reflecting a pinpoint of light, heavy impasto brushstrokes, visible oil paint layering, crackled varnish texture, deep ochre and burnt sienna color palette, oppressive midnight atmosphere in a stone-walled cellar, damp subterranean air, scent of melting wax and old parchment, dramatic side-lighting creating a stark division between light and dark, Rembrandt-style golden glow on the forehead and nose, Caravaggio-esque high contrast, deep blacks, saturated amber highlights, shot on 35mm vintage lens, f/2.8 for shallow depth of field, Kodachrome film stock characteristics, moody cinematic grading, heavy atmospheric haze, tactile fabric textures, weathered skin, expressions of silent apprehension, Baroque art movement, theatrical spotlight effect, rich tactileity of oil on canvas, deep spatial depth, somber emotional weight, visceral shadows, luminous skin tones against a void of darkness."
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e3fc502f-2ba5-42b5-acc5-b2077ea58911/original=true/145447711.jpeg",
+          "nsfwLevel": 1,
+          "width": 1024,
+          "height": 1024,
+          "hash": "UDA9D-E35T}=oyR*R+t69_Nbj@so=^RkWC%0",
+          "type": "image",
+          "metadata": {
+            "hash": "UDA9D-E35T}=oyR*R+t69_Nbj@so=^RkWC%0",
+            "size": 1053192,
+            "width": 1024,
+            "height": 1024,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "prompt": "Cinematic noir photography, high-contrast silhouette of a slender woman sitting on a wooden chair, side profile, legs crossed, wearing stiletto high heels, seated in a dark doorway. A single powerful, warm amber light source originates from behind and above the subject, creating a stark rim-light effect on her hair and shoulder. Composition features a dramatic diagonal division of the frame, with the subject positioned in the upper right quadrant. A massive, elongated shadow of the woman and the chair stretches aggressively toward the bottom left foreground, distorting across a gritty, textured concrete floor. Low-angle perspective emphasizing the length of the shadow. Color palette limited to deep obsidian blacks and saturated burnt orange glows. Lighting rig consisting of a single high-intensity tungsten spotlight, hard-edged shadows, no fill light. Shot on 35mm Kodak Tri-X pushed film, Leica M series, 35mm lens, f/8 aperture for deep focus. Textures include raw, weathered industrial concrete with micro-cracks and dust, matte black silhouette against a glowing aperture. Atmosphere is psychological, tense, and lonely, evoking the mood of a mid-century European crime thriller. Visual influence of Caravaggio's chiaroscuro and the cinematography of Gordon MILLs. Environmental setting is a desolate urban alleyway at midnight during a humid autumn evening. Precise anatomy of the silhouette, elegant posture, sharp lines of the chair legs and high heels."
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a5a35d86-0f27-460d-a207-24368f66ce14/original=true/138736526.jpeg",
+          "nsfwLevel": 1,
+          "width": 1024,
+          "height": 1024,
+          "hash": "U79PJ.=_1K9^EgENsm$$0#EM-9$%}r-TNwI;",
+          "type": "image",
+          "metadata": {
+            "hash": "U79PJ.=_1K9^EgENsm$$0#EM-9$%}r-TNwI;",
+            "size": 161801,
+            "width": 1024,
+            "height": 1024,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 2,
+            "steps": 20,
+            "width": 1024,
+            "height": 1024,
+            "prompt": "Two 22-year-old twin sisters, identical but with subtle differences in expression, sitting on an old velvet sofa in a dimly lit room, illuminated by a single oil lamp on a coffee table, the warm light catches their faces and hands, leaving the rest in deep shadow, realistic skin texture, natural poses, intimate atmosphere, Caravaggio style, Rembrandt style, oil brushstrokes, impasto",
+            "sampler": "euler",
+            "cfgScale": 4,
+            "resources": [],
+            "Created Date": "2026-08-04T1355:14.5108094Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072329
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/332a3b7d-21be-44da-8432-ce58b934fb9b/original=true/138736503.jpeg",
+          "nsfwLevel": 1,
+          "width": 1024,
+          "height": 1024,
+          "hash": "U36%vM^h0$9v=wNHNb-U049v-T-T0$xZ-A9v",
+          "type": "image",
+          "metadata": {
+            "hash": "U36%vM^h0$9v=wNHNb-U049v-T-T0$xZ-A9v",
+            "size": 114847,
+            "width": 1024,
+            "height": 1024,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 0,
+            "steps": 20,
+            "width": 1024,
+            "height": 1024,
+            "prompt": "a group of three elegantly dressed people in a dimly lit drawing room, a woman in a silk gown and two men in formal attire, gathered around a small table with a candelabra, dramatic chiaroscuro lighting from the candles illuminating their faces and hands, the background in deep shadow, rich textures of velvet and lace, realistic skin and fabric details, composition inspired by classical painting, v67chiaroscuro",
+            "sampler": "euler",
+            "cfgScale": 4,
+            "resources": [],
+            "Created Date": "2026-08-04T1355:42.8781971Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072329
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ecb0b000-428e-4089-b3e2-519a80916ae5/original=true/138736544.jpeg",
+          "nsfwLevel": 1,
+          "width": 1024,
+          "height": 1024,
+          "hash": "UKCh[p?ZE+oe~A?FozNbtk%LxsS2%L%Lt6jZ",
+          "type": "image",
+          "metadata": {
+            "hash": "UKCh[p?ZE+oe~A?FozNbtk%LxsS2%L%Lt6jZ",
+            "size": 233884,
+            "width": 1024,
+            "height": 1024,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "seed": 1,
+            "steps": 20,
+            "width": 1024,
+            "height": 1024,
+            "prompt": "(chiaroscuro:1.2), (Golden Hour:1.3), Digital renaissance, an alluring play of light and shadow, imitation of Renaissance masters and the Italian school of fine arts in color palette and the finest detail of the image, power and tenderness in every brushstroke, conveying mood at the level of anxiety in a state of uncertainty. Profile view of a young Venetian woman waiting by a window overlooking a canal with a single gondolier and the silhouette of one seated passenger. The pre-sunset sensual trembling sunlight gilds everything around, penetrating into the Venetian woman's room. Her romantic yearning on the verge of turning into despair is conveyed in the subtle, barely perceptible expression on her beautiful face, her pose, and the position of her hands. Her rich garments, with every fold, emphasize the movement of the body and the aspirations of the soul. A masterpiece of fine art in a new interpretation of classical art using a complex composition.",
+            "sampler": "euler",
+            "cfgScale": 4,
+            "resources": [],
+            "Created Date": "2026-08-04T1331:57.3484402Z",
+            "civitaiResources": [
+              {
+                "type": "checkpoint",
+                "modelVersionId": 3072329
+              }
+            ]
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": true,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f99ac518-35e0-4754-963a-28d1184315e8/original=true/138741119.jpeg",
+          "nsfwLevel": 1,
+          "width": 832,
+          "height": 1216,
+          "hash": "U79Qs$_M4ni_?wtRRPog0LDjRjxuM{RPs:oz",
+          "type": "image",
+          "metadata": {
+            "hash": "U79Qs$_M4ni_?wtRRPog0LDjRjxuM{RPs:oz",
+            "size": 1214042,
+            "width": 832,
+            "height": 1216,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "prompt": "Cinematic digital painting, moody atmospheric realism, wide shot from a low angle, a lonely elderly man sitting on a simple wooden chair facing a sprawling distant city under a heavy overcast sky, a solitary dog sitting beside him, set on a wet reflective cobblestone terrace of a decaying European-style building, crumbling stucco walls with peeling paint and water-stained concrete, weathered wooden door with a small warm glowing window, a single dim outdoor wall lamp casting a soft amber pool of light, scattered rusted bistro tables and mismatched wooden chairs, rain-slicked ground reflecting the dim gold light and grey sky, a flock of black crows scattered across a brooding leaden sky, distant hazy cityscape fading into a smoggy horizon, muted color palette of charcoal grey, ochre, deep browns, and pale gold, dim twilight lighting, soft diffused natural light from a hidden sun, heavy moisture-laden air, damp textures of wet stone and oxidized metal, melancholy and contemplative mood, psychological solitude, cinematic composition with strong leading lines toward the horizon, shot on 35mm film, Kodak Portra 400 aesthetic, f/8 aperture for deep depth of field, muted saturation, low contrast shadows, inspired by the lighting of Edward Hopper and the atmospheric gloom of Simon Stålenhag, intricate micro-details of weathered masonry and wet reflections, urban decay, rainy autumn evening."
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        },
+        {
+          "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0d52dd63-2bc7-4b15-9c4d-c08314d65411/original=true/138799329.jpeg",
+          "nsfwLevel": 1,
+          "width": 832,
+          "height": 1216,
+          "hash": "U69GQ=$%02NHj]IpR*%103WB~AWEIq%1-TIp",
+          "type": "image",
+          "metadata": {
+            "hash": "U69GQ=$%02NHj]IpR*%103WB~AWEIq%1-TIp",
+            "size": 1257993,
+            "width": 832,
+            "height": 1216,
+            "nsfwLevelReason": "Knights Vote"
+          },
+          "minor": false,
+          "poi": false,
+          "meta": {
+            "prompt": "Baroque oil painting, chiaroscuro technique, a young woman in a state of quiet anticipation, three-quarter profile view looking upward, wearing a lavish golden brocade gown with intricate woven damask patterns and floral embroidery, white linen under-sleeves, a sheer ethereal white veil draped over her head and cascading down her back, holding a small lit oil lamp that casts a warm golden glow upwards onto her face, a ceramic water jug held in her other arm, warm incandescent lighting emanating from the lamp, deep tenebrism, pitch black void background, dramatic high-contrast lighting, soft amber and deep gold color palette, rich ochre and cream tones, smooth skin textures with a soft matte finish, heavy impasto brushwork in the highlights of the dress, fine craquelure surface texture of an aged canvas, low-angle medium shot, soulful and hopeful expression, spiritual yearning, reminiscent of Caravaggio and Artemisia Gentileschi, dramatic shadow play, single-point light source, warm candlelight glow, rich fabric folds, subtle gold earring, antique Mediterranean setting, timeless nocturnal atmosphere, deep umber and burnt sienna shadows, luminous highlights on the bridge of the nose and forehead, soft focus on the edges of the veil, classical composition, muted earthy tones, spiritual devotion mood."
+          },
+          "availability": "Public",
+          "hasMeta": true,
+          "hasPositivePrompt": true,
+          "onSite": false,
+          "remixOfId": null
+        }
+      ],
+      "downloadUrl": "https://civitai.com/api/download/models/3197696",
+      "_sha256": "0d24f8d17087c1757b4ccb7bc6aaf6cc0590990450ef61d0272b64654883e49c",
+      "_civitai_api": "https://civitai.com/api/v1/model-versions/by-hash/0d24f8d17087c1757b4ccb7bc6aaf6cc0590990450ef61d0272b64654883e49c"
+    }
+  },
+  "baseModelFile": "urn:air:krea2:repository:huggingface:krea/Krea-2-Raw@main.tar",
+  "trainedWords": [
+    {
+      "word": "(chiaroscuro)",
+      "civitai": true
+    },
+    {
+      "word": "dramatic",
+      "civitai": true
+    },
+    {
+      "word": "lighting",
+      "civitai": true
+    },
+    {
+      "word": "contrast",
+      "civitai": true
+    },
+    {
+      "word": "shadows",
+      "civitai": true
+    },
+    {
+      "word": "highlights",
+      "civitai": true
+    },
+    {
+      "word": "tenebrism",
+      "civitai": true
+    },
+    {
+      "word": "volumetric",
+      "civitai": true
+    },
+    {
+      "word": "evocative",
+      "civitai": true
+    },
+    {
+      "word": "dark",
+      "civitai": true
+    },
+    {
+      "word": "illuminated",
+      "civitai": true
+    },
+    {
+      "word": "chiaroscuro",
+      "civitai": true
+    },
+    {
+      "word": "style",
+      "civitai": true
+    },
+    {
+      "word": "Caravaggio",
+      "civitai": true
+    },
+    {
+      "word": "Rembrandt",
+      "civitai": true
+    },
+    {
+      "word": "oil painting",
+      "civitai": true
+    },
+    {
+      "word": "brushstroke",
+      "civitai": true
+    },
+    {
+      "word": "depth and three-dimensionality of the image",
+      "civitai": true
+    },
+    {
+      "word": "",
+      "count": 1,
+      "metadata": true
+    }
+  ],
+  "sha256": "0d24f8d17087c1757b4ccb7bc6aaf6cc0590990450ef61d0272b64654883e49c",
+  "name": "V67 Chiaroscuro - V1 KREA-2",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "links": [
+    "https://civitai.com/models/2509646?modelVersionId=3197696",
+    "https://civitai.com/api/v1/model-versions/by-hash/0d24f8d17087c1757b4ccb7bc6aaf6cc0590990450ef61d0272b64654883e49c"
+  ],
+  "hasInfoFile": true,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\V67 Chiaroscuro - V1 KREA-2.safetensors",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "userNote": "【06_光影氛围与胶片 · #36】V67 古典油画明暗对照法 (卡拉瓦乔/伦勃朗)\n效果：专攻暗色调强明暗对照（tenebrism）、体积光束、油画笔触与戏剧性阴影，赋予画面古典大师级雕塑性光影。\n触发词/提示：(chiaroscuro), dramatic, lighting, tenebrism, Rembrandt（置句首）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8"
+}

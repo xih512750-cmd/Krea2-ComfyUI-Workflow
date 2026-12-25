@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\eph3merisstyleKrea2.safetensors",
+  "modified": 1797137187343.3503,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\eph3merisstyleKrea2.safetensors",
+  "hasInfoFile": true,
+  "name": "星象神秘学哥特二次元 (Ephemeris) [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3066566?modelVersionId=3491640"
+  ],
+  "trainedWords": [
+    {
+      "word": "eph3meris style",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #23】星象神秘学哥特二次元 (Ephemeris)\n效果：复古天体神秘学插画美学：擅长女巫、尖顶教堂、彩绘玻璃、黄铜天体仪、满月/新月与精致蕾丝哥特装束。\n触发词/提示：eph3meris style\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\eph3merisstyleKrea2.safetensors"
+    }
+  ]
+}

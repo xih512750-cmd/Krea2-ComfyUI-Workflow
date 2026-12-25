@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\06_光影氛围与胶片\\v67Lighting_v1.safetensors",
+  "modified": 1797099392487.2961,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\v67Lighting_v1.safetensors",
+  "hasInfoFile": true,
+  "name": "V67 全能电影光影强化器 [06_光影氛围与胶片]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/2939697?modelVersionId=3328063"
+  ],
+  "trainedWords": [
+    {
+      "word": "Lighting",
+      "user": true
+    }
+  ],
+  "userNote": "【06_光影氛围与胶片 · #37】V67 全能电影光影强化器\n效果：全面强化各类电影级特种光效：轮廓光/逆光、丁达尔神光、霓虹灯带、黄金时刻、月光火光、焦散、浮尘与湿地反光。\n触发词/提示：Lighting + 具体光效词（rim light, god rays, neon glow 等）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\v67Lighting_v1.safetensors"
+    }
+  ]
+}

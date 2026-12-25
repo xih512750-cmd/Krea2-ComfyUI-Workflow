@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\emberveilGothic_v1.safetensors",
+  "modified": 1797440291059.6165,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\emberveilGothic_v1.safetensors",
+  "hasInfoFile": true,
+  "name": "暗黑余烬哥特 / 巴洛克奇幻风 [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3018961?modelVersionId=3427511"
+  ],
+  "userNote": "【05_艺术与特色画风 · #22】暗黑余烬哥特 / 巴洛克奇幻风\n效果：暗黑童话与巴洛克繁复装饰结合，融合写实织物金属肌理、暗红余烬暖光与深沉神秘的哥特浪漫氛围。\n触发词/提示：无强制触发词（配合暗黑哥特/奇幻描述词）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\emberveilGothic_v1.safetensors"
+    }
+  ]
+}

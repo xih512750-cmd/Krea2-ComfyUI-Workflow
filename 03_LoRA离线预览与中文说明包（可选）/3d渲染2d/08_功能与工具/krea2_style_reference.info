@@ -1,0 +1,13 @@
+{
+  "modelId": 2764349,
+  "id": 3111281,
+  "name": "参考图风格迁移工具 LoRA (Style Reference)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "参考图风格迁移工具 LoRA (Style Reference)",
+    "type": "LORA"
+  },
+  "description": "<p><strong>【08_功能与工具 · #48】参考图风格迁移工具 LoRA (Style Reference)</strong></p><p>配合支持参考图输入的 Krea 2 编辑/参考图工作流，直接提取 1–2 张参考图的画风、笔触与色调并迁移到新画面中。</p><p><strong>触发词/提示：</strong>需搭配参考图工作流使用，普通文生图单挂无效</p><p><strong>规格：</strong>`r64`, 436MB ｜ <strong>推荐权重：</strong>0.3～1.0</p>",
+  "anomalous_custom_name": "#48 参考图风格迁移工具 LoRA (Style Reference)",
+  "anomalous_custom_notes": "【08_功能与工具 · #48】参考图风格迁移工具 LoRA (Style Reference)\n效果：配合支持参考图输入的 Krea 2 编辑/参考图工作流，直接提取 1–2 张参考图的画风、笔触与色调并迁移到新画面中。\n触发词/提示：需搭配参考图工作流使用，普通文生图单挂无效\n规格：`r64`, 436MB | 推荐权重：0.3～1.0"
+}

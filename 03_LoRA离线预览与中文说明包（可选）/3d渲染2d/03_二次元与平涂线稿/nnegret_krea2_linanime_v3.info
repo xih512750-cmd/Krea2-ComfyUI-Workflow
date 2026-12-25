@@ -1,0 +1,16 @@
+{
+  "modelId": 2741033,
+  "id": 3415176,
+  "name": "极简锐利线稿平涂 / 去 3D 主力 (v3)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "极简锐利线稿平涂 / 去 3D 主力 (v3)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "linanime"
+  ],
+  "description": "<p><strong>【03_二次元与平涂线稿 · #13】极简锐利线稿平涂 / 去 3D 主力 (v3)</strong></p><p>3D 渲染转 2D 核心主力：消除 3D 油腻高光与塑料感，输出“如空气切割机般明确锐利”的闭合线稿与干净赛璐璐平涂。</p><p><strong>触发词/提示：</strong>linanime</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#13 极简锐利线稿平涂 / 去 3D 主力 (v3)",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #13】极简锐利线稿平涂 / 去 3D 主力 (v3)\n效果：3D 渲染转 2D 核心主力：消除 3D 油腻高光与塑料感，输出“如空气切割机般明确锐利”的闭合线稿与干净赛璐璐平涂。\n触发词/提示：linanime\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

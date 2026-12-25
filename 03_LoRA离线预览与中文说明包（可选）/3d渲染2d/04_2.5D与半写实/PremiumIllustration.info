@@ -1,0 +1,16 @@
+{
+  "modelId": 3012014,
+  "id": 3418441,
+  "name": "高级商业 2.5D 数字插画 / CG 厚涂",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "高级商业 2.5D 数字插画 / CG 厚涂",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "Premiumillustration"
+  ],
+  "description": "<p><strong>【04_2.5D与半写实 · #19】高级商业 2.5D 数字插画 / CG 厚涂</strong></p><p>偏向游戏宣传海报与高端奇幻概念插画质感，笔触厚实、明暗雕琢精细，呈现电影级 2.5D 商业美术表现。</p><p><strong>触发词/提示：</strong>Premiumillustration</p><p><strong>规格：</strong>`r32`, 183MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#19 高级商业 2.5D 数字插画 / CG 厚涂",
+  "anomalous_custom_notes": "【04_2.5D与半写实 · #19】高级商业 2.5D 数字插画 / CG 厚涂\n效果：偏向游戏宣传海报与高端奇幻概念插画质感，笔触厚实、明暗雕琢精细，呈现电影级 2.5D 商业美术表现。\n触发词/提示：Premiumillustration\n规格：`r32`, 183MB | 推荐权重：0.3～0.95"
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 3071157,
+  "id": 3498283,
+  "name": "画师 モ誰 (Modare) 风格",
+  "baseModel": "Krea 2 Turbo",
+  "model": {
+    "name": "画师 モ誰 (Modare) 风格",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "modare_style"
+  ],
+  "description": "<p><strong>【02_画师风格 · #06】画师 モ誰 (Modare) 风格</strong></p><p>笔触松弛潇洒的现代发光感厚涂动漫风，色彩清亮明快、光影对比干脆，极具人气二次元商稿质感。</p><p><strong>触发词/提示：</strong>modare_style（基于 Krea-2-Turbo 训练）</p><p><strong>规格：</strong>`r32`, 224MB, Turbo ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#06 画师 モ誰 (Modare) 风格",
+  "anomalous_custom_notes": "【02_画师风格 · #06】画师 モ誰 (Modare) 风格\n效果：笔触松弛潇洒的现代发光感厚涂动漫风，色彩清亮明快、光影对比干脆，极具人气二次元商稿质感。\n触发词/提示：modare_style（基于 Krea-2-Turbo 训练）\n规格：`r32`, 224MB, Turbo | 推荐权重：0.3～0.95"
+}

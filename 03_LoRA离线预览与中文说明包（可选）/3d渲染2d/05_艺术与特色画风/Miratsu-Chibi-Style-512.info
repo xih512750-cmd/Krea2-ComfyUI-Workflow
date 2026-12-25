@@ -1,0 +1,16 @@
+{
+  "modelId": 2861884,
+  "id": 3232912,
+  "name": "蜡笔手绘 Q 版 / 萌系大头风 (みらつ)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "蜡笔手绘 Q 版 / 萌系大头风 (みらつ)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "crayon chibi style"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #25】蜡笔手绘 Q 版 / 萌系大头风 (みらつ)</strong></p><p>圆润软萌的 Q 版二头身比例 + 温暖蜡笔手绘线条质感，非常适合表情包、贴纸、吉祥物与立牌周边。</p><p><strong>触发词/提示：</strong>crayon chibi style（⚠ 作者标注仅限非商用）</p><p><strong>规格：</strong>`r32`, 448MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#25 蜡笔手绘 Q 版 / 萌系大头风 (みらつ)",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #25】蜡笔手绘 Q 版 / 萌系大头风 (みらつ)\n效果：圆润软萌的 Q 版二头身比例 + 温暖蜡笔手绘线条质感，非常适合表情包、贴纸、吉祥物与立牌周边。\n触发词/提示：crayon chibi style（⚠ 作者标注仅限非商用）\n规格：`r32`, 448MB | 推荐权重：0.3～0.95"
+}

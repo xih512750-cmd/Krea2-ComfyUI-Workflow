@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\07_增强与材质特效\\BRILL_BY_STX_V1.safetensors",
+  "modified": 1797090603964.0452,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\07_增强与材质特效\\BRILL_BY_STX_V1.safetensors",
+  "hasInfoFile": true,
+  "name": "高光锐度与湿润光泽材质强化 (BRILLS) [07_增强与材质特效]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/2903333?modelVersionId=3283129"
+  ],
+  "userNote": "【07_增强与材质特效 · #40】高光锐度与湿润光泽材质强化 (BRILLS)\n效果：带来极高对比度的通透锐利感、高光反射质感（水润皮肤、油亮反光、金属镜面）与深邃如墨的暗部立体结构。\n触发词/提示：无强制触发词（适合水亮/强高光反差质感）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\07_增强与材质特效\\BRILL_BY_STX_V1.safetensors"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 2939697,
+  "id": 3328063,
+  "name": "V67 全能电影光影强化器",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "V67 全能电影光影强化器",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "Lighting"
+  ],
+  "description": "<p><strong>【06_光影氛围与胶片 · #37】V67 全能电影光影强化器</strong></p><p>全面强化各类电影级特种光效：轮廓光/逆光、丁达尔神光、霓虹灯带、黄金时刻、月光火光、焦散、浮尘与湿地反光。</p><p><strong>触发词/提示：</strong>Lighting + 具体光效词（rim light, god rays, neon glow 等）</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.2～0.8</p>",
+  "anomalous_custom_name": "#37 V67 全能电影光影强化器",
+  "anomalous_custom_notes": "【06_光影氛围与胶片 · #37】V67 全能电影光影强化器\n效果：全面强化各类电影级特种光效：轮廓光/逆光、丁达尔神光、霓虹灯带、黄金时刻、月光火光、焦散、浮尘与湿地反光。\n触发词/提示：Lighting + 具体光效词（rim light, god rays, neon glow 等）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8"
+}

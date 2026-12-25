@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\04_2.5D与半写实\\Japanese-semi-realistic-anime-Krea2-v1.safetensors",
+  "modified": 1797085007693.0876,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\04_2.5D与半写实\\Japanese-semi-realistic-anime-Krea2-v1.safetensors",
+  "hasInfoFile": true,
+  "name": "日系半写实动漫风 [04_2.5D与半写实]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.6,
+  "strengthMax": 1.1,
+  "links": [
+    "https://civitai.com/models/2965293?modelVersionId=3359804"
+  ],
+  "trainedWords": [
+    {
+      "word": "Japanese semi-realistic anime",
+      "user": true
+    }
+  ],
+  "userNote": "【04_2.5D与半写实 · #17】日系半写实动漫风\n效果：偏向日系 CG 与精修 2.5D 立绘审美，五官清秀柔和不过分写实，兼顾东方二次元轮廓与柔和立体渲染。\n触发词/提示：Japanese semi-realistic anime（推荐权重 1.0 起步）\n规格：`r32`, 218MB | 推荐权重：0.6～1.1",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\04_2.5D与半写实\\Japanese-semi-realistic-anime-Krea2-v1.safetensors"
+    }
+  ]
+}

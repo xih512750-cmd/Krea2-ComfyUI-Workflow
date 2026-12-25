@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\02_画师风格\\Amionstyle Krea2.safetensors",
+  "modified": 1797328145295.0657,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\Amionstyle Krea2.safetensors",
+  "hasInfoFile": true,
+  "name": "画师 Amion 个人画风 [02_画师风格]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/3043830?modelVersionId=3502385"
+  ],
+  "trainedWords": [
+    {
+      "word": "Kremion",
+      "user": true
+    }
+  ],
+  "userNote": "【02_画师风格 · #02】画师 Amion 个人画风\n效果：清爽通透的日系二次元肖像与全身插画，柔和散射光、细腻发丝与蕾丝褶皱细节，偏日系轻奇幻美学。\n触发词/提示：Kremion\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\02_画师风格\\Amionstyle Krea2.safetensors"
+    }
+  ]
+}

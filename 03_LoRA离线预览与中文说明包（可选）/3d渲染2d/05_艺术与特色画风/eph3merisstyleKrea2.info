@@ -1,0 +1,16 @@
+{
+  "modelId": 3066566,
+  "id": 3491640,
+  "name": "星象神秘学哥特二次元 (Ephemeris)",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "星象神秘学哥特二次元 (Ephemeris)",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "eph3meris style"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #23】星象神秘学哥特二次元 (Ephemeris)</strong></p><p>复古天体神秘学插画美学：擅长女巫、尖顶教堂、彩绘玻璃、黄铜天体仪、满月/新月与精致蕾丝哥特装束。</p><p><strong>触发词/提示：</strong>eph3meris style</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#23 星象神秘学哥特二次元 (Ephemeris)",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #23】星象神秘学哥特二次元 (Ephemeris)\n效果：复古天体神秘学插画美学：擅长女巫、尖顶教堂、彩绘玻璃、黄铜天体仪、满月/新月与精致蕾丝哥特装束。\n触发词/提示：eph3meris style\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

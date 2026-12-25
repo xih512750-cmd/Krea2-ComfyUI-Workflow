@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\05_艺术与特色画风\\LuminescentImpastoKrea2Raw.safetensors",
+  "modified": 1797170414321.4028,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\LuminescentImpastoKrea2Raw.safetensors",
+  "hasInfoFile": true,
+  "name": "发光厚涂油画风 (Luminescent Impasto) [05_艺术与特色画风]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.3,
+  "strengthMax": 0.95,
+  "links": [
+    "https://civitai.com/models/1389180?modelVersionId=3221423"
+  ],
+  "trainedWords": [
+    {
+      "word": "luminescent",
+      "user": true
+    }
+  ],
+  "userNote": "【05_艺术与特色画风 · #24】发光厚涂油画风 (Luminescent Impasto)\n效果：致敬 Leonid Afremov / Jeremy Mann 风格：刮刀厚涂油画堆叠肌理叠加绚丽荧光与夜景反光，笔触张力十足。\n触发词/提示：无强制触发词（可加 luminescent impasto）\n规格：`r32`, 218MB | 推荐权重：0.3～0.95",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\05_艺术与特色画风\\LuminescentImpastoKrea2Raw.safetensors"
+    }
+  ]
+}

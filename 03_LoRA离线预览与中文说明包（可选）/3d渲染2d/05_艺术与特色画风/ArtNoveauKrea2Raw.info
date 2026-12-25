@@ -1,0 +1,17 @@
+{
+  "modelId": 562604,
+  "id": 3258955,
+  "name": "新艺术运动（穆夏风）装饰插画",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "新艺术运动（穆夏风）装饰插画",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "ArsMJStyle",
+    "art nouveau"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #20】新艺术运动（穆夏风）装饰插画</strong></p><p>复古装饰边框、蜿蜒藤蔓花卉曲线、低饱和鎏金与典雅配色，极适合塔罗牌、复古海报与古典人物肖像。</p><p><strong>触发词/提示：</strong>ArsMJStyle, art nouveau</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#20 新艺术运动（穆夏风）装饰插画",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #20】新艺术运动（穆夏风）装饰插画\n效果：复古装饰边框、蜿蜒藤蔓花卉曲线、低饱和鎏金与典雅配色，极适合塔罗牌、复古海报与古典人物肖像。\n触发词/提示：ArsMJStyle, art nouveau\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

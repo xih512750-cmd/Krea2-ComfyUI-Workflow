@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\07_增强与材质特效\\V1.safetensors",
+  "modified": 1797090562378.8577,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\07_增强与材质特效\\V1.safetensors",
+  "hasInfoFile": true,
+  "name": "湿润 / 水珠材质特效（⚠ 文件名仅叫 V1） [07_增强与材质特效]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/2859882?modelVersionId=3230397"
+  ],
+  "trainedWords": [
+    {
+      "word": "wet",
+      "user": true
+    }
+  ],
+  "userNote": "【07_增强与材质特效 · #43】湿润 / 水珠材质特效（⚠ 文件名仅叫 V1）\n效果：元数据与 C 站原名均为 wet：为皮肤、头发、衣物与物体表面增加淋湿贴肤感、晶莹水珠、水渍反光与潮湿高光。\n触发词/提示：wet（强烈建议改名为 wet_V1.safetensors 防混淆）\n规格：`r32`, 218MB | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\07_增强与材质特效\\V1.safetensors"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 3018168,
+  "id": 3426515,
+  "name": "精细动漫/漫画草图线稿风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "精细动漫/漫画草图线稿风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "manga_sketch"
+  ],
+  "description": "<p><strong>【03_二次元与平涂线稿 · #08】精细动漫/漫画草图线稿风</strong></p><p>保留铅笔/针管笔手绘草图笔触与精细排线质感，弱化厚重上色，适合黑白或淡彩速写、设定稿与分镜效果。</p><p><strong>触发词/提示：</strong>manga_sketch</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#08 精细动漫/漫画草图线稿风",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #08】精细动漫/漫画草图线稿风\n效果：保留铅笔/针管笔手绘草图笔触与精细排线质感，弱化厚重上色，适合黑白或淡彩速写、设定稿与分镜效果。\n触发词/提示：manga_sketch\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

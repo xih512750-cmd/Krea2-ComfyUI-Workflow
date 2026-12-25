@@ -1,0 +1,21 @@
+{
+  "file": "3d渲染2d\\06_光影氛围与胶片\\krea2_auroraNostalgia(极光旧梦)-AURORAL-1.1.safetensors",
+  "modified": 1797696922666.4612,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\krea2_auroraNostalgia(极光旧梦)-AURORAL-1.1.safetensors",
+  "hasInfoFile": true,
+  "name": "极光旧梦 v1.1（无损满血 r128 版） [06_光影氛围与胶片]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.4,
+  "strengthMax": 1.5,
+  "links": [
+    "https://civitai.com/models/3001800?modelVersionId=3428650"
+  ],
+  "userNote": "【06_光影氛围与胶片 · #32】极光旧梦 v1.1（无损满血 r128 版）\n效果：由「极光梦境 2」与「AURORAL 复古 v3」无损拼接：兼具清透梦幻极光光影与温暖怀旧胶片氛围，细节保留最全。\n触发词/提示：无需触发词；权重 1.0–1.5（与 #33 只加载一个）\n规格：`r128`, 872MB | 推荐权重：0.4～1.5",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\krea2_auroraNostalgia(极光旧梦)-AURORAL-1.1.safetensors"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "modelId": 2872096,
+  "id": 3245097,
+  "name": "古典欧式钢笔淡彩水墨风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "古典欧式钢笔淡彩水墨风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "WatercolorInks"
+  ],
+  "description": "<p><strong>【05_艺术与特色画风 · #29】古典欧式钢笔淡彩水墨风</strong></p><p>偏向欧洲古典奇幻插画：细腻钢笔排线（ink hatching）、湿画法水彩晕散与柔和低饱和复古粉彩色调。</p><p><strong>触发词/提示：</strong>WatercolorInks</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#29 古典欧式钢笔淡彩水墨风",
+  "anomalous_custom_notes": "【05_艺术与特色画风 · #29】古典欧式钢笔淡彩水墨风\n效果：偏向欧洲古典奇幻插画：细腻钢笔排线（ink hatching）、湿画法水彩晕散与柔和低饱和复古粉彩色调。\n触发词/提示：WatercolorInks\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

@@ -1,0 +1,18 @@
+{
+  "modelId": 2896043,
+  "id": 3274022,
+  "name": "《咒术回战》动画截图风",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "《咒术回战》动画截图风",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "jjkcapstyle",
+    "jujutsu kaisen screencap",
+    "cel-shaded animation style"
+  ],
+  "description": "<p><strong>【03_二次元与平涂线稿 · #10】《咒术回战》动画截图风</strong></p><p>还原 MAPPA 动画/剧场版质感：冷峻赛璐璐硬阴影、利落动态线稿、低饱和暗调都市与强张力特写。</p><p><strong>触发词/提示：</strong>jjkcapstyle, jujutsu kaisen screencap, cel-shaded animation style</p><p><strong>规格：</strong>`r32`, 218MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#10 《咒术回战》动画截图风",
+  "anomalous_custom_notes": "【03_二次元与平涂线稿 · #10】《咒术回战》动画截图风\n效果：还原 MAPPA 动画/剧场版质感：冷峻赛璐璐硬阴影、利落动态线稿、低饱和暗调都市与强张力特写。\n触发词/提示：jjkcapstyle, jujutsu kaisen screencap, cel-shaded animation style\n规格：`r32`, 218MB | 推荐权重：0.3～0.95"
+}

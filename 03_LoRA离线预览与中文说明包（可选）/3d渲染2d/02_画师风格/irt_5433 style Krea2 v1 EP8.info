@@ -1,0 +1,16 @@
+{
+  "modelId": 2688386,
+  "id": 3168112,
+  "name": "插画师 Irt (irt_5433) 风格",
+  "baseModel": "Krea 2",
+  "model": {
+    "name": "插画师 Irt (irt_5433) 风格",
+    "type": "LORA"
+  },
+  "trainedWords": [
+    "irt_5433 style"
+  ],
+  "description": "<p><strong>【02_画师风格 · #04】插画师 Irt (irt_5433) 风格</strong></p><p>柔和粉润的韩漫/轻小说封面质感，线条精致纤细、涂色温润顺滑，极擅长华丽古典与奇幻服饰。</p><p><strong>触发词/提示：</strong>irt_5433 style（常与 linanime 叠用）</p><p><strong>规格：</strong>`r32`, 224MB ｜ <strong>推荐权重：</strong>0.3～0.95</p>",
+  "anomalous_custom_name": "#04 插画师 Irt (irt_5433) 风格",
+  "anomalous_custom_notes": "【02_画师风格 · #04】插画师 Irt (irt_5433) 风格\n效果：柔和粉润的韩漫/轻小说封面质感，线条精致纤细、涂色温润顺滑，极擅长华丽古典与奇幻服饰。\n触发词/提示：irt_5433 style（常与 linanime 叠用）\n规格：`r32`, 224MB | 推荐权重：0.3～0.95"
+}

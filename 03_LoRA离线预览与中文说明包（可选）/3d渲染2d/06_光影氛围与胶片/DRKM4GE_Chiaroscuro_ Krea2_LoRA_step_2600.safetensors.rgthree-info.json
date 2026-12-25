@@ -1,0 +1,27 @@
+{
+  "file": "3d渲染2d\\06_光影氛围与胶片\\DRKM4GE_Chiaroscuro_ Krea2_LoRA_step_2600.safetensors",
+  "modified": 1797147497649.6853,
+  "imageLocal": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\DRKM4GE_Chiaroscuro_ Krea2_LoRA_step_2600.safetensors",
+  "hasInfoFile": true,
+  "name": "DRKM4GE 电影级明暗对照光影 [06_光影氛围与胶片]",
+  "type": "LORA",
+  "baseModel": "Krea 2",
+  "baseModelFile": "Krea-2-Raw/Turbo",
+  "strengthMin": 0.2,
+  "strengthMax": 0.8,
+  "links": [
+    "https://civitai.com/models/3032139?modelVersionId=3444795"
+  ],
+  "trainedWords": [
+    {
+      "word": "DRKM4GE",
+      "user": true
+    }
+  ],
+  "userNote": "【06_光影氛围与胶片 · #31】DRKM4GE 电影级明暗对照光影\n效果：压暗环境背景并突出局部强光源，拉大明暗反差、强化材质肌理与电影暗调戏剧张力。\n触发词/提示：DRKM4GE\n规格：`r16`, 112MB | 推荐权重：0.2～0.8",
+  "images": [
+    {
+      "url": "/rgthree/api/loras/img?file=3d渲染2d\\06_光影氛围与胶片\\DRKM4GE_Chiaroscuro_ Krea2_LoRA_step_2600.safetensors"
+    }
+  ]
+}
