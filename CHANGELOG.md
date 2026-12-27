@@ -5,6 +5,23 @@
 
 ---
 
+## v2.2.0（2026-12-27）—— 彻底修复 LoRA 权重器“删不了/调不了数值” Bug
+
+### 问题背景
+新版 ComfyUI 前端（特别是开启 **Nodes 2.0** 或右侧属性面板时）与 `Power Lora Loader (rgthree)` 存在兼容冲突（`rgthree-comfy#731` / `#632`），导致很多用户遇到 **点不动 `< >` 数值箭头、改不了权重、右键删不了 LoRA 行**。
+
+### 本版升级列表
+1. **新增 100% 原生控件多槽位权重器 `Krea2MultiLoraLoader` 并替换进 `01_高清文生图_新手优化版.json`**：
+   - 由 `ComfyUI-Krea2-LoRA-Catalog v2.2.0` 原生提供，包含 **5 个独立原生槽位**（标准 `BOOLEAN` 开关 + `COMBO` 下拉 + `FLOAT` 滑块/手输权重），外加 **`📖 打开 Krea2 图鉴选 LoRA`** 与 **`🗑️ 清空全部 LoRA 槽位`** 按钮及右键逐槽删除菜单；
+   - 在经典画布与 **ComfyUI Nodes 2.0** 下 100% 流畅可调、可删、永不卡死，且支持内置权重缓存加速重复出图。
+2. **图鉴侧栏顶部新增「🎚️ 画布已挂 LoRA 实时管理条」**：
+   - 纯 HTML 原生开关 + 滑块 + 精确数字框 + 一键 **`🗑️ 删除`** 按钮（删后自动向前整理槽位）；
+   - 统一支持管理 `Krea2MultiLoraLoader`、`Power Lora Loader (rgthree)` 与 `LoraLoader / LoraLoaderModelOnly`。
+3. **老工作流 `rgthree` 自动热修补丁**：
+   - 对于用户其他旧工作流里仍在使用的 `Power Lora Loader (rgthree)`，插件启动时自动拦截 `WidgetLegacy` 对 `widget.width` 的覆写并补全重绘钩子，且不再改动 `rgthree` 内部控件数组，最大化修复旧流兼容性。
+
+---
+
 ## v2.1.0（2026-12-27）—— 精简 2 套核心工作流（普通 + 高清）+ 工作流内置图鉴深度联动
 
 ### 本版升级列表

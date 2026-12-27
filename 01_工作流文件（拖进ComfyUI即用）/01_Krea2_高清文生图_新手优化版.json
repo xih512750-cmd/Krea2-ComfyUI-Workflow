@@ -276,31 +276,25 @@
     },
     {
       "id": 412,
-      "type": "Power Lora Loader (rgthree)",
+      "type": "Krea2MultiLoraLoader",
       "pos": [
         415,
         60
       ],
       "size": [
-        380,
-        220
+        390,
+        520
       ],
       "flags": {},
       "order": 5,
       "mode": 0,
       "inputs": [
         {
-          "dir": 3,
-          "label": "模型",
-          "localized_name": "模型",
           "name": "model",
           "type": "MODEL",
           "link": 1
         },
         {
-          "dir": 3,
-          "label": "CLIP",
-          "localized_name": "CLIP",
           "name": "clip",
           "type": "CLIP",
           "link": null
@@ -308,9 +302,7 @@
       ],
       "outputs": [
         {
-          "dir": 4,
-          "name": "模型",
-          "shape": 3,
+          "name": "MODEL",
           "type": "MODEL",
           "links": [
             4,
@@ -319,28 +311,34 @@
           ]
         },
         {
-          "dir": 4,
           "name": "CLIP",
-          "shape": 3,
           "type": "CLIP",
           "links": []
         }
       ],
       "properties": {
-        "Show Strengths": "Single Strength",
-        "Match": "",
+        "Node name for S&R": "Krea2MultiLoraLoader",
         "workflow_author": "抖音 歳歳念知音",
         "workflow_notice": "仅供学习交流，转载请注明出处"
       },
       "widgets_values": [
-        {},
-        {
-          "type": "PowerLoraLoaderHeaderWidget"
-        },
-        {},
-        ""
+        false,
+        "None",
+        0.6,
+        false,
+        "None",
+        0.6,
+        false,
+        "None",
+        0.6,
+        false,
+        "None",
+        0.6,
+        false,
+        "None",
+        0.6
       ],
-      "title": "4. 多 LoRA 加载器（点下方「📖 打开 Krea2 图鉴」一键选配｜下方留空）",
+      "title": "4. Krea2 多 LoRA 权重器（原生防卡死｜可直接调数值/删槽位）",
       "color": "#233",
       "bgcolor": "#2d4a5a"
     },
@@ -2189,13 +2187,13 @@
       "mode": 0,
       "inputs": [],
       "outputs": [],
-      "title": "📖 Krea2 图鉴插件联动速查（v2.1）",
+      "title": "📖 Krea2 图鉴 × 原生权重器速查（v2.2）",
       "properties": {
         "workflow_author": "抖音 歳歳念知音",
         "workflow_notice": "仅供学习交流，转载请注明出处"
       },
       "widgets_values": [
-        "### 📖 Krea2 图鉴 v2.1 快捷联动\n\n- **一键选卡**：点右侧 4 号加载器里的 **`📖 打开 Krea2 图鉴选 LoRA`** 按钮（或最左侧边栏图标）。\n- **双同步写入**：图鉴里点 **`+ 加入画布`** → 自动挂载进 4 号加载器并填建议权重，同时开启顶部 `自动写词` 时自动把触发词追加进 **🟢 绿区提示词**！\n- **自己新下载的 LoRA 怎么识别？**\n  照常放进你原本的 LoRA 目录（**不用搬家、不用改名**），点图鉴右上角 **`🔄`**，按架构指纹自动捞出 Krea 2（自动过滤 SDXL/Flux/Wan）并粗分入 9 大类。\n- **新手黄金配比（≤ 4 个）**：\n  角色 `0.80～0.90` ｜ 画风 `0.35～0.65` ｜ 光影 `0.20～0.50`\n"
+        "### 📖 Krea2 图鉴 v2.2 快捷联动\n\n- **彻底修复“删不了/调不了数值”**：已用 **原生控件 5 槽位权重器** 替换易受 Nodes 2.0 影响卡死的旧加载器，直接拖动/手输数值、关开关或点底部 **🗑️ 清空** 均 100% 流畅。\n- **侧栏实时管理条**：点右侧节点上的 **`📖 打开 Krea2 图鉴选 LoRA`**，侧栏顶部可实时开关、精确调权重和一键 **`🗑️ 删除`** 任意槽位！\n- **一键双同步**：点图鉴 **`+ 加入画布`** 自动填入空闲槽位并同步写触发词到 **🟢 绿区提示词**。\n- **新下 LoRA 零搬家识库**：放回你原本的 LoRA 库，点图鉴右上角 **`🔄`** 自动识别并粗分 9 大类。\n- **黄金配比（≤ 4 个）**：角色 `0.80～0.90` ｜ 画风 `0.35～0.65` ｜ 光影 `0.20～0.50`\n"
       ],
       "color": "#1e3a5f",
       "bgcolor": "#15253a"
@@ -2534,12 +2532,12 @@
   "groups": [
     {
       "id": 1,
-      "title": "① 模型与 LoRA 配置（首次选一次·右侧 LoRA 可向下无限扩展）",
+      "title": "① 模型与 Krea2 多 LoRA 权重器（原生控件·防卡死）",
       "bounding": [
         -25,
         0,
-        845,
-        435
+        855,
+        845
       ],
       "color": "#3f789e",
       "flags": {}

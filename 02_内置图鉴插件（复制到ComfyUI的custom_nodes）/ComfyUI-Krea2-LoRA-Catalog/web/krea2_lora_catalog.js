@@ -644,6 +644,94 @@ function ensureStyles() {
       background: rgba(255,255,255,0.04);
       border: 1px solid rgba(255,255,255,0.09);
     }
+    .k2c-stack-box {
+      margin-bottom: 10px;
+      border-radius: 9px;
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      padding: 8px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .k2c-stack-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #6ee7b7;
+    }
+    .k2c-stack-head-btns {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .k2c-stack-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 7px;
+      padding: 5px 6px;
+    }
+    .k2c-stack-row.off {
+      opacity: 0.52;
+    }
+    .k2c-stack-chk {
+      cursor: pointer;
+      accent-color: #10b981;
+      flex: 0 0 auto;
+      margin: 0;
+    }
+    .k2c-stack-name {
+      flex: 1 1 80px;
+      min-width: 0;
+      font-size: 11px;
+      font-weight: 600;
+      color: #f1f5f9;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .k2c-stack-slider {
+      width: 68px;
+      flex: 0 0 68px;
+      accent-color: #3b82f6;
+      cursor: pointer;
+    }
+    .k2c-stack-num {
+      width: 50px;
+      flex: 0 0 50px;
+      padding: 2px 4px;
+      border-radius: 5px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(0,0,0,0.45);
+      color: #f8fafc;
+      font-size: 11px;
+      font-family: ui-monospace, Consolas, monospace;
+      text-align: center;
+      outline: none;
+    }
+    .k2c-stack-num:focus {
+      border-color: #60a5fa;
+    }
+    .k2c-stack-del {
+      flex: 0 0 auto;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      background: rgba(239, 68, 68, 0.16);
+      color: #fca5a5;
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .k2c-stack-del:hover {
+      background: rgba(239, 68, 68, 0.38);
+      color: #fff;
+    }
     .k2c-toast {
       position: fixed;
       bottom: 24px;
@@ -736,13 +824,243 @@ function isControlLoraNode(node) {
   );
 }
 
+const MULTI_LORA_SLOTS = 5;
+const stackListeners = new Set();
+
+function notifyStackChanged() {
+  for (const fn of stackListeners) {
+    try {
+      fn();
+    } catch {
+      // ignore
+    }
+  }
+}
+
+function setWidgetVal(node, widget, val) {
+  if (!widget) return;
+  widget.value = val;
+  if (typeof widget.callback === "function") {
+    try {
+      widget.callback(val, app.canvas, node, [0, 0], null);
+    } catch {
+      // ignore callback differences across frontend versions
+    }
+  }
+  widget.triggerDraw?.();
+}
+
+function markNodeRedraw(node) {
+  node?.setDirtyCanvas?.(true, true);
+  app.graph?.setDirtyCanvas?.(true, true);
+  app.canvas?.setDirty?.(true, true);
+}
+
+function getNodeType(node) {
+  return node?.comfyClass || node?.type || "";
+}
+
 function isSupportedLoraNode(node) {
-  const t = node?.comfyClass || node?.type || "";
+  const t = getNodeType(node);
+  if (t === "Krea2MultiLoraLoader") return true;
   if (t === "Power Lora Loader (rgthree)") return true;
   if ((t === "LoraLoader" || t === "LoraLoaderModelOnly") && !isControlLoraNode(node)) {
     return true;
   }
   return false;
+}
+
+function findBestCanvasLoraNode() {
+  const nodes = app?.graph?._nodes || [];
+  const pick = (list) =>
+    list.find((n) => n.id === activeTargetLoaderNodeId) ||
+    list.find((n) => app?.canvas?.selected_nodes?.[n.id]) ||
+    list[0] ||
+    null;
+
+  // 1. Prefer Krea2MultiLoraLoader (native widgets, 100% Nodes 2.0 immune)
+  const kreaNodes = nodes.filter((n) => getNodeType(n) === "Krea2MultiLoraLoader");
+  if (kreaNodes.length > 0) return { kind: "krea2", node: pick(kreaNodes) };
+
+  // 2. Next Power Lora Loader (rgthree)
+  const powerNodes = nodes.filter((n) => getNodeType(n) === "Power Lora Loader (rgthree)");
+  if (powerNodes.length > 0) return { kind: "rgthree", node: pick(powerNodes) };
+
+  // 3. Fallback: native LoraLoader / LoraLoaderModelOnly (skip controlnet)
+  const nativeNodes = nodes.filter((n) => {
+    const t = getNodeType(n);
+    return (t === "LoraLoader" || t === "LoraLoaderModelOnly") && !isControlLoraNode(n);
+  });
+  if (nativeNodes.length > 0) return { kind: "native", node: pick(nativeNodes) };
+
+  return null;
+}
+
+function getMultiSlotWidgets(node, slotIdx) {
+  const ws = node?.widgets || [];
+  return {
+    onW: ws.find((w) => w?.name === `lora_${slotIdx}_on`),
+    loraW: ws.find((w) => w?.name === `lora_${slotIdx}`),
+    strW: ws.find((w) => w?.name === `strength_${slotIdx}`),
+  };
+}
+
+function clearMultiLoraSlots(node) {
+  if (!node) return;
+  for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+    const { onW, loraW, strW } = getMultiSlotWidgets(node, i);
+    setWidgetVal(node, onW, false);
+    setWidgetVal(node, loraW, "None");
+    setWidgetVal(node, strW, 0.6);
+  }
+  markNodeRedraw(node);
+  notifyStackChanged();
+}
+
+function removeMultiLoraSlotAndCompact(node, slotIdx) {
+  const remaining = [];
+  for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+    if (i === slotIdx) continue;
+    const { onW, loraW, strW } = getMultiSlotWidgets(node, i);
+    const name = loraW?.value;
+    if (name && name !== "None") {
+      remaining.push({
+        on: Boolean(onW?.value),
+        lora: String(name),
+        strength: Number(strW?.value ?? 0.6),
+      });
+    }
+  }
+  for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+    const { onW, loraW, strW } = getMultiSlotWidgets(node, i);
+    const item = remaining[i - 1];
+    if (item) {
+      setWidgetVal(node, onW, item.on);
+      setWidgetVal(node, loraW, item.lora);
+      setWidgetVal(node, strW, item.strength);
+    } else {
+      setWidgetVal(node, onW, false);
+      setWidgetVal(node, loraW, "None");
+      setWidgetVal(node, strW, 0.6);
+    }
+  }
+  markNodeRedraw(node);
+  notifyStackChanged();
+}
+
+function readCanvasLoraStack() {
+  const found = findBestCanvasLoraNode();
+  if (!found || !found.node) return { found: null, items: [] };
+  const { kind, node } = found;
+  const items = [];
+
+  if (kind === "krea2") {
+    for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+      const { onW, loraW, strW } = getMultiSlotWidgets(node, i);
+      const lora = String(loraW?.value || "None");
+      if (lora && lora !== "None") {
+        items.push({
+          kind,
+          node,
+          slotIdx: i,
+          on: Boolean(onW?.value),
+          lora,
+          strength: Number(strW?.value ?? 0.6),
+        });
+      }
+    }
+  } else if (kind === "rgthree") {
+    for (const w of node.widgets || []) {
+      if (w?.name?.startsWith("lora_") && w?.value && typeof w.value === "object") {
+        const lora = String(w.value.lora || "None");
+        if (lora && lora !== "None") {
+          items.push({
+            kind,
+            node,
+            widget: w,
+            on: Boolean(w.value.on),
+            lora,
+            strength: Number(w.value.strength ?? 1.0),
+          });
+        }
+      }
+    }
+  } else if (kind === "native") {
+    const loraW = (node.widgets || []).find((w) => w?.name === "lora_name");
+    const strW = (node.widgets || []).find((w) => w?.name === "strength_model");
+    const lora = String(loraW?.value || "None");
+    if (lora && lora !== "None") {
+      items.push({
+        kind,
+        node,
+        on: node.mode !== 4,
+        lora,
+        strength: Number(strW?.value ?? 0.8),
+      });
+    }
+  }
+
+  return { found, items };
+}
+
+function patchRgthreeLoraWidget(widget, node) {
+  if (!widget || widget.__k2cPatched) return;
+  widget.__k2cPatched = true;
+  // Guard against ComfyUI frontend WidgetLegacy overwriting widget.width & breaking hit-testing (rgthree#731)
+  try {
+    Object.defineProperty(widget, "width", {
+      configurable: true,
+      get: () => undefined,
+      set: () => {},
+    });
+  } catch {
+    // ignore if non-configurable
+  }
+  const triggerRepaint = () => {
+    widget.triggerDraw?.();
+    markNodeRedraw(node);
+    notifyStackChanged();
+  };
+  for (const method of [
+    "onToggleDown",
+    "onStrengthDecDown",
+    "onStrengthIncDown",
+    "onStrengthTwoDecDown",
+    "onStrengthTwoIncDown",
+    "onStrengthAnyMove",
+    "onStrengthTwoAnyMove",
+    "onStrengthValUp",
+    "onStrengthTwoValUp",
+    "onMouseUp",
+  ]) {
+    const orig = widget[method];
+    if (typeof orig === "function") {
+      widget[method] = function () {
+        const res = orig.apply(this, arguments);
+        triggerRepaint();
+        return res;
+      };
+    }
+  }
+}
+
+function patchRgthreePowerLoraLoader(node) {
+  if (!node || getNodeType(node) !== "Power Lora Loader (rgthree)") return;
+  for (const w of node.widgets || []) {
+    if (w?.name?.startsWith("lora_")) {
+      patchRgthreeLoraWidget(w, node);
+    }
+  }
+  if (!node.__k2cRgthreeWrapped && typeof node.addNewLoraWidget === "function") {
+    node.__k2cRgthreeWrapped = true;
+    const origAdd = node.addNewLoraWidget;
+    node.addNewLoraWidget = function () {
+      const w = origAdd.apply(this, arguments);
+      patchRgthreeLoraWidget(w, this);
+      setTimeout(notifyStackChanged, 20);
+      return w;
+    };
+  }
 }
 
 function openCatalogSidebar(preferredNode = null) {
@@ -851,7 +1169,6 @@ function appendTriggersToCanvasPrompt(triggerWords, { silent = false } = {}) {
 
 function addLoraToCanvas(entry) {
   const loraPath = entry.local_rel_path || entry.rel_path;
-  const nodes = app?.graph?._nodes || [];
   const label =
     entry.index != null
       ? `#${String(entry.index).padStart(2, "0")} ${entry.title}`
@@ -868,70 +1185,115 @@ function addLoraToCanvas(entry) {
     return "";
   };
 
-  // 1. Prefer Power Lora Loader (rgthree): locked target -> selected -> first
-  const powerNodes = nodes.filter(
-    (n) =>
-      n?.comfyClass === "Power Lora Loader (rgthree)" ||
-      n?.type === "Power Lora Loader (rgthree)"
-  );
-  const target =
-    powerNodes.find((n) => n.id === activeTargetLoaderNodeId) ||
-    powerNodes.find((n) => app?.canvas?.selected_nodes?.[n.id]) ||
-    powerNodes[0];
+  const found = findBestCanvasLoraNode();
+  if (!found || !found.node) {
+    copyText(loraPath, "LoRA 路径（画布未找到 LoRA 加载器）");
+    return;
+  }
 
-  if (target && typeof target.addNewLoraWidget === "function") {
-    if (target.mode === 4) target.mode = 0; // auto un-bypass
-    const existing = (target.widgets || []).find(
+  const { kind, node } = found;
+
+  // 1. Krea2MultiLoraLoader (5 native slots — 100% Nodes 2.0 compatible)
+  if (kind === "krea2") {
+    if (node.mode === 4) node.mode = 0;
+    // Check if already present in any slot
+    for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+      const { onW, loraW } = getMultiSlotWidgets(node, i);
+      if (loraW?.value === loraPath) {
+        setWidgetVal(node, onW, true);
+        markNodeRedraw(node);
+        notifyStackChanged();
+        const trigNote = maybeAddTriggers();
+        showToast(`已在槽位 ${i} 开启：${label}${trigNote}`);
+        return;
+      }
+    }
+    // Find first empty ("None") slot, or fallback to first disabled slot
+    let emptySlot = -1;
+    let offSlot = -1;
+    for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+      const { onW, loraW } = getMultiSlotWidgets(node, i);
+      if (!loraW?.value || loraW.value === "None") {
+        emptySlot = i;
+        break;
+      }
+      if (!onW?.value && offSlot === -1) {
+        offSlot = i;
+      }
+    }
+    const targetSlot = emptySlot !== -1 ? emptySlot : offSlot;
+    if (targetSlot === -1) {
+      showToast("5 个槽位已全满（建议最多叠 4 个 LoRA），请先在上方「画布已挂 LoRA」中点 🗑️ 删除一个");
+      return;
+    }
+    const { onW, loraW, strW } = getMultiSlotWidgets(node, targetSlot);
+    if (loraW?.options?.values && !loraW.options.values.includes(loraPath)) {
+      loraW.options.values.push(loraPath);
+    }
+    const strength = entry.strength_default ?? 0.6;
+    setWidgetVal(node, onW, true);
+    setWidgetVal(node, loraW, loraPath);
+    setWidgetVal(node, strW, strength);
+    markNodeRedraw(node);
+    notifyStackChanged();
+    const trigNote = maybeAddTriggers();
+    showToast(`已写入槽位 ${targetSlot}（权重 ${strength}）${trigNote}`);
+    return;
+  }
+
+  // 2. Power Lora Loader (rgthree)
+  if (kind === "rgthree" && typeof node.addNewLoraWidget === "function") {
+    patchRgthreePowerLoraLoader(node);
+    if (node.mode === 4) node.mode = 0;
+    const existing = (node.widgets || []).find(
       (w) => w?.name?.startsWith("lora_") && w?.value?.lora === loraPath
     );
     if (existing) {
       existing.value.on = true;
-      target.setDirtyCanvas?.(true, true);
+      existing.triggerDraw?.();
+      markNodeRedraw(node);
+      notifyStackChanged();
       const trigNote = maybeAddTriggers();
       showToast(`已在「权重Lora加载器」中开启：${label}${trigNote}`);
       return;
     }
-    const widget = target.addNewLoraWidget(loraPath);
+    const widget = node.addNewLoraWidget(loraPath);
     if (widget && widget.value) {
       widget.value.on = true;
       widget.value.strength = entry.strength_default ?? 0.6;
       if (widget.value.strengthTwo != null) {
         widget.value.strengthTwo = widget.value.strength;
       }
+      patchRgthreeLoraWidget(widget, node);
+      widget.triggerDraw?.();
     }
-    if (typeof target.computeSize === "function" && Array.isArray(target.size)) {
-      const computed = target.computeSize();
-      target.size[1] = Math.max(target.size[1], computed[1]);
+    if (typeof node.computeSize === "function" && Array.isArray(node.size)) {
+      const computed = node.computeSize();
+      node.size[1] = Math.max(node.size[1], computed[1]);
     }
-    target.setDirtyCanvas?.(true, true);
-    app.graph?.setDirtyCanvas?.(true, true);
+    markNodeRedraw(node);
+    notifyStackChanged();
     const trigNote = maybeAddTriggers();
     showToast(`已加入「权重Lora加载器」（权重 ${entry.strength_default ?? 0.6}）${trigNote}`);
     return;
   }
 
-  // 2. Fallback: native ComfyUI LoraLoader / LoraLoaderModelOnly (skip ControlNet LoRA loaders!)
-  const nativeNodes = nodes.filter((n) => {
-    const t = n?.comfyClass || n?.type || "";
-    return (t === "LoraLoader" || t === "LoraLoaderModelOnly") && !isControlLoraNode(n);
-  });
-  const nativeTarget =
-    nativeNodes.find((n) => n.id === activeTargetLoaderNodeId) ||
-    nativeNodes.find((n) => app?.canvas?.selected_nodes?.[n.id]) ||
-    nativeNodes[0];
-
-  if (nativeTarget && Array.isArray(nativeTarget.widgets)) {
-    const wasBypassed = nativeTarget.mode === 4;
-    if (wasBypassed) nativeTarget.mode = 0; // Auto un-bypass for 00_零插件纯净版!
-    const loraW = nativeTarget.widgets.find((w) => w?.name === "lora_name");
-    const strW = nativeTarget.widgets.find((w) => w?.name === "strength_model");
+  // 3. Native ComfyUI LoraLoader / LoraLoaderModelOnly
+  if (kind === "native" && Array.isArray(node.widgets)) {
+    const wasBypassed = node.mode === 4;
+    if (wasBypassed) node.mode = 0;
+    const loraW = node.widgets.find((w) => w?.name === "lora_name");
+    const strW = node.widgets.find((w) => w?.name === "strength_model");
     if (loraW) {
-      loraW.value = loraPath;
-      if (strW && entry.strength_default != null) {
-        strW.value = entry.strength_default;
+      if (loraW.options?.values && !loraW.options.values.includes(loraPath)) {
+        loraW.options.values.push(loraPath);
       }
-      nativeTarget.setDirtyCanvas?.(true, true);
-      app.graph?.setDirtyCanvas?.(true, true);
+      setWidgetVal(node, loraW, loraPath);
+      if (strW && entry.strength_default != null) {
+        setWidgetVal(node, strW, entry.strength_default);
+      }
+      markNodeRedraw(node);
+      notifyStackChanged();
       const trigNote = maybeAddTriggers();
       showToast(
         wasBypassed
@@ -942,7 +1304,6 @@ function addLoraToCanvas(entry) {
     }
   }
 
-  // 3. Fallback: copy relative path
   copyText(loraPath, "LoRA 路径（画布未找到 LoRA 加载器）");
 }
 
@@ -1619,6 +1980,199 @@ function renderCatalogPanel(el) {
   const body = document.createElement("div");
   body.className = "k2c-body";
 
+  // Live HTML Active Canvas LoRA Stack Manager (100% immune to ComfyUI Nodes 2.0 / rgthree bugs)
+  const stackMount = document.createElement("div");
+  stackMount.style.cssText = "padding: 8px 12px 0; flex-shrink: 0;";
+
+  function renderCanvasStackBar() {
+    stackMount.innerHTML = "";
+    if (activeTab !== "cards") {
+      stackMount.style.display = "none";
+      return;
+    }
+    const { found, items } = readCanvasLoraStack();
+    if (!found) {
+      stackMount.style.display = "none";
+      return;
+    }
+    stackMount.style.display = "block";
+
+    const box = document.createElement("div");
+    box.className = "k2c-stack-box";
+
+    const head = document.createElement("div");
+    head.className = "k2c-stack-head";
+    const kindLabel =
+      found.kind === "krea2"
+        ? "Krea2 多槽位加载器"
+        : found.kind === "rgthree"
+        ? "rgthree 权重加载器"
+        : "单槽 LoRA 加载器";
+    const hText = document.createElement("span");
+    hText.textContent = `🎚️ 画布已挂 LoRA (${items.length}) · ${kindLabel}`;
+
+    const hBtns = document.createElement("div");
+    hBtns.className = "k2c-stack-head-btns";
+
+    const syncBtn = document.createElement("button");
+    syncBtn.className = "k2c-mini-btn";
+    syncBtn.style.padding = "2px 6px";
+    syncBtn.textContent = "↻";
+    syncBtn.title = "从画布同步当前已挂 LoRA 状态";
+    syncBtn.onclick = () => renderCanvasStackBar();
+    hBtns.appendChild(syncBtn);
+
+    if (items.length > 0) {
+      const clearBtn = document.createElement("button");
+      clearBtn.className = "k2c-stack-del";
+      clearBtn.textContent = "清空";
+      clearBtn.title = "清空画布加载器中的所有 LoRA";
+      clearBtn.onclick = () => {
+        if (found.kind === "krea2") {
+          clearMultiLoraSlots(found.node);
+        } else if (found.kind === "rgthree") {
+          found.node.widgets = (found.node.widgets || []).filter(
+            (w) => !w?.name?.startsWith("lora_")
+          );
+          if (typeof found.node.computeSize === "function" && Array.isArray(found.node.size)) {
+            found.node.size[1] = Math.max(120, found.node.computeSize()[1]);
+          }
+          markNodeRedraw(found.node);
+        } else if (found.kind === "native") {
+          const loraW = (found.node.widgets || []).find((w) => w?.name === "lora_name");
+          setWidgetVal(found.node, loraW, "None");
+          found.node.mode = 4;
+          markNodeRedraw(found.node);
+        }
+        renderCanvasStackBar();
+        showToast("已清空画布中的 LoRA");
+      };
+      hBtns.appendChild(clearBtn);
+    }
+
+    head.append(hText, hBtns);
+    box.appendChild(head);
+
+    if (items.length === 0) {
+      const tip = document.createElement("div");
+      tip.style.cssText = "font-size:11px;opacity:0.74;";
+      tip.textContent = "当前未挂载 LoRA，在下方点「+ 加入画布」即可添加，并可直接在此调权重或删除。";
+      box.appendChild(tip);
+    } else {
+      for (const it of items) {
+        const row = document.createElement("div");
+        row.className = "k2c-stack-row" + (it.on ? "" : " off");
+
+        const chk = document.createElement("input");
+        chk.type = "checkbox";
+        chk.className = "k2c-stack-chk";
+        chk.checked = it.on;
+        chk.title = "开关该 LoRA";
+        chk.onchange = () => {
+          if (it.kind === "krea2") {
+            const { onW } = getMultiSlotWidgets(it.node, it.slotIdx);
+            setWidgetVal(it.node, onW, chk.checked);
+          } else if (it.kind === "rgthree" && it.widget?.value) {
+            it.widget.value.on = chk.checked;
+            it.widget.triggerDraw?.();
+          } else if (it.kind === "native") {
+            it.node.mode = chk.checked ? 0 : 4;
+          }
+          row.classList.toggle("off", !chk.checked);
+          markNodeRedraw(it.node);
+        };
+
+        const shortName = it.lora.split(/[\\/]/).pop().replace(/\.safetensors$/i, "");
+        const nameEl = document.createElement("div");
+        nameEl.className = "k2c-stack-name";
+        nameEl.textContent = it.slotIdx ? `#${it.slotIdx} ${shortName}` : shortName;
+        nameEl.title = it.lora;
+
+        const applyStrength = (rawVal) => {
+          const v = Math.round(Number(rawVal) * 100) / 100;
+          if (Number.isNaN(v)) return;
+          if (it.kind === "krea2") {
+            const { strW } = getMultiSlotWidgets(it.node, it.slotIdx);
+            setWidgetVal(it.node, strW, v);
+          } else if (it.kind === "rgthree" && it.widget?.value) {
+            it.widget.value.strength = v;
+            if (it.widget.value.strengthTwo != null) {
+              it.widget.value.strengthTwo = v;
+            }
+            it.widget.triggerDraw?.();
+          } else if (it.kind === "native") {
+            const strW = (it.node.widgets || []).find((w) => w?.name === "strength_model");
+            setWidgetVal(it.node, strW, v);
+          }
+          markNodeRedraw(it.node);
+        };
+
+        const slider = document.createElement("input");
+        slider.type = "range";
+        slider.className = "k2c-stack-slider";
+        slider.min = "-2";
+        slider.max = "2";
+        slider.step = "0.05";
+        slider.value = String(it.strength);
+
+        const num = document.createElement("input");
+        num.type = "number";
+        num.className = "k2c-stack-num";
+        num.step = "0.05";
+        num.min = "-2";
+        num.max = "2";
+        num.value = String(Math.round(it.strength * 100) / 100);
+
+        slider.oninput = () => {
+          num.value = slider.value;
+          applyStrength(slider.value);
+        };
+        num.onchange = () => {
+          slider.value = num.value;
+          applyStrength(num.value);
+        };
+
+        const delBtn = document.createElement("button");
+        delBtn.className = "k2c-stack-del";
+        delBtn.textContent = "🗑️";
+        delBtn.title = "从画布移除该 LoRA";
+        delBtn.onclick = () => {
+          if (it.kind === "krea2") {
+            removeMultiLoraSlotAndCompact(it.node, it.slotIdx);
+          } else if (it.kind === "rgthree") {
+            const idx = (it.node.widgets || []).indexOf(it.widget);
+            if (idx >= 0) {
+              it.node.widgets.splice(idx, 1);
+            }
+            if (typeof it.node.computeSize === "function" && Array.isArray(it.node.size)) {
+              it.node.size[1] = Math.max(120, it.node.computeSize()[1]);
+            }
+            markNodeRedraw(it.node);
+            renderCanvasStackBar();
+          } else if (it.kind === "native") {
+            const loraW = (it.node.widgets || []).find((w) => w?.name === "lora_name");
+            setWidgetVal(it.node, loraW, "None");
+            it.node.mode = 4;
+            markNodeRedraw(it.node);
+            renderCanvasStackBar();
+          }
+          showToast(`已移除 LoRA：${shortName}`);
+        };
+
+        row.append(chk, nameEl, slider, num, delBtn);
+        box.appendChild(row);
+      }
+    }
+
+    stackMount.appendChild(box);
+  }
+
+  stackListeners.clear();
+  stackListeners.add(renderCanvasStackBar);
+  root.addEventListener("mouseenter", () => {
+    if (activeTab === "cards") renderCanvasStackBar();
+  });
+
   const pdfWrap = document.createElement("div");
   pdfWrap.className = "k2c-pdf-wrap";
   pdfWrap.style.display = "none";
@@ -1647,7 +2201,7 @@ function renderCatalogPanel(el) {
   guideWrap.className = "k2c-guide-wrap";
   guideWrap.style.display = "none";
 
-  root.append(header, body, pdfWrap, guideWrap);
+  root.append(header, stackMount, body, pdfWrap, guideWrap);
   el.appendChild(root);
 
   function renderGuideTab(data) {
@@ -1705,6 +2259,7 @@ function renderCatalogPanel(el) {
     if (nextTab === "guide" && currentData) {
       renderGuideTab(currentData);
     }
+    renderCanvasStackBar();
   }
 
   btnCards.onclick = () => setTab("cards");
@@ -2054,6 +2609,7 @@ function renderCatalogPanel(el) {
         };
 
         renderCards(data);
+        renderCanvasStackBar();
         if (activeTab === "guide") {
           renderGuideTab(data);
         }
@@ -2073,11 +2629,18 @@ function renderCatalogPanel(el) {
 
 function attachCatalogLauncherToNode(node) {
   if (!node || !isSupportedLoraNode(node)) return;
+  const nodeType = getNodeType(node);
+
+  // Always apply Nodes 2.0 / WidgetLegacy hotfix on rgthree Power Lora Loader without mutating its widgets array
+  if (nodeType === "Power Lora Loader (rgthree)") {
+    patchRgthreePowerLoraLoader(node);
+  }
+
   if (node.__k2cLauncherAttached) return;
   node.__k2cLauncherAttached = true;
 
-  // Add a clean non-serialized action button right on the LoRA loader node
-  if (typeof node.addWidget === "function") {
+  // Add clean non-serialized action buttons on Krea2MultiLoraLoader and native LoraLoader (NEVER mutate rgthree's custom widgets array!)
+  if (nodeType !== "Power Lora Loader (rgthree)" && typeof node.addWidget === "function") {
     const existingBtn = (node.widgets || []).find((w) => w?.name === "k2c_open_catalog_btn");
     if (!existingBtn) {
       const btn = node.addWidget(
@@ -2094,27 +2657,70 @@ function attachCatalogLauncherToNode(node) {
         btn.label = "📖 打开 Krea2 图鉴选 LoRA";
         btn.serialize = false;
       }
-      if (typeof node.computeSize === "function" && Array.isArray(node.size)) {
-        const computed = node.computeSize();
-        node.size[1] = Math.max(node.size[1], computed[1]);
+    }
+    if (nodeType === "Krea2MultiLoraLoader") {
+      const existingClr = (node.widgets || []).find((w) => w?.name === "k2c_clear_loras_btn");
+      if (!existingClr) {
+        const clr = node.addWidget(
+          "button",
+          "🗑️ 清空全部 LoRA 槽位",
+          null,
+          () => {
+            clearMultiLoraSlots(node);
+            showToast("已清空全部 5 个 LoRA 槽位");
+          },
+          { serialize: false }
+        );
+        if (clr) {
+          clr.name = "k2c_clear_loras_btn";
+          clr.label = "🗑️ 清空全部 LoRA 槽位";
+          clr.serialize = false;
+        }
       }
+    }
+    if (typeof node.computeSize === "function" && Array.isArray(node.size)) {
+      const computed = node.computeSize();
+      node.size[1] = Math.max(node.size[1], computed[1]);
     }
   }
 
-  // Also add right-click node menu entry
+  // Right-click node menu entry (with per-slot quick delete on Krea2MultiLoraLoader)
   const origMenu = node.getExtraMenuOptions;
   node.getExtraMenuOptions = function (canvas, options) {
     if (typeof origMenu === "function") {
       origMenu.apply(this, arguments);
     }
     if (Array.isArray(options)) {
-      options.unshift(
+      const extras = [
         {
-          content: "📖 打开 Krea2 图鉴选 LoRA",
+          content: "📖 打开 Krea2 图鉴选 LoRA（可调权重/删除）",
           callback: () => openCatalogSidebar(this),
         },
-        null
-      );
+      ];
+      if (getNodeType(this) === "Krea2MultiLoraLoader") {
+        for (let i = 1; i <= MULTI_LORA_SLOTS; i++) {
+          const { loraW } = getMultiSlotWidgets(this, i);
+          if (loraW?.value && loraW.value !== "None") {
+            const shortN = String(loraW.value).split(/[\\/]/).pop();
+            extras.push({
+              content: `🗑️ 删除槽位 ${i}：${shortN}`,
+              callback: () => {
+                removeMultiLoraSlotAndCompact(this, i);
+                showToast(`已移除槽位 ${i}`);
+              },
+            });
+          }
+        }
+        extras.push({
+          content: "🗑️ 清空全部 LoRA 槽位",
+          callback: () => {
+            clearMultiLoraSlots(this);
+            showToast("已清空全部 LoRA 槽位");
+          },
+        });
+      }
+      extras.push(null);
+      options.unshift(...extras);
     }
   };
 }

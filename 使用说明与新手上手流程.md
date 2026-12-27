@@ -1,7 +1,7 @@
-# Krea 2 全套新手优化分享包 v2.1（普通纯净版 + 高清优化版 + 图鉴侧栏插件）
+# Krea 2 全套新手优化分享包 v2.2（普通纯净版 + 高清优化版 + 原生防卡死权重器 & 图鉴插件）
 
 > 💡 **一键下载**：
-> - **单独安装 / 升级图鉴插件（6 MB，推荐）**：前往 [GitHub Releases](https://github.com/xih512750-cmd/Krea2-ComfyUI-Workflow/releases) 下载最新 `ComfyUI-Krea2-LoRA-Catalog-v2.1.0.zip`；
+> - **单独安装 / 升级图鉴插件（6 MB，推荐 · 含原生防卡死多 LoRA 权重器）**：前往 [GitHub Releases](https://github.com/xih512750-cmd/Krea2-ComfyUI-Workflow/releases) 下载最新 `ComfyUI-Krea2-LoRA-Catalog-v2.2.0.zip`；
 > - **下载完整仓库（含 2 套工作流 + 图鉴插件 + 离线预览 + 流程图 + 48 款总表 PDF）**：点击右上角绿色 **`<> Code → Download ZIP`**。
 
 > **作者署名**：抖音 · 歳歳念知音  
@@ -66,11 +66,12 @@ Krea2_全套新手优化分享包_歳歳念知音/
      - `qwen_image_vae.safetensors`  
        https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors
 
-### 第 2 步：安装「Krea2 图鉴 v2.1」内置侧栏插件（强烈推荐）
-1. 把 `02_内置图鉴插件/ComfyUI-Krea2-LoRA-Catalog` **整个文件夹**复制到你的 `ComfyUI/custom_nodes/` 目录下（或直接从 Releases 下载 `ComfyUI-Krea2-LoRA-Catalog-v2.1.0.zip` 解压进去）。
+### 第 2 步：安装「Krea2 图鉴 v2.2」内置侧栏 & 原生权重器插件（必装）
+1. 把 `02_内置图鉴插件/ComfyUI-Krea2-LoRA-Catalog` **整个文件夹**复制到你的 `ComfyUI/custom_nodes/` 目录下（或直接从 Releases 下载 `ComfyUI-Krea2-LoRA-Catalog-v2.2.0.zip` 解压进去）。
 2. **重启 ComfyUI** 并按 `Ctrl + Shift + R` 强制刷新网页。
 3. 刷新后即可享受工作流 × 图鉴一体化联动：
-   - **画布直达按钮**：打开工作流后，LoRA 加载器节点上会自动出现 **`📖 打开 Krea2 图鉴选 LoRA`** 按钮（也可点最左侧边栏 **📖 `Krea2 图鉴`** 图标或画布右键菜单）；
+   - **原生防卡死多 LoRA 权重器（v2.2 彻底修复“删不了/调不了数值”）**：`01_高清版` 已将易受 ComfyUI Nodes 2.0 影响卡死的旧权重器替换为插件内置的 **5 槽位原生权重器 `Krea2MultiLoraLoader`**，画布上直接拖滑块/手输数值、关开关、右键删槽或点 **`🗑️ 清空全部 LoRA 槽位`** 100% 稳定；
+   - **侧栏实时管理条**：打开最左侧边栏 **📖 `Krea2 图鉴`**（或点权重器上的 **`📖 打开 Krea2 图鉴选 LoRA`** 按钮），侧栏顶部自带纯 HTML **「🎚️ 画布已挂 LoRA 实时管理条」**，随时精确改数值或一键 **`🗑️ 删除`**，同时自动热修老工作流里的 `rgthree` 权重器；
    - **LoRA + 触发词双同步写入**：在图鉴里点 **`+ 加入画布`**，自动挂载进加载器并填入建议权重，同时开启顶部 `自动写词` 时自动把触发词去重追加到画布正面提示词框（在 `00_普通版` 里还会自动解除 LoRA 节点跳过状态）；
    - **✨ 后续新下载的 LoRA 怎么一并识别（零搬家全自动）**：
      1. **不用搬家、不用改名**！直接把新下载的 Krea 2 LoRA 放在你原本的 `models/loras/` 任意子目录（也支持 `extra_model_paths.yaml` 外置硬盘库）；
@@ -122,6 +123,7 @@ Krea2_全套新手优化分享包_歳歳念知音/
 
 | 版本 | 日期 | 升级亮点 |
 | :--- | :--- | :--- |
+| **`v2.2.0`** | 2026-12-27 | **彻底修复 LoRA 权重器“删不了/调不了数值” Bug**：新增 100% 原生控件 5 槽位权重器 `Krea2MultiLoraLoader`（免疫 ComfyUI Nodes 2.0 / `WidgetLegacy` 卡死）并替换进 `01_高清优化版`；图鉴侧栏顶部新增纯 HTML **「🎚️ 画布已挂 LoRA 实时管理条」**（支持滑块/手输权重 + 一键 `🗑️ 删除`）；同时为旧工作流 `Power Lora Loader (rgthree)` 自动注入热修补丁 |
 | **`v2.1.0`** | 2026-12-27 | **工作流精简重构 + 图鉴深度一体化联动**：精简只保留 **普通零插件版 (`00_`) + 高清新手优化版 (`01_`)** 两套核心工作流（移除冗余控体流）；工作流内置原生「📖 Krea2 图鉴联动速查卡」；插件在画布 LoRA 加载器自动注入 **`📖 打开 Krea2 图鉴选 LoRA`** 直达按钮与画布右键入口；`+ 加入画布` 支持 **`自动写词`**（同步去重写入正面提示词）及 `00_` 跳过节点自动启用；修复 `01_` 分组跳号并将默认种子优化为 `-1` |
 | **`v2.0.0`** | 2026-12-27 | **图鉴插件全库零搬家自动识库**：`.safetensors` 架构指纹精准识别本机 Krea 2 LoRA（自动过滤 SDXL/Flux/Wan/Qwen）、9 大类自动粗略分类、随地读同名封面与伴生 info、1 秒改分类与 `Ctrl+V` 粘贴封面编辑、漏网手动补录、兼容原生 `LoraLoader`；新增高清**新手上手流程图**与内置「新手流程」页签 |
 | **`v1.1.0`** | 2026-12-25 | **全套新手分享包成型**：首发 `ComfyUI-Krea2-LoRA-Catalog v1.0.0`（内置 48 款精选视觉图鉴 + 原版 PDF 侧栏）、新增零插件纯净版工作流、48 款离线预览说明包与独立视觉总表 PDF |

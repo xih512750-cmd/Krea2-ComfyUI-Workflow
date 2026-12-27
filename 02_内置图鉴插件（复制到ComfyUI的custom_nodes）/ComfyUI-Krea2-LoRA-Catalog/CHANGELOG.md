@@ -1,5 +1,11 @@
 # 更新日志（ComfyUI-Krea2-LoRA-Catalog）
 
+## v2.2.0（2026-12-27）—— 彻底修复 LoRA 权重器“删不了/调不了数值” Bug
+
+- **新增原生控件多槽位权重器 `Krea2MultiLoraLoader`**：5 个独立标准 ComfyUI 原生槽位（开关 + 下拉 + 滑块/手输权重），附带「📖 打开 Krea2 图鉴选 LoRA」与「🗑️ 清空全部 LoRA 槽位」按钮及右键逐槽删除菜单，100% 免疫 ComfyUI Nodes 2.0 / `WidgetLegacy` 卡死问题。
+- **侧栏顶部新增纯 HTML「🎚️ 画布已挂 LoRA 实时管理条」**：直接开关、滑块/手输数值与一键 `🗑️ 删除`（删后自动前移压缩槽位），兼容 `Krea2MultiLoraLoader`、`Power Lora Loader (rgthree)` 与 `LoraLoader / LoraLoaderModelOnly`。
+- **老工作流 `rgthree` 自动热修补丁**：为旧工作流里的 `Power Lora Loader (rgthree)` 自动守护 `widget.width` 并补全重绘触发，同时不再向 `rgthree` 控件数组插入额外按钮，避免破坏其槽位判定。
+
 ## v2.1.0（2026-12-27）—— 工作流画布深度联动版
 
 - **画布加载器直达按钮**：自动在 `Power Lora Loader (rgthree)`、`LoraLoader`、`LoraLoaderModelOnly` 节点底部注入 **`📖 打开 Krea2 图鉴选 LoRA`** 按钮（非序列化，不污染工作流 JSON），同步加入节点右键与画布右键菜单。

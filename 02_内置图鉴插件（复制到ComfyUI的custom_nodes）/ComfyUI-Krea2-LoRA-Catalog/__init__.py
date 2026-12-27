@@ -77,6 +77,90 @@ NODE_DISPLAY_NAME_MAPPINGS = {}
 MAX_UPLOAD_IMAGE_BYTES = 8 * 1024 * 1024  # 8 MB
 
 
+class Krea2MultiLoraLoader:
+    """Native-widget 5-slot Multi-LoRA Loader for Krea 2 (100% Classic & Nodes 2.0 compatible).
+
+    Uses pure ComfyUI standard widgets (BOOLEAN / COMBO / FLOAT) instead of custom canvas
+    hit-testing, completely avoiding the ComfyUI frontend / Nodes 2.0 unresponsive strength
+    and undeletable row bugs affecting legacy custom-drawn LoRA loaders.
+    """
+
+    CATEGORY = "Krea2 图鉴"
+    FUNCTION = "load_loras"
+    RETURN_TYPES = ("MODEL", "CLIP")
+    RETURN_NAMES = ("MODEL", "CLIP")
+    SLOT_COUNT = 5
+    MAX_CACHE_ITEMS = 8
+
+    def __init__(self):
+        self._lora_cache: dict[str, Any] = {}
+
+    @classmethod
+    def INPUT_TYPES(cls):
+        try:
+            lora_list = list(folder_paths.get_filename_list("loras"))
+        except Exception:
+            lora_list = []
+        lora_choices = ["None"] + lora_list
+        required: dict[str, Any] = {
+            "model": ("MODEL",),
+        }
+        for i in range(1, cls.SLOT_COUNT + 1):
+            required[f"lora_{i}_on"] = ("BOOLEAN", {"default": False})
+            required[f"lora_{i}"] = (lora_choices, {"default": "None"})
+            required[f"strength_{i}"] = (
+                "FLOAT",
+                {"default": 0.6, "min": -2.0, "max": 2.0, "step": 0.05, "round": 0.01},
+            )
+        return {
+            "required": required,
+            "optional": {
+                "clip": ("CLIP",),
+            },
+        }
+
+    def _get_loaded_lora(self, lora_name: str):
+        import comfy.utils  # lazy import so standalone unit tests work without torch
+
+        lora_path = folder_paths.get_full_path("loras", lora_name)
+        if not lora_path:
+            raise FileNotFoundError(f"[Krea2MultiLoraLoader] LoRA 文件未找到: {lora_name}")
+        cached = self._lora_cache.get(lora_path)
+        if cached is not None:
+            return cached
+        lora = comfy.utils.load_torch_file(lora_path, safe_load=True)
+        if len(self._lora_cache) >= self.MAX_CACHE_ITEMS:
+            oldest_key = next(iter(self._lora_cache))
+            self._lora_cache.pop(oldest_key, None)
+        self._lora_cache[lora_path] = lora
+        return lora
+
+    def load_loras(self, model, clip=None, **kwargs):
+        import comfy.sd  # lazy import
+
+        cur_model = model
+        cur_clip = clip
+        for i in range(1, self.SLOT_COUNT + 1):
+            enabled = bool(kwargs.get(f"lora_{i}_on", False))
+            lora_name = kwargs.get(f"lora_{i}", "None")
+            try:
+                strength = float(kwargs.get(f"strength_{i}", 0.0))
+            except Exception:
+                strength = 0.0
+            if not enabled or not lora_name or lora_name == "None" or abs(strength) < 1e-6:
+                continue
+            lora = self._get_loaded_lora(str(lora_name))
+            strength_clip = strength if cur_clip is not None else 0.0
+            cur_model, cur_clip = comfy.sd.load_lora_for_models(
+                cur_model, cur_clip, lora, strength, strength_clip
+            )
+        return (cur_model, cur_clip)
+
+
+NODE_CLASS_MAPPINGS["Krea2MultiLoraLoader"] = Krea2MultiLoraLoader
+NODE_DISPLAY_NAME_MAPPINGS["Krea2MultiLoraLoader"] = "Krea2 多 LoRA 权重加载器（图鉴联动·防卡死）"
+
+
 def _find_krea2_root() -> Path | None:
     """Optional fallback: locate models/loras/3d渲染2d via ComfyUI folder_paths."""
     for base in folder_paths.get_folder_paths("loras"):
