@@ -895,6 +895,11 @@ function notifyStackChanged() {
   }
 }
 
+if (typeof window !== "undefined" && !window.__krea2CatalogStackSyncBound) {
+  window.__krea2CatalogStackSyncBound = true;
+  window.addEventListener("krea2-catalog-stack-changed", () => notifyStackChanged());
+}
+
 function setWidgetVal(node, widget, val) {
   if (!widget) return;
   widget.value = val;
@@ -1980,7 +1985,7 @@ function renderCatalogPanel(el) {
   titleEl.textContent = "Krea2 LoRA 图鉴";
   const subEl = document.createElement("button");
   subEl.className = "k2c-sub";
-  subEl.textContent = "v2.3.0 · 歳歳念知音";
+  subEl.textContent = "v2.4.0 · 歳歳念知音";
   subEl.title = "点击立即检查 GitHub 是否有新版本";
   titleRow.append(titleEl, subEl);
 
@@ -2288,7 +2293,7 @@ function renderCatalogPanel(el) {
     }
 
     const latestVer = info.latest_version || "";
-    const curVer = info.current_version || currentData?.version || "2.3.0";
+    const curVer = info.current_version || currentData?.version || "2.4.0";
     subEl.classList.add("has-update");
     subEl.textContent = `🆕 v${latestVer} 可升级`;
     subEl.title = `当前 v${curVer}，发现新版 v${latestVer}（点击查看升级详情）`;
@@ -2738,8 +2743,8 @@ function renderCatalogPanel(el) {
         if (!cachedUpdateInfo?.has_update) {
           subEl.textContent =
             localCnt > 0
-              ? `v${data.version || "2.3.0"} · ${builtinTot}内置 + ${localCnt}本机`
-              : `v${data.version || "2.3.0"} · ${builtinTot}款 · 检查更新`;
+              ? `v${data.version || "2.4.0"} · ${builtinTot}内置 + ${localCnt}本机`
+              : `v${data.version || "2.4.0"} · ${builtinTot}款 · 检查更新`;
         }
         btnCards.textContent = `🎨 图鉴 (${data.total})`;
         localToggle.textContent = localCnt > 0 ? `仅新增(${localCnt})` : "仅新增";

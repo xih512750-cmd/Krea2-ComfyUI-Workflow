@@ -47,13 +47,13 @@
       "mode": 0,
       "inputs": [],
       "outputs": [],
-      "title": "使用说明（普通零插件纯净版 · 含图鉴联动）",
+      "title": "使用说明（普通零插件纯净版 · v2.4 双插件联动就绪）",
       "properties": {
         "workflow_author": "抖音 歳歳念知音",
         "workflow_notice": "仅供学习交流，转载请注明出处"
       },
       "widgets_values": [
-        "### Krea2 文生图 · 普通零插件纯净版（开箱即用）\n\n**特点：** 100% 使用 ComfyUI 原生内置节点，**无需装任何第三方插件**，拖进 ComfyUI 即可直接跑！\n\n**4 步出图：**\n1. 在右侧三个加载器选好 Krea2 模型：\n   - 主干：`krea2_turbo_fp8_scaled.safetensors` 或 `krea2_turbo_int8_convrot.safetensors`\n   - 文本编码器：`qwen3vl_4b_fp8_scaled.safetensors`（`type` 必须选 **`krea2`**）\n   - VAE：`qwen_image_vae.safetensors`\n2. 修改 **正面提示词** 和 **分辨率**（竖图 `832×1248` / 横图 `1248×832`，二采自动 1.5× 放大）。\n3. **挂 LoRA（两种方式）**：\n   - **未装图鉴插件**：右键紫色「可选 LoRA」节点 → 解除忽略（Bypass）手动选择；\n   - **已装「Krea2 图鉴 v2.1」**：直接点左侧边栏 **📖 Krea2 图鉴**（或节点上的直达按钮）选卡点 **`+ 加入画布`**，会自动解除跳过、填入 LoRA 与默认权重，并把触发词写入正面提示词！\n4. 点 **运行（Run）** 出图！\n\n---\n**作者署名**：抖音 · 歳歳念知音 ｜ 仅供学习交流，转载请注明出处"
+        "### Krea2 文生图 · 普通零插件纯净版（开箱即用）\n\n**特点：** 100% 使用 ComfyUI 原生内置节点，**无需装任何第三方插件**，拖进 ComfyUI 即可直接跑！\n\n**4 步出图：**\n1. 在右侧三个加载器选好 Krea2 模型：\n   - 主干：`krea2_turbo_fp8_scaled.safetensors` 或 `krea2_turbo_int8_convrot.safetensors`\n   - 文本编码器：`qwen3vl_4b_fp8_scaled.safetensors`（`type` 必须选 **`krea2`**）\n   - VAE：`qwen_image_vae.safetensors`\n2. 修改 **正面提示词** 和 **分辨率**（竖图 `832×1248` / 横图 `1248×832`，二采自动 1.5× 放大）。\n3. **挂 LoRA（三种方式任选）**：\n   - **未装任何插件**：右键紫色「可选 LoRA」节点 → 解除忽略（Bypass）手动选择；\n   - **装了「📖 Krea2 图鉴 v2.4」**：点左侧边栏 **📖 Krea2 图鉴**（或节点上的直达按钮）选卡点 **`+ 加入画布`**，自动解除跳过、填入 LoRA 与权重并写入触发词；\n   - **装了「🎨 RefStyle 画风复制 v1.7」**：点左侧边栏 **🎨 画风识别** 即可 0 API 逛 72 套大屏风格走廊一键出大片，或扔任意参考图六维识画风/角色 + 提示词反推 + 画幅联动，点 **「🚀 全套一键写入」** 自动同步画布！\n4. 点 **运行（Run）** 出图！\n\n---\n**作者署名**：抖音 · 歳歳念知音 ｜ 仅供学习交流，转载请注明出处"
       ],
       "color": "#232",
       "bgcolor": "#353"
@@ -877,13 +877,13 @@
       "mode": 0,
       "inputs": [],
       "outputs": [],
-      "title": "📖 Krea2 图鉴插件联动指南（v2.1 · 可选）",
+      "title": "📖 Krea2 图鉴 × 🎨 画风复制双插件联动指南（v2.4 · 可选）",
       "properties": {
         "workflow_author": "抖音 歳歳念知音",
         "workflow_notice": "仅供学习交流，转载请注明出处"
       },
       "widgets_values": [
-        "### 📖 配套「Krea2 图鉴 v2.1」零搬家自动识库\n\n- **怎么打开**：装好 `ComfyUI-Krea2-LoRA-Catalog` 后，点最左侧 **📖 Krea2 图鉴** 图标，或直接点 LoRA 节点上的 **「📖 打开 Krea2 图鉴选 LoRA」** 按钮。\n- **自己新下载的 LoRA 怎么进去？**\n  直接放在你原本的 LoRA 仓库即可（**无需搬家、无需改名**），在图鉴右上角点 **🔄 刷新**，自动按 `.safetensors` 架构指纹筛出 Krea 2（屏蔽 SDXL/Flux/Wan）并粗略归入 9 大类。\n- **需要叠加多个 LoRA 或高清重绘？** 推荐切到同目录 **`01_Krea2_高清文生图_新手优化版.json`**。\n"
+        "### 📖 图鉴选卡 × 🎨 参考图画风复制（双插件联动）\n\n- **📖 Krea2 图鉴（`ComfyUI-Krea2-LoRA-Catalog v2.4`）**：\n  - 零搬家自动按 `.safetensors` 架构指纹识库并粗分 9 大类；\n  - 点 **`+ 加入画布`** 自动解除紫色 LoRA 跳过状态并追加触发词。\n- **🎨 RefStyle 画风复制（`ComfyUI-RefStyleLoRA v1.7`）**：\n  - 0 权重 / 0 显存：点顶部 **「🏛️ 走廊」** 0 API 纯离线挑 72 套实战大片一键出图（还支持收藏你自己的本地图）；\n  - 接入视觉 API 后支持任意参考图六维拆解 + C 站一键下载入库 + 成图质检自动精修 + 多图解耦导演台 + 136 双档角色 + 可视化画幅联动！\n- **需要叠加 2～5 个 LoRA 或 4K 高清重绘？** 请切到同目录 **`01_Krea2_高清文生图_新手优化版.json`**。\n"
       ],
       "color": "#1e3a5f",
       "bgcolor": "#15253a"

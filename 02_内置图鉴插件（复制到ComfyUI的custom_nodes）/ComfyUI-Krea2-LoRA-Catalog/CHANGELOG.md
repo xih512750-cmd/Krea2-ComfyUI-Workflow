@@ -1,5 +1,10 @@
 # 更新日志（ComfyUI-Krea2-LoRA-Catalog）
 
+## v2.4.0（2026-12-27）—— 双插件联动实时同步（与 RefStyleLoRA v1.5.0 无缝打通）
+
+- 新增 `krea2-catalog-stack-changed` 跨插件画布事件监听：当配合 **`ComfyUI-RefStyleLoRA v1.5.0`** 画风复制插件点击「🚀 全套一键写入」向原生防卡死 5 槽权重器 `Krea2MultiLoraLoader` 写入 LoRA 时，图鉴侧栏顶部「🎚️ 画布已挂 LoRA 实时管理条」立即实时刷新同步。
+- 版本号与 `Krea2-ComfyUI-Workflow v2.4.0` 双插件整合版对齐，自动升级检测精准无误报。
+
 ## v2.3.0（2026-12-27）—— 自动检测更新提示版
 
 - **自动识别新版本升级提示**：打开图鉴侧栏后后台静默异步检查 GitHub 最新 Release（6 小时本地缓存，零启动阻塞）；发现新版自动弹出升级横幅（含更新要点、直达插件包下载按钮与“本版暂不提醒”）。

@@ -5,6 +5,23 @@
 
 ---
 
+## v2.4.0（2026-12-27）—— 最新双工作流同步 + 一键全插件自动安装器 + 图鉴 v2.4.0 实时联动
+
+### 本版升级列表
+1. **同步最新两套核心工作流（`00_` 普通版 / `01_` 高清优化主力版）**：
+   - `01_Krea2_高清文生图_新手优化版.json` 回归 **`Power Lora Loader (rgthree)` 无限槽权重加载器**（方便多风格/角色/工具自由叠加，并配合 `Krea2 图鉴 v2.4.0` 顶部纯 HTML 实时管理条与 rgthree 自动热修彻底避免卡死）；
+   - 为工作流中全部 9 个第三方节点补齐标准 **`cnr_id` / `aux_id`** 属性（含补齐 `Power Lora Loader (rgthree)`），拖进 ComfyUI 时 ComfyUI-Manager 可 100% 自动识别全部缺失节点并一键安装；
+   - 更新两套工作流画布内嵌速查卡，完整同步 **`ComfyUI-RefStyleLoRA v1.7.0`（72 套大屏风格走廊 · 136 内置角色分界面 · 收藏本地图 · C 站一键下载补档 · 成图自动精修 · 多图导演台）** 联动指引。
+2. **新增「一键检测并安装全部插件.bat」与 ComfyUI-Manager 快照清单（彻底解决多插件安装门槛）**：
+   - 根目录新增 **`一键检测并安装全部插件.bat`** + `04_插件自动安装清单/install_all_plugins.py`（纯 Python 标准库、零额外依赖、免装 git 自动回退 ZIP 下载、可选国内镜像加速、自动安装各插件 `requirements.txt`）；
+   - 自动扫描本机 `ComfyUI/custom_nodes/` 缺失状态，支持一键选装 **「核心 6 件套」** 或 **「全套 11 件套（含中文翻译/监控条/清显存/8G 显存保护）」**；
+   - 严格遵守协议边界：本仓继续保持 MIT 开源、不夹带 `PolyForm Strict 1.0.0` 插件源码，脚本直接从官方原仓 `xih512750-cmd/ComfyUI-RefStyleLoRA` 拉取最新 Release；
+   - 同步提供 `04_插件自动安装清单/comfyui_manager_snapshot.json`，方便 ComfyUI-Manager 用户一键 Restore 全部 9 款开源配套插件。
+3. **内置图鉴插件升级至 `ComfyUI-Krea2-LoRA-Catalog v2.4.0`**：
+   - 新增 `krea2-catalog-stack-changed` 跨插件画布事件监听，与 `RefStyleLoRA` 一键写入实时刷新顶部权重管理条，版本号与工作流仓 `v2.4.0` 对齐。
+
+---
+
 ## v2.3.0（2026-12-27）—— 自动检测更新提示（离线静默降级）
 
 ### 本版升级列表
