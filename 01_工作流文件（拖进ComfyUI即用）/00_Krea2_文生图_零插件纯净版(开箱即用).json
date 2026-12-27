@@ -1,7 +1,7 @@
 {
   "id": "3e989e6e-489a-4d09-abd1-9a87b3fa6384",
   "revision": 0,
-  "last_node_id": 14,
+  "last_node_id": 15,
   "last_link_id": 15,
   "nodes": [
     {
@@ -40,20 +40,20 @@
       ],
       "size": [
         420,
-        440
+        490
       ],
       "flags": {},
       "order": 0,
       "mode": 0,
       "inputs": [],
       "outputs": [],
-      "title": "使用说明（零插件纯净版）",
+      "title": "使用说明（普通零插件纯净版 · 含图鉴联动）",
       "properties": {
         "workflow_author": "抖音 歳歳念知音",
         "workflow_notice": "仅供学习交流，转载请注明出处"
       },
       "widgets_values": [
-        "### Krea2 高清文生图 · 零插件纯净版（开箱即用）\n\n**特点：** 100% 使用 ComfyUI 原生内置节点，**不需要装任何第三方插件**，拖进 ComfyUI 即可直接跑！\n\n**使用步骤：**\n1. 在左侧三个加载器里选中已下载的 Krea2 模型（模型下载链接见同目录文档）：\n   - 主干：`krea2_turbo_fp8_scaled.safetensors` 或 `krea2_turbo_int8_convrot.safetensors`\n   - 文本编码器：`qwen3vl_4b_fp8_scaled.safetensors`（`type` 必须选 **`krea2`**）\n   - VAE：`qwen_image_vae.safetensors`\n2. 修改 **正面提示词** 和 **生图分辨率**（竖图 `832×1248` / 横图 `1248×832`，二采会自动 1.5× 放大成高清大图）。\n3. **可选 LoRA** 节点默认已跳过（紫色），需要挂风格/角色 LoRA 时右键点「解除忽略 / Bypass」即可。\n4. 点 **运行** 出图！\n\n---\n**作者署名**：抖音 · 歳歳念知音 ｜ 仅供学习交流，转载请注明出处\n"
+        "### Krea2 文生图 · 普通零插件纯净版（开箱即用）\n\n**特点：** 100% 使用 ComfyUI 原生内置节点，**无需装任何第三方插件**，拖进 ComfyUI 即可直接跑！\n\n**4 步出图：**\n1. 在右侧三个加载器选好 Krea2 模型：\n   - 主干：`krea2_turbo_fp8_scaled.safetensors` 或 `krea2_turbo_int8_convrot.safetensors`\n   - 文本编码器：`qwen3vl_4b_fp8_scaled.safetensors`（`type` 必须选 **`krea2`**）\n   - VAE：`qwen_image_vae.safetensors`\n2. 修改 **正面提示词** 和 **分辨率**（竖图 `832×1248` / 横图 `1248×832`，二采自动 1.5× 放大）。\n3. **挂 LoRA（两种方式）**：\n   - **未装图鉴插件**：右键紫色「可选 LoRA」节点 → 解除忽略（Bypass）手动选择；\n   - **已装「Krea2 图鉴 v2.1」**：直接点左侧边栏 **📖 Krea2 图鉴**（或节点上的直达按钮）选卡点 **`+ 加入画布`**，会自动解除跳过、填入 LoRA 与默认权重，并把触发词写入正面提示词！\n4. 点 **运行（Run）** 出图！\n\n---\n**作者署名**：抖音 · 歳歳念知音 ｜ 仅供学习交流，转载请注明出处"
       ],
       "color": "#232",
       "bgcolor": "#353"
@@ -132,7 +132,7 @@
       "flags": {},
       "order": 5,
       "mode": 4,
-      "title": "可选 LoRA（默认跳过，要用请右键解除忽略）",
+      "title": "可选 LoRA（默认跳过｜点图鉴「+加入画布」自动启用）",
       "inputs": [
         {
           "name": "model",
@@ -860,6 +860,33 @@
       "widgets_values": [
         "Krea2_T2I_%date:yyyyMMddhhmmss%"
       ]
+    },
+    {
+      "id": 15,
+      "type": "MarkdownNote",
+      "pos": [
+        -460,
+        645
+      ],
+      "size": [
+        420,
+        265
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "📖 Krea2 图鉴插件联动指南（v2.1 · 可选）",
+      "properties": {
+        "workflow_author": "抖音 歳歳念知音",
+        "workflow_notice": "仅供学习交流，转载请注明出处"
+      },
+      "widgets_values": [
+        "### 📖 配套「Krea2 图鉴 v2.1」零搬家自动识库\n\n- **怎么打开**：装好 `ComfyUI-Krea2-LoRA-Catalog` 后，点最左侧 **📖 Krea2 图鉴** 图标，或直接点 LoRA 节点上的 **「📖 打开 Krea2 图鉴选 LoRA」** 按钮。\n- **自己新下载的 LoRA 怎么进去？**\n  直接放在你原本的 LoRA 仓库即可（**无需搬家、无需改名**），在图鉴右上角点 **🔄 刷新**，自动按 `.safetensors` 架构指纹筛出 Krea 2（屏蔽 SDXL/Flux/Wan）并粗略归入 9 大类。\n- **需要叠加多个 LoRA 或高清重绘？** 推荐切到同目录 **`01_Krea2_高清文生图_新手优化版.json`**。\n"
+      ],
+      "color": "#1e3a5f",
+      "bgcolor": "#15253a"
     }
   ],
   "links": [

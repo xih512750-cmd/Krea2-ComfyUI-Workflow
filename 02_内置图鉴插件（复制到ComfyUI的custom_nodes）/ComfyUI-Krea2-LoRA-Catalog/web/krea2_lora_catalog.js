@@ -4,6 +4,10 @@ const STYLE_ID = "krea2-lora-catalog-styles";
 const LIGHTBOX_ID = "krea2-lora-lightbox";
 const MODAL_ID = "krea2-lora-modal";
 const TOAST_ID = "krea2-lora-toast";
+const SIDEBAR_TAB_ID = "krea2-lora-catalog";
+
+let activeTargetLoaderNodeId = null;
+let autoWriteTriggers = true;
 
 const DEFAULT_CATEGORIES = [
   { id: "01_角色与IP", short: "01 角色", desc: "角色、人物、同人及 IP 形象 LoRA" },
@@ -719,6 +723,132 @@ function createPlaceholderEl(entry, categories) {
   return ph;
 }
 
+function isControlLoraNode(node) {
+  const title = String(node?.title || "").toLowerCase();
+  const firstVal = String(node?.widgets?.find((w) => w?.name === "lora_name")?.value || "").toLowerCase();
+  const hay = `${title} ${firstVal}`;
+  return (
+    hay.includes("控体") ||
+    hay.includes("controlnet") ||
+    hay.includes("openpose") ||
+    hay.includes("krea2_control") ||
+    hay.includes("depth_control")
+  );
+}
+
+function isSupportedLoraNode(node) {
+  const t = node?.comfyClass || node?.type || "";
+  if (t === "Power Lora Loader (rgthree)") return true;
+  if ((t === "LoraLoader" || t === "LoraLoaderModelOnly") && !isControlLoraNode(node)) {
+    return true;
+  }
+  return false;
+}
+
+function openCatalogSidebar(preferredNode = null) {
+  if (preferredNode && preferredNode.id != null) {
+    activeTargetLoaderNodeId = preferredNode.id;
+  }
+  try {
+    const st = app.extensionManager?.sidebarTab;
+    if (st) {
+      if (typeof st.activeSidebarTabId !== "undefined") {
+        if (st.activeSidebarTabId !== SIDEBAR_TAB_ID) {
+          if (typeof st.toggleSidebarTab === "function") {
+            st.toggleSidebarTab(SIDEBAR_TAB_ID);
+          } else {
+            st.activeSidebarTabId = SIDEBAR_TAB_ID;
+          }
+        }
+        return true;
+      }
+      if (typeof st.toggleSidebarTab === "function") {
+        st.toggleSidebarTab(SIDEBAR_TAB_ID);
+        return true;
+      }
+    }
+  } catch {
+    // fall through to DOM click
+  }
+  // DOM fallback for older/custom ComfyUI sidebar builds
+  const btn = document.querySelector(
+    `button[aria-label*="Krea2"], button[title*="Krea2"], .side-bar-button[data-tab="${SIDEBAR_TAB_ID}"]`
+  );
+  if (btn) {
+    btn.click();
+    return true;
+  }
+  showToast("请点击最左侧边栏的「📖 Krea2 图鉴」图标打开图鉴");
+  return false;
+}
+
+function findPositivePromptNode() {
+  const nodes = app?.graph?._nodes || [];
+  // 1. Prefer unlinked PrimitiveStringMultiline positive prompt (e.g. 03_骨架控体版)
+  const prims = nodes.filter((n) => {
+    const t = n?.comfyClass || n?.type || "";
+    if (t !== "PrimitiveStringMultiline" && t !== "StringMultiline") return false;
+    const title = String(n.title || "").toLowerCase();
+    return title.includes("正面") || title.includes("提示词") || title.includes("prompt");
+  });
+  const selectedPrim = prims.find((n) => app?.canvas?.selected_nodes?.[n.id]);
+  if (selectedPrim) return selectedPrim;
+  if (prims.length > 0) return prims[0];
+
+  // 2. Otherwise pick an editable (unlinked text input) positive CLIPTextEncode
+  const clips = nodes.filter((n) => {
+    const t = n?.comfyClass || n?.type || "";
+    if (t !== "CLIPTextEncode") return false;
+    // Skip nodes whose text input is driven by an upstream link (e.g. 03_'s downstream sync node)
+    const textInput = (n.inputs || []).find((inp) => inp?.name === "text");
+    if (textInput && textInput.link != null) return false;
+    const title = String(n.title || "").toLowerCase();
+    if (title.includes("负") || title.includes("neg")) return false;
+    return true;
+  });
+  const selectedClip = clips.find((n) => app?.canvas?.selected_nodes?.[n.id]);
+  if (selectedClip) return selectedClip;
+  const titledPos = clips.find((n) => {
+    const title = String(n.title || "").toLowerCase();
+    return title.includes("正") || title.includes("提示词") || title.includes("prompt");
+  });
+  return titledPos || clips[0] || null;
+}
+
+function appendTriggersToCanvasPrompt(triggerWords, { silent = false } = {}) {
+  const words = (triggerWords || []).map((w) => String(w || "").trim()).filter(Boolean);
+  if (words.length === 0) return { added: [], ok: false };
+
+  const promptNode = findPositivePromptNode();
+  if (!promptNode || !Array.isArray(promptNode.widgets)) {
+    if (!silent) copyText(words.join(", "), "触发词（画布未找到正面提示词框）");
+    return { added: [], ok: false };
+  }
+
+  const textW =
+    promptNode.widgets.find((w) => w?.name === "value" || w?.name === "text" || w?.name === "string") ||
+    promptNode.widgets.find((w) => typeof w?.value === "string");
+  if (!textW) return { added: [], ok: false };
+
+  const cur = String(textW.value || "");
+  const curLower = cur.toLowerCase();
+  const toAdd = words.filter((w) => !curLower.includes(w.toLowerCase()));
+  if (toAdd.length === 0) {
+    if (!silent) showToast(`正面提示词已包含触发词：${words.join(", ")}`);
+    return { added: [], ok: true, alreadyPresent: true };
+  }
+
+  const trimmed = cur.trim();
+  const sep = trimmed && !trimmed.endsWith(",") && !trimmed.endsWith("，") ? ", " : trimmed ? " " : "";
+  textW.value = trimmed ? `${trimmed}${sep}${toAdd.join(", ")}` : toAdd.join(", ");
+  promptNode.setDirtyCanvas?.(true, true);
+  app.graph?.setDirtyCanvas?.(true, true);
+  if (!silent) {
+    showToast(`已写入正面提示词：${toAdd.join(", ")}`);
+  }
+  return { added: toAdd, ok: true };
+}
+
 function addLoraToCanvas(entry) {
   const loraPath = entry.local_rel_path || entry.rel_path;
   const nodes = app?.graph?._nodes || [];
@@ -727,23 +857,38 @@ function addLoraToCanvas(entry) {
       ? `#${String(entry.index).padStart(2, "0")} ${entry.title}`
       : entry.title;
 
-  // 1. Prefer Power Lora Loader (rgthree)
+  const maybeAddTriggers = () => {
+    if (!autoWriteTriggers || !entry.trigger_words || entry.trigger_words.length === 0) {
+      return "";
+    }
+    const res = appendTriggersToCanvasPrompt(entry.trigger_words, { silent: true });
+    if (res.added && res.added.length > 0) {
+      return ` + 已写触发词「${res.added.join(", ")}」`;
+    }
+    return "";
+  };
+
+  // 1. Prefer Power Lora Loader (rgthree): locked target -> selected -> first
   const powerNodes = nodes.filter(
     (n) =>
       n?.comfyClass === "Power Lora Loader (rgthree)" ||
       n?.type === "Power Lora Loader (rgthree)"
   );
   const target =
-    powerNodes.find((n) => app?.canvas?.selected_nodes?.[n.id]) || powerNodes[0];
+    powerNodes.find((n) => n.id === activeTargetLoaderNodeId) ||
+    powerNodes.find((n) => app?.canvas?.selected_nodes?.[n.id]) ||
+    powerNodes[0];
 
   if (target && typeof target.addNewLoraWidget === "function") {
+    if (target.mode === 4) target.mode = 0; // auto un-bypass
     const existing = (target.widgets || []).find(
       (w) => w?.name?.startsWith("lora_") && w?.value?.lora === loraPath
     );
     if (existing) {
       existing.value.on = true;
       target.setDirtyCanvas?.(true, true);
-      showToast(`已在「权重Lora加载器」中开启：${label}`);
+      const trigNote = maybeAddTriggers();
+      showToast(`已在「权重Lora加载器」中开启：${label}${trigNote}`);
       return;
     }
     const widget = target.addNewLoraWidget(loraPath);
@@ -760,22 +905,24 @@ function addLoraToCanvas(entry) {
     }
     target.setDirtyCanvas?.(true, true);
     app.graph?.setDirtyCanvas?.(true, true);
-    showToast(`已加入「权重Lora加载器」（默认权重 ${entry.strength_default ?? 0.6}）`);
+    const trigNote = maybeAddTriggers();
+    showToast(`已加入「权重Lora加载器」（权重 ${entry.strength_default ?? 0.6}）${trigNote}`);
     return;
   }
 
-  // 2. Fallback: native ComfyUI LoraLoader / LoraLoaderModelOnly (selected first)
-  const nativeNodes = nodes.filter(
-    (n) =>
-      n?.comfyClass === "LoraLoader" ||
-      n?.comfyClass === "LoraLoaderModelOnly" ||
-      n?.type === "LoraLoader" ||
-      n?.type === "LoraLoaderModelOnly"
-  );
+  // 2. Fallback: native ComfyUI LoraLoader / LoraLoaderModelOnly (skip ControlNet LoRA loaders!)
+  const nativeNodes = nodes.filter((n) => {
+    const t = n?.comfyClass || n?.type || "";
+    return (t === "LoraLoader" || t === "LoraLoaderModelOnly") && !isControlLoraNode(n);
+  });
   const nativeTarget =
-    nativeNodes.find((n) => app?.canvas?.selected_nodes?.[n.id]) || nativeNodes[0];
+    nativeNodes.find((n) => n.id === activeTargetLoaderNodeId) ||
+    nativeNodes.find((n) => app?.canvas?.selected_nodes?.[n.id]) ||
+    nativeNodes[0];
 
   if (nativeTarget && Array.isArray(nativeTarget.widgets)) {
+    const wasBypassed = nativeTarget.mode === 4;
+    if (wasBypassed) nativeTarget.mode = 0; // Auto un-bypass for 00_零插件纯净版!
     const loraW = nativeTarget.widgets.find((w) => w?.name === "lora_name");
     const strW = nativeTarget.widgets.find((w) => w?.name === "strength_model");
     if (loraW) {
@@ -785,7 +932,12 @@ function addLoraToCanvas(entry) {
       }
       nativeTarget.setDirtyCanvas?.(true, true);
       app.graph?.setDirtyCanvas?.(true, true);
-      showToast(`已写入画布「LoraLoader」节点：${entry.title}`);
+      const trigNote = maybeAddTriggers();
+      showToast(
+        wasBypassed
+          ? `已自动启用并写入 LoRA 节点：${entry.title}${trigNote}`
+          : `已写入画布 LoRA 节点：${entry.title}${trigNote}`
+      );
       return;
     }
   }
@@ -1446,12 +1598,17 @@ function renderCatalogPanel(el) {
   localToggle.textContent = "仅新增";
   localToggle.title = "仅显示自动从你本机库里识别出的新 Krea 2 LoRA";
 
+  const trigToggle = document.createElement("button");
+  trigToggle.className = "k2c-mini-btn active";
+  trigToggle.textContent = "自动写词";
+  trigToggle.title = "开启后，点「+ 加入画布」时会自动把该 LoRA 的触发词追加到画布正面提示词框";
+
   const refreshBtn = document.createElement("button");
   refreshBtn.className = "k2c-mini-btn";
   refreshBtn.textContent = "🔄";
   refreshBtn.title = "重新扫描整个本机 LoRA 库（自动识别新下载的 Krea 2 LoRA）";
 
-  searchRow.append(searchInput, installedToggle, localToggle, refreshBtn);
+  searchRow.append(searchInput, installedToggle, localToggle, trigToggle, refreshBtn);
 
   const pillsBox = document.createElement("div");
   pillsBox.className = "k2c-pills";
@@ -1720,8 +1877,12 @@ function renderCatalogPanel(el) {
             const chip = document.createElement("button");
             chip.className = "k2c-chip";
             chip.textContent = tw;
-            chip.title = "点击复制触发词";
+            chip.title = "左键复制触发词 · 右键直接写入画布正面提示词";
             chip.onclick = () => copyText(tw, "触发词");
+            chip.oncontextmenu = (ev) => {
+              ev.preventDefault();
+              appendTriggersToCanvasPrompt([tw]);
+            };
             trigWrap.appendChild(chip);
           }
           info.appendChild(trigWrap);
@@ -1877,6 +2038,16 @@ function renderCatalogPanel(el) {
           renderCards(currentData);
         };
 
+        trigToggle.onclick = () => {
+          autoWriteTriggers = !autoWriteTriggers;
+          trigToggle.classList.toggle("active", autoWriteTriggers);
+          showToast(
+            autoWriteTriggers
+              ? "已开启「自动写词」：加入 LoRA 时同步写入触发词到正面提示词"
+              : "已关闭「自动写词」：仅加入 LoRA，不改动提示词"
+          );
+        };
+
         refreshBtn.onclick = () => {
           showToast("正在全库扫描 Krea 2 LoRA...");
           loadAndRender({ forceRescan: true, bypassCache: true });
@@ -1900,20 +2071,90 @@ function renderCatalogPanel(el) {
   loadAndRender({ bypassCache: true });
 }
 
+function attachCatalogLauncherToNode(node) {
+  if (!node || !isSupportedLoraNode(node)) return;
+  if (node.__k2cLauncherAttached) return;
+  node.__k2cLauncherAttached = true;
+
+  // Add a clean non-serialized action button right on the LoRA loader node
+  if (typeof node.addWidget === "function") {
+    const existingBtn = (node.widgets || []).find((w) => w?.name === "k2c_open_catalog_btn");
+    if (!existingBtn) {
+      const btn = node.addWidget(
+        "button",
+        "📖 打开 Krea2 图鉴选 LoRA",
+        null,
+        () => {
+          openCatalogSidebar(node);
+        },
+        { serialize: false }
+      );
+      if (btn) {
+        btn.name = "k2c_open_catalog_btn";
+        btn.label = "📖 打开 Krea2 图鉴选 LoRA";
+        btn.serialize = false;
+      }
+      if (typeof node.computeSize === "function" && Array.isArray(node.size)) {
+        const computed = node.computeSize();
+        node.size[1] = Math.max(node.size[1], computed[1]);
+      }
+    }
+  }
+
+  // Also add right-click node menu entry
+  const origMenu = node.getExtraMenuOptions;
+  node.getExtraMenuOptions = function (canvas, options) {
+    if (typeof origMenu === "function") {
+      origMenu.apply(this, arguments);
+    }
+    if (Array.isArray(options)) {
+      options.unshift(
+        {
+          content: "📖 打开 Krea2 图鉴选 LoRA",
+          callback: () => openCatalogSidebar(this),
+        },
+        null
+      );
+    }
+  };
+}
+
 app.registerExtension({
   name: "Krea2.LoRA.Catalog",
   setup() {
     if (app.extensionManager?.registerSidebarTab) {
       app.extensionManager.registerSidebarTab({
-        id: "krea2-lora-catalog",
+        id: SIDEBAR_TAB_ID,
         icon: "pi pi-book",
         title: "Krea2 图鉴",
-        tooltip: "Krea2 LoRA 视觉图鉴（全库自动识别 + 粗略分类 + PDF 原表 + 新手流程）",
+        tooltip: "Krea2 LoRA 视觉图鉴（全库自动识别 + 粗略分类 + 画布联动 + PDF 原表 + 新手流程）",
         type: "custom",
         render: (el) => {
           renderCatalogPanel(el);
         },
       });
     }
+
+    // Add canvas blank-area right-click shortcut to open Krea2 图鉴
+    const origCanvasMenu = globalThis.LGraphCanvas?.prototype?.getCanvasMenuOptions;
+    if (typeof origCanvasMenu === "function" && !origCanvasMenu.__k2cWrapped) {
+      const wrapped = function () {
+        const opts = origCanvasMenu.apply(this, arguments) || [];
+        opts.push(null, {
+          content: "📖 打开 Krea2 LoRA 图鉴",
+          callback: () => openCatalogSidebar(null),
+        });
+        return opts;
+      };
+      wrapped.__k2cWrapped = true;
+      globalThis.LGraphCanvas.prototype.getCanvasMenuOptions = wrapped;
+    }
+  },
+  nodeCreated(node) {
+    // Defer slightly so rgthree Power Lora Loader finishes initializing its dynamic widgets
+    setTimeout(() => attachCatalogLauncherToNode(node), 60);
+  },
+  loadedGraphNode(node) {
+    setTimeout(() => attachCatalogLauncherToNode(node), 80);
   },
 });
