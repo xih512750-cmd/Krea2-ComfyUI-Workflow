@@ -13,12 +13,16 @@ Krea 2 LoRA visual reference catalog:
 
 from __future__ import annotations
 
+import asyncio
 import base64
 import hashlib
 import json
 import os
+import re
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 from pathlib import Path
 from typing import Any
 from aiohttp import web
@@ -69,7 +73,11 @@ USER_DATA_DIR = PLUGIN_DIR / "user_data"
 USER_OVERRIDES_JSON = USER_DATA_DIR / "user_overrides.json"
 USER_PREVIEWS_DIR = USER_DATA_DIR / "previews"
 SCAN_CACHE_JSON = USER_DATA_DIR / "scan_cache.json"
+UPDATE_CACHE_JSON = USER_DATA_DIR / "update_cache.json"
 WEB_DIRECTORY = "./web"
+
+GITHUB_REPO = "xih512750-cmd/Krea2-ComfyUI-Workflow"
+UPDATE_CACHE_TTL_SEC = 6 * 3600  # 6 hours
 
 NODE_CLASS_MAPPINGS = {}
 NODE_DISPLAY_NAME_MAPPINGS = {}
@@ -614,7 +622,184 @@ def _detect_image_ext(raw_bytes: bytes) -> str | None:
     return None
 
 
+def _parse_semver(ver: str) -> tuple[int, ...]:
+    """Parse version strings like 'v2.3.0' or '2.10.1' into comparable integer tuples."""
+    cleaned = str(ver or "").strip().lstrip("vV")
+    nums = [int(x) for x in re.findall(r"\d+", cleaned)[:4]]
+    return tuple(nums) if nums else (0,)
+
+
+def _is_newer_version(latest: str, current: str) -> bool:
+    a = _parse_semver(latest)
+    b = _parse_semver(current)
+    max_len = max(len(a), len(b))
+    a_pad = a + (0,) * (max_len - len(a))
+    b_pad = b + (0,) * (max_len - len(b))
+    return a_pad > b_pad
+
+
+def _clean_release_summary(body: str, max_chars: int = 420) -> str:
+    if not body:
+        return ""
+    lines = []
+    for raw in body.splitlines():
+        s = raw.strip()
+        if not s or s.startswith(">") or s.startswith("---"):
+            continue
+        # Strip markdown links [text](url) -> text
+        s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+        s = re.sub(r"[#*_`]+", "", s).strip()
+        if s:
+            lines.append(s)
+        if sum(len(x) for x in lines) >= max_chars:
+            break
+    summary = "\n".join(lines)
+    if len(summary) > max_chars:
+        summary = summary[:max_chars].rstrip() + "..."
+    return summary
+
+
+def _fetch_latest_release_sync(timeout: float = 5.0) -> dict[str, Any]:
+    """Check GitHub latest release via API, falling back to /releases/latest redirect on rate-limit."""
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": f"ComfyUI-Krea2-LoRA-Catalog/{PLUGIN_VERSION}",
+    }
+    api_url = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
+    fallback_release_url = f"https://github.com/{GITHUB_REPO}/releases/latest"
+
+    # 1. Primary: GitHub Releases API (gives version, title, notes & direct plugin zip asset link)
+    try:
+        req = urllib.request.Request(api_url, headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        tag = str(data.get("tag_name") or "").strip()
+        if tag:
+            download_url = ""
+            for asset in data.get("assets") or []:
+                aname = str(asset.get("name") or "")
+                if aname.startswith("ComfyUI-Krea2-LoRA-Catalog") and aname.endswith(".zip"):
+                    download_url = str(asset.get("browser_download_url") or "")
+                    break
+            rel_url = str(data.get("html_url") or fallback_release_url)
+            return {
+                "ok": True,
+                "offline": False,
+                "latest_version": tag.lstrip("vV"),
+                "latest_tag": tag,
+                "release_title": str(data.get("name") or tag),
+                "release_notes": _clean_release_summary(str(data.get("body") or "")),
+                "release_url": rel_url,
+                "download_url": download_url or rel_url,
+                "source": "github_api",
+            }
+    except urllib.error.HTTPError as exc:
+        # 403/429 anonymous API rate-limit -> fall through to redirect check
+        if exc.code not in (403, 429):
+            pass
+    except Exception:
+        pass
+
+    # 2. Fallback: HTTP redirect on /releases/latest -> /releases/tag/vX.Y.Z (zero API rate limit!)
+    try:
+        req2 = urllib.request.Request(
+            fallback_release_url,
+            headers={"User-Agent": headers["User-Agent"]},
+        )
+        with urllib.request.urlopen(req2, timeout=timeout) as resp2:
+            final_url = str(resp2.geturl() or "")
+        m = re.search(r"/releases/tag/([^/?#]+)", final_url)
+        if m:
+            tag = urllib.parse.unquote(m.group(1)).strip()
+            return {
+                "ok": True,
+                "offline": False,
+                "latest_version": tag.lstrip("vV"),
+                "latest_tag": tag,
+                "release_title": f"新版本 {tag}",
+                "release_notes": "点击下方按钮前往 GitHub 查看完整更新说明与下载新版插件包。",
+                "release_url": final_url,
+                "download_url": final_url,
+                "source": "github_redirect",
+            }
+    except Exception:
+        pass
+
+    return {
+        "ok": False,
+        "offline": True,
+        "latest_version": PLUGIN_VERSION,
+        "latest_tag": f"v{PLUGIN_VERSION}",
+        "release_title": "",
+        "release_notes": "",
+        "release_url": fallback_release_url,
+        "download_url": fallback_release_url,
+        "source": "offline",
+    }
+
+
+def check_plugin_update_sync(force: bool = False) -> dict[str, Any]:
+    """Return cached or freshly fetched update status for ComfyUI-Krea2-LoRA-Catalog."""
+    now = int(time.time())
+    if not force and UPDATE_CACHE_JSON.is_file():
+        try:
+            cached = json.loads(UPDATE_CACHE_JSON.read_text(encoding="utf-8"))
+            if (
+                isinstance(cached, dict)
+                and cached.get("checked_at")
+                and (now - int(cached["checked_at"])) < UPDATE_CACHE_TTL_SEC
+                and not cached.get("offline")
+            ):
+                latest = str(cached.get("latest_version") or PLUGIN_VERSION)
+                return {
+                    **cached,
+                    "current_version": PLUGIN_VERSION,
+                    "has_update": _is_newer_version(latest, PLUGIN_VERSION),
+                    "from_cache": True,
+                }
+        except Exception:
+            pass
+
+    info = _fetch_latest_release_sync(timeout=5.0)
+    latest = str(info.get("latest_version") or PLUGIN_VERSION)
+    result = {
+        **info,
+        "current_version": PLUGIN_VERSION,
+        "has_update": (not info.get("offline")) and _is_newer_version(latest, PLUGIN_VERSION),
+        "checked_at": now,
+        "from_cache": False,
+    }
+    if not info.get("offline"):
+        try:
+            USER_DATA_DIR.mkdir(parents=True, exist_ok=True)
+            tmp = UPDATE_CACHE_JSON.with_suffix(".tmp")
+            tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+            tmp.replace(UPDATE_CACHE_JSON)
+        except Exception:
+            pass
+    return result
+
+
 routes = PromptServer.instance.routes
+
+
+@routes.get("/krea2_catalog/check_update")
+async def api_krea2_check_update(request):
+    force = request.query.get("force", "") in ("1", "true", "yes")
+    try:
+        res = await asyncio.to_thread(check_plugin_update_sync, force)
+        return web.json_response(res)
+    except Exception as exc:
+        return web.json_response(
+            {
+                "ok": False,
+                "offline": True,
+                "current_version": PLUGIN_VERSION,
+                "latest_version": PLUGIN_VERSION,
+                "has_update": False,
+                "error": str(exc),
+            }
+        )
 
 
 @routes.get("/krea2_catalog/data")

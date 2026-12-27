@@ -5,9 +5,11 @@ const LIGHTBOX_ID = "krea2-lora-lightbox";
 const MODAL_ID = "krea2-lora-modal";
 const TOAST_ID = "krea2-lora-toast";
 const SIDEBAR_TAB_ID = "krea2-lora-catalog";
+const DISMISSED_UPDATE_KEY = "k2c_dismissed_update_ver";
 
 let activeTargetLoaderNodeId = null;
 let autoWriteTriggers = true;
+let cachedUpdateInfo = null;
 
 const DEFAULT_CATEGORIES = [
   { id: "01_角色与IP", short: "01 角色", desc: "角色、人物、同人及 IP 形象 LoRA" },
@@ -79,8 +81,64 @@ function ensureStyles() {
     }
     .k2c-sub {
       font-size: 11px;
-      opacity: 0.72;
+      opacity: 0.78;
       white-space: nowrap;
+      cursor: pointer;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.04);
+      transition: all 0.15s ease;
+    }
+    .k2c-sub:hover {
+      opacity: 1;
+      border-color: rgba(96, 165, 250, 0.6);
+      background: rgba(59, 130, 246, 0.14);
+    }
+    .k2c-sub.has-update {
+      opacity: 1;
+      color: #fde68a;
+      border-color: rgba(245, 158, 11, 0.75);
+      background: rgba(245, 158, 11, 0.2);
+      font-weight: 700;
+    }
+    .k2c-update-banner {
+      margin: 8px 12px 0;
+      padding: 10px 11px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(37, 99, 235, 0.16));
+      border: 1px solid rgba(245, 158, 11, 0.52);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 11.5px;
+      line-height: 1.5;
+      flex-shrink: 0;
+    }
+    .k2c-update-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fde68a;
+    }
+    .k2c-update-notes {
+      font-size: 11px;
+      color: #e2e8f0;
+      opacity: 0.9;
+      white-space: pre-line;
+      max-height: 92px;
+      overflow-y: auto;
+      background: rgba(0, 0, 0, 0.24);
+      border-radius: 6px;
+      padding: 6px 8px;
+    }
+    .k2c-update-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
     }
     .k2c-tabs {
       display: grid;
@@ -1920,9 +1978,10 @@ function renderCatalogPanel(el) {
   const titleEl = document.createElement("div");
   titleEl.className = "k2c-title";
   titleEl.textContent = "Krea2 LoRA 图鉴";
-  const subEl = document.createElement("div");
+  const subEl = document.createElement("button");
   subEl.className = "k2c-sub";
-  subEl.textContent = "v2.0 · 歳歳念知音";
+  subEl.textContent = "v2.3.0 · 歳歳念知音";
+  subEl.title = "点击立即检查 GitHub 是否有新版本";
   titleRow.append(titleEl, subEl);
 
   const tabs = document.createElement("div");
@@ -2201,7 +2260,145 @@ function renderCatalogPanel(el) {
   guideWrap.className = "k2c-guide-wrap";
   guideWrap.style.display = "none";
 
-  root.append(header, stackMount, body, pdfWrap, guideWrap);
+  const updateMount = document.createElement("div");
+  updateMount.style.display = "none";
+
+  function getDismissedVersion() {
+    try {
+      return localStorage.getItem(DISMISSED_UPDATE_KEY) || "";
+    } catch {
+      return "";
+    }
+  }
+
+  function setDismissedVersion(ver) {
+    try {
+      localStorage.setItem(DISMISSED_UPDATE_KEY, ver || "");
+    } catch {
+      // ignore
+    }
+  }
+
+  function renderUpdateBanner(info, { forceShow = false } = {}) {
+    updateMount.innerHTML = "";
+    if (!info || !info.has_update) {
+      updateMount.style.display = "none";
+      subEl.classList.remove("has-update");
+      return;
+    }
+
+    const latestVer = info.latest_version || "";
+    const curVer = info.current_version || currentData?.version || "2.3.0";
+    subEl.classList.add("has-update");
+    subEl.textContent = `🆕 v${latestVer} 可升级`;
+    subEl.title = `当前 v${curVer}，发现新版 v${latestVer}（点击查看升级详情）`;
+
+    if (!forceShow && getDismissedVersion() === latestVer) {
+      updateMount.style.display = "none";
+      return;
+    }
+
+    updateMount.style.display = "block";
+    const banner = document.createElement("div");
+    banner.className = "k2c-update-banner";
+
+    const uHead = document.createElement("div");
+    uHead.className = "k2c-update-head";
+    const uTitle = document.createElement("span");
+    uTitle.textContent = `🎉 发现新版本 v${latestVer}（当前 v${curVer}）`;
+    const uClose = document.createElement("button");
+    uClose.className = "k2c-mini-btn";
+    uClose.style.padding = "1px 6px";
+    uClose.textContent = "✕";
+    uClose.title = "暂时收起";
+    uClose.onclick = () => {
+      updateMount.style.display = "none";
+    };
+    uHead.append(uTitle, uClose);
+    banner.appendChild(uHead);
+
+    if (info.release_notes) {
+      const notes = document.createElement("div");
+      notes.className = "k2c-update-notes";
+      notes.textContent = info.release_notes;
+      banner.appendChild(notes);
+    }
+
+    const uActs = document.createElement("div");
+    uActs.className = "k2c-update-actions";
+
+    const dlBtn = document.createElement("a");
+    dlBtn.className = "k2c-btn k2c-btn-primary";
+    dlBtn.href = info.download_url || info.release_url;
+    dlBtn.target = "_blank";
+    dlBtn.rel = "noopener noreferrer";
+    dlBtn.textContent = "⬇️ 下载新版插件包 ↗";
+
+    const relBtn = document.createElement("a");
+    relBtn.className = "k2c-btn";
+    relBtn.href = info.release_url;
+    relBtn.target = "_blank";
+    relBtn.rel = "noopener noreferrer";
+    relBtn.textContent = "查看升级日志 ↗";
+
+    const dismissBtn = document.createElement("button");
+    dismissBtn.className = "k2c-btn";
+    dismissBtn.style.flex = "0 0 auto";
+    dismissBtn.textContent = "本版暂不提醒";
+    dismissBtn.onclick = () => {
+      setDismissedVersion(latestVer);
+      updateMount.style.display = "none";
+      showToast(`已忽略 v${latestVer} 提醒，下次发布更新版本时再提示`);
+    };
+
+    uActs.append(dlBtn, relBtn, dismissBtn);
+    banner.appendChild(uActs);
+    updateMount.appendChild(banner);
+  }
+
+  async function checkForUpdates({ force = false, interactive = false } = {}) {
+    if (cachedUpdateInfo && !force) {
+      renderUpdateBanner(cachedUpdateInfo, { forceShow: interactive });
+      if (interactive && !cachedUpdateInfo.has_update) {
+        showToast(
+          cachedUpdateInfo.offline
+            ? "暂无法连接 GitHub（不影响本地离线使用）"
+            : `当前已是最新版本 v${cachedUpdateInfo.current_version}`
+        );
+      }
+      return;
+    }
+    if (interactive) {
+      showToast("正在检查 GitHub 最新版本...");
+    }
+    try {
+      const url = force
+        ? `/krea2_catalog/check_update?force=1&t=${Date.now()}`
+        : `/krea2_catalog/check_update?t=${Date.now()}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const info = await res.json();
+      cachedUpdateInfo = info;
+      renderUpdateBanner(info, { forceShow: interactive });
+      if (interactive) {
+        if (info.offline) {
+          showToast("暂无法连接 GitHub（不影响本地离线使用）");
+        } else if (info.has_update) {
+          showToast(`发现新版本 v${info.latest_version}！`);
+        } else {
+          showToast(`当前已是最新版本 v${info.current_version}`);
+        }
+      }
+    } catch {
+      if (interactive) {
+        showToast("检查更新失败，请稍后重试（不影响离线使用）");
+      }
+    }
+  }
+
+  subEl.onclick = () => checkForUpdates({ force: true, interactive: true });
+
+  root.append(header, updateMount, stackMount, body, pdfWrap, guideWrap);
   el.appendChild(root);
 
   function renderGuideTab(data) {
@@ -2538,10 +2735,12 @@ function renderCatalogPanel(el) {
         const localCnt = data.local_discovered_count ?? 0;
         const builtinTot = data.builtin_total ?? 48;
 
-        subEl.textContent =
-          localCnt > 0
-            ? `v${data.version || "2.0"} · ${builtinTot}内置 + ${localCnt}本机`
-            : `v${data.version || "2.0"} · ${builtinTot}款 · 歳歳念知音`;
+        if (!cachedUpdateInfo?.has_update) {
+          subEl.textContent =
+            localCnt > 0
+              ? `v${data.version || "2.3.0"} · ${builtinTot}内置 + ${localCnt}本机`
+              : `v${data.version || "2.3.0"} · ${builtinTot}款 · 检查更新`;
+        }
         btnCards.textContent = `🎨 图鉴 (${data.total})`;
         localToggle.textContent = localCnt > 0 ? `仅新增(${localCnt})` : "仅新增";
 
@@ -2625,6 +2824,8 @@ function renderCatalogPanel(el) {
   }
 
   loadAndRender({ bypassCache: true });
+  // Non-blocking background update check (uses 6h server cache, silent if offline)
+  setTimeout(() => checkForUpdates({ force: false, interactive: false }), 900);
 }
 
 function attachCatalogLauncherToNode(node) {

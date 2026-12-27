@@ -16,7 +16,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-PLUGIN_VERSION = "2.2.0"
+PLUGIN_VERSION = "2.3.0"
 
 CATEGORIES: list[dict[str, str]] = [
     {"id": "01_角色与IP", "short": "01 角色", "desc": "角色、人物、同人及 IP 形象 LoRA"},
